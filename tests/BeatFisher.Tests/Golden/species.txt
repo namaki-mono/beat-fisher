@@ -1,0 +1,381 @@
+accuracy 'Bullseye Bass (Accuracy)' 40 Smooth [Teleporting,Chameleon]
+balanced 'Seesaw Sunfish (Balanced)' 136 Mixed [Spinny]
+challenge 'Tryhard Trout (Challenge)' 7 Mixed [Spinny]
+dance-style 'Boogie Betta (Dance)' 64 Smooth [Dancer]
+fitness 'Swole Salmon (Fitness)' 10 Smooth [Chonky]
+poodle 'Poodlefish (Poodle)' 5 Smooth [Dancer]
+speed 'Turbo Tuna (Speed)' 21 Dart [Spinny]
+tech 'Pretzel Squid (Tech)' 69 Dart [Teleporting]
+(wild) 'Wild Mudskipper' 1000  []
+alternative 'Alternative' 'Moody' 17
+ambient 'Ambient' 'Sleepy' 5
+anime 'Anime' 'Sparkle-Eyed' 37
+classical-orchestral 'Classical' 'Monocled' 2
+comedy-meme 'Comedy & Meme' 'Derpy' 11
+dance 'Dance' 'Disco' 31
+drum-and-bass 'Drum & Bass' 'Jungle' 9
+dubstep 'Dubstep' 'Wub-Wub' 21
+electronic 'Electronic' 'Beep-Boop' 78
+folk-acoustic 'Folk & Acoustic' 'Barefoot' 4
+funk-disco 'Funk & Disco' 'Bell-Bottomed' 5
+hardcore 'Hardcore' 'Unhinged' 11
+hip-hop-rap 'Hip Hop & Rap' 'Drippy' 12
+holiday 'Holiday' 'Tinsel' 2
+house 'House' 'Glowstick' 12
+indie 'Indie' 'Beanie' 12
+instrumental 'Instrumental' 'Kazoo' 3
+j-pop 'J-Pop' 'Kawaii' 41
+j-rock 'J-Rock' 'Spiky-Haired' 9
+jazz 'Jazz' 'Jazz-Handed' 4
+k-pop 'K-Pop' 'Finger-Heart' 15
+kids-family 'Kids & Family' 'Wiggly' 3
+metal 'Metal' 'Headbanging' 19
+nightcore 'Nightcore' 'Chipmunk' 2
+pop 'Pop' 'Bubblegum' 50
+punk 'Punk' 'Mohawked' 2
+rb 'R&B' 'Velvet' 3
+rock 'Rock' 'Air-Guitar' 23
+soul 'Soul' 'Big-Hearted' 3
+speedcore 'Speedcore' 'Over-Caffeinated' 6
+swing 'Swing' 'Zoot-Suited' 1
+techno 'Techno' 'Strobe-Lit' 3
+trance 'Trance' 'Hypnotized' 1
+tv-movie-soundtrack 'TV & Film' 'Popcorn' 14
+video-game-soundtrack 'Video Game' '8-Bit' 33
+vocaloid 'Vocaloid' 'Twin-Tailed' 10
+Vanilla Bullseye Bass | no genre tag
+8-Bit Bullseye Bass | Video Game
+Air-Guitar Bullseye Bass | Rock
+Barefoot Bullseye Bass | Folk & Acoustic
+Beanie Bullseye Bass | Indie
+Beep-Boop Bullseye Bass | Electronic
+Bell-Bottomed Bullseye Bass | Funk & Disco
+Big-Hearted Bullseye Bass | Soul
+Bubblegum Bullseye Bass | Pop
+Chipmunk Bullseye Bass | Nightcore
+Derpy Bullseye Bass | Comedy & Meme
+Disco Bullseye Bass | Dance
+Drippy Bullseye Bass | Hip Hop & Rap
+Finger-Heart Bullseye Bass | K-Pop
+Glowstick Bullseye Bass | House
+Headbanging Bullseye Bass | Metal
+Hypnotized Bullseye Bass | Trance
+Jazz-Handed Bullseye Bass | Jazz
+Jungle Bullseye Bass | Drum & Bass
+Kawaii Bullseye Bass | J-Pop
+Kazoo Bullseye Bass | Instrumental
+Mohawked Bullseye Bass | Punk
+Monocled Bullseye Bass | Classical
+Moody Bullseye Bass | Alternative
+Over-Caffeinated Bullseye Bass | Speedcore
+Popcorn Bullseye Bass | TV & Film
+Sleepy Bullseye Bass | Ambient
+Sparkle-Eyed Bullseye Bass | Anime
+Spiky-Haired Bullseye Bass | J-Rock
+Strobe-Lit Bullseye Bass | Techno
+Tinsel Bullseye Bass | Holiday
+Twin-Tailed Bullseye Bass | Vocaloid
+Unhinged Bullseye Bass | Hardcore
+Velvet Bullseye Bass | R&B
+Wiggly Bullseye Bass | Kids & Family
+Wub-Wub Bullseye Bass | Dubstep
+Zoot-Suited Bullseye Bass | Swing
+Vanilla Seesaw Sunfish | no genre tag
+8-Bit Seesaw Sunfish | Video Game
+Air-Guitar Seesaw Sunfish | Rock
+Barefoot Seesaw Sunfish | Folk & Acoustic
+Beanie Seesaw Sunfish | Indie
+Beep-Boop Seesaw Sunfish | Electronic
+Bell-Bottomed Seesaw Sunfish | Funk & Disco
+Big-Hearted Seesaw Sunfish | Soul
+Bubblegum Seesaw Sunfish | Pop
+Chipmunk Seesaw Sunfish | Nightcore
+Derpy Seesaw Sunfish | Comedy & Meme
+Disco Seesaw Sunfish | Dance
+Drippy Seesaw Sunfish | Hip Hop & Rap
+Finger-Heart Seesaw Sunfish | K-Pop
+Glowstick Seesaw Sunfish | House
+Headbanging Seesaw Sunfish | Metal
+Hypnotized Seesaw Sunfish | Trance
+Jazz-Handed Seesaw Sunfish | Jazz
+Jungle Seesaw Sunfish | Drum & Bass
+Kawaii Seesaw Sunfish | J-Pop
+Kazoo Seesaw Sunfish | Instrumental
+Mohawked Seesaw Sunfish | Punk
+Monocled Seesaw Sunfish | Classical
+Moody Seesaw Sunfish | Alternative
+Over-Caffeinated Seesaw Sunfish | Speedcore
+Popcorn Seesaw Sunfish | TV & Film
+Sleepy Seesaw Sunfish | Ambient
+Sparkle-Eyed Seesaw Sunfish | Anime
+Spiky-Haired Seesaw Sunfish | J-Rock
+Strobe-Lit Seesaw Sunfish | Techno
+Tinsel Seesaw Sunfish | Holiday
+Twin-Tailed Seesaw Sunfish | Vocaloid
+Unhinged Seesaw Sunfish | Hardcore
+Velvet Seesaw Sunfish | R&B
+Wiggly Seesaw Sunfish | Kids & Family
+Wub-Wub Seesaw Sunfish | Dubstep
+Zoot-Suited Seesaw Sunfish | Swing
+Vanilla Tryhard Trout | no genre tag
+8-Bit Tryhard Trout | Video Game
+Air-Guitar Tryhard Trout | Rock
+Barefoot Tryhard Trout | Folk & Acoustic
+Beanie Tryhard Trout | Indie
+Beep-Boop Tryhard Trout | Electronic
+Bell-Bottomed Tryhard Trout | Funk & Disco
+Big-Hearted Tryhard Trout | Soul
+Bubblegum Tryhard Trout | Pop
+Chipmunk Tryhard Trout | Nightcore
+Derpy Tryhard Trout | Comedy & Meme
+Disco Tryhard Trout | Dance
+Drippy Tryhard Trout | Hip Hop & Rap
+Finger-Heart Tryhard Trout | K-Pop
+Glowstick Tryhard Trout | House
+Headbanging Tryhard Trout | Metal
+Hypnotized Tryhard Trout | Trance
+Jazz-Handed Tryhard Trout | Jazz
+Jungle Tryhard Trout | Drum & Bass
+Kawaii Tryhard Trout | J-Pop
+Kazoo Tryhard Trout | Instrumental
+Mohawked Tryhard Trout | Punk
+Monocled Tryhard Trout | Classical
+Moody Tryhard Trout | Alternative
+Over-Caffeinated Tryhard Trout | Speedcore
+Popcorn Tryhard Trout | TV & Film
+Sleepy Tryhard Trout | Ambient
+Sparkle-Eyed Tryhard Trout | Anime
+Spiky-Haired Tryhard Trout | J-Rock
+Strobe-Lit Tryhard Trout | Techno
+Tinsel Tryhard Trout | Holiday
+Twin-Tailed Tryhard Trout | Vocaloid
+Unhinged Tryhard Trout | Hardcore
+Velvet Tryhard Trout | R&B
+Wiggly Tryhard Trout | Kids & Family
+Wub-Wub Tryhard Trout | Dubstep
+Zoot-Suited Tryhard Trout | Swing
+Vanilla Boogie Betta | no genre tag
+8-Bit Boogie Betta | Video Game
+Air-Guitar Boogie Betta | Rock
+Barefoot Boogie Betta | Folk & Acoustic
+Beanie Boogie Betta | Indie
+Beep-Boop Boogie Betta | Electronic
+Bell-Bottomed Boogie Betta | Funk & Disco
+Big-Hearted Boogie Betta | Soul
+Bubblegum Boogie Betta | Pop
+Chipmunk Boogie Betta | Nightcore
+Derpy Boogie Betta | Comedy & Meme
+Disco Boogie Betta | Dance
+Drippy Boogie Betta | Hip Hop & Rap
+Finger-Heart Boogie Betta | K-Pop
+Glowstick Boogie Betta | House
+Headbanging Boogie Betta | Metal
+Hypnotized Boogie Betta | Trance
+Jazz-Handed Boogie Betta | Jazz
+Jungle Boogie Betta | Drum & Bass
+Kawaii Boogie Betta | J-Pop
+Kazoo Boogie Betta | Instrumental
+Mohawked Boogie Betta | Punk
+Monocled Boogie Betta | Classical
+Moody Boogie Betta | Alternative
+Over-Caffeinated Boogie Betta | Speedcore
+Popcorn Boogie Betta | TV & Film
+Sleepy Boogie Betta | Ambient
+Sparkle-Eyed Boogie Betta | Anime
+Spiky-Haired Boogie Betta | J-Rock
+Strobe-Lit Boogie Betta | Techno
+Tinsel Boogie Betta | Holiday
+Twin-Tailed Boogie Betta | Vocaloid
+Unhinged Boogie Betta | Hardcore
+Velvet Boogie Betta | R&B
+Wiggly Boogie Betta | Kids & Family
+Wub-Wub Boogie Betta | Dubstep
+Zoot-Suited Boogie Betta | Swing
+Vanilla Swole Salmon | no genre tag
+8-Bit Swole Salmon | Video Game
+Air-Guitar Swole Salmon | Rock
+Barefoot Swole Salmon | Folk & Acoustic
+Beanie Swole Salmon | Indie
+Beep-Boop Swole Salmon | Electronic
+Bell-Bottomed Swole Salmon | Funk & Disco
+Big-Hearted Swole Salmon | Soul
+Bubblegum Swole Salmon | Pop
+Chipmunk Swole Salmon | Nightcore
+Derpy Swole Salmon | Comedy & Meme
+Disco Swole Salmon | Dance
+Drippy Swole Salmon | Hip Hop & Rap
+Finger-Heart Swole Salmon | K-Pop
+Glowstick Swole Salmon | House
+Headbanging Swole Salmon | Metal
+Hypnotized Swole Salmon | Trance
+Jazz-Handed Swole Salmon | Jazz
+Jungle Swole Salmon | Drum & Bass
+Kawaii Swole Salmon | J-Pop
+Kazoo Swole Salmon | Instrumental
+Mohawked Swole Salmon | Punk
+Monocled Swole Salmon | Classical
+Moody Swole Salmon | Alternative
+Over-Caffeinated Swole Salmon | Speedcore
+Popcorn Swole Salmon | TV & Film
+Sleepy Swole Salmon | Ambient
+Sparkle-Eyed Swole Salmon | Anime
+Spiky-Haired Swole Salmon | J-Rock
+Strobe-Lit Swole Salmon | Techno
+Tinsel Swole Salmon | Holiday
+Twin-Tailed Swole Salmon | Vocaloid
+Unhinged Swole Salmon | Hardcore
+Velvet Swole Salmon | R&B
+Wiggly Swole Salmon | Kids & Family
+Wub-Wub Swole Salmon | Dubstep
+Zoot-Suited Swole Salmon | Swing
+Vanilla Poodlefish | no genre tag
+8-Bit Poodlefish | Video Game
+Air-Guitar Poodlefish | Rock
+Barefoot Poodlefish | Folk & Acoustic
+Beanie Poodlefish | Indie
+Beep-Boop Poodlefish | Electronic
+Bell-Bottomed Poodlefish | Funk & Disco
+Big-Hearted Poodlefish | Soul
+Bubblegum Poodlefish | Pop
+Chipmunk Poodlefish | Nightcore
+Derpy Poodlefish | Comedy & Meme
+Disco Poodlefish | Dance
+Drippy Poodlefish | Hip Hop & Rap
+Finger-Heart Poodlefish | K-Pop
+Glowstick Poodlefish | House
+Headbanging Poodlefish | Metal
+Hypnotized Poodlefish | Trance
+Jazz-Handed Poodlefish | Jazz
+Jungle Poodlefish | Drum & Bass
+Kawaii Poodlefish | J-Pop
+Kazoo Poodlefish | Instrumental
+Mohawked Poodlefish | Punk
+Monocled Poodlefish | Classical
+Moody Poodlefish | Alternative
+Over-Caffeinated Poodlefish | Speedcore
+Popcorn Poodlefish | TV & Film
+Sleepy Poodlefish | Ambient
+Sparkle-Eyed Poodlefish | Anime
+Spiky-Haired Poodlefish | J-Rock
+Strobe-Lit Poodlefish | Techno
+Tinsel Poodlefish | Holiday
+Twin-Tailed Poodlefish | Vocaloid
+Unhinged Poodlefish | Hardcore
+Velvet Poodlefish | R&B
+Wiggly Poodlefish | Kids & Family
+Wub-Wub Poodlefish | Dubstep
+Zoot-Suited Poodlefish | Swing
+Vanilla Turbo Tuna | no genre tag
+8-Bit Turbo Tuna | Video Game
+Air-Guitar Turbo Tuna | Rock
+Barefoot Turbo Tuna | Folk & Acoustic
+Beanie Turbo Tuna | Indie
+Beep-Boop Turbo Tuna | Electronic
+Bell-Bottomed Turbo Tuna | Funk & Disco
+Big-Hearted Turbo Tuna | Soul
+Bubblegum Turbo Tuna | Pop
+Chipmunk Turbo Tuna | Nightcore
+Derpy Turbo Tuna | Comedy & Meme
+Disco Turbo Tuna | Dance
+Drippy Turbo Tuna | Hip Hop & Rap
+Finger-Heart Turbo Tuna | K-Pop
+Glowstick Turbo Tuna | House
+Headbanging Turbo Tuna | Metal
+Hypnotized Turbo Tuna | Trance
+Jazz-Handed Turbo Tuna | Jazz
+Jungle Turbo Tuna | Drum & Bass
+Kawaii Turbo Tuna | J-Pop
+Kazoo Turbo Tuna | Instrumental
+Mohawked Turbo Tuna | Punk
+Monocled Turbo Tuna | Classical
+Moody Turbo Tuna | Alternative
+Over-Caffeinated Turbo Tuna | Speedcore
+Popcorn Turbo Tuna | TV & Film
+Sleepy Turbo Tuna | Ambient
+Sparkle-Eyed Turbo Tuna | Anime
+Spiky-Haired Turbo Tuna | J-Rock
+Strobe-Lit Turbo Tuna | Techno
+Tinsel Turbo Tuna | Holiday
+Twin-Tailed Turbo Tuna | Vocaloid
+Unhinged Turbo Tuna | Hardcore
+Velvet Turbo Tuna | R&B
+Wiggly Turbo Tuna | Kids & Family
+Wub-Wub Turbo Tuna | Dubstep
+Zoot-Suited Turbo Tuna | Swing
+Vanilla Pretzel Squid | no genre tag
+8-Bit Pretzel Squid | Video Game
+Air-Guitar Pretzel Squid | Rock
+Barefoot Pretzel Squid | Folk & Acoustic
+Beanie Pretzel Squid | Indie
+Beep-Boop Pretzel Squid | Electronic
+Bell-Bottomed Pretzel Squid | Funk & Disco
+Big-Hearted Pretzel Squid | Soul
+Bubblegum Pretzel Squid | Pop
+Chipmunk Pretzel Squid | Nightcore
+Derpy Pretzel Squid | Comedy & Meme
+Disco Pretzel Squid | Dance
+Drippy Pretzel Squid | Hip Hop & Rap
+Finger-Heart Pretzel Squid | K-Pop
+Glowstick Pretzel Squid | House
+Headbanging Pretzel Squid | Metal
+Hypnotized Pretzel Squid | Trance
+Jazz-Handed Pretzel Squid | Jazz
+Jungle Pretzel Squid | Drum & Bass
+Kawaii Pretzel Squid | J-Pop
+Kazoo Pretzel Squid | Instrumental
+Mohawked Pretzel Squid | Punk
+Monocled Pretzel Squid | Classical
+Moody Pretzel Squid | Alternative
+Over-Caffeinated Pretzel Squid | Speedcore
+Popcorn Pretzel Squid | TV & Film
+Sleepy Pretzel Squid | Ambient
+Sparkle-Eyed Pretzel Squid | Anime
+Spiky-Haired Pretzel Squid | J-Rock
+Strobe-Lit Pretzel Squid | Techno
+Tinsel Pretzel Squid | Holiday
+Twin-Tailed Pretzel Squid | Vocaloid
+Unhinged Pretzel Squid | Hardcore
+Velvet Pretzel Squid | R&B
+Wiggly Pretzel Squid | Kids & Family
+Wub-Wub Pretzel Squid | Dubstep
+Zoot-Suited Pretzel Squid | Swing
+Goofy Goby | untagged · under 5 NPS
+Chaos Catfish | untagged · 5–7 NPS
+Cryptid Coelacanth | untagged · 7–9 NPS
+Mythic Megamouth | untagged · 9+ NPS
+8-Bit Mudskipper | Video Game
+Air-Guitar Mudskipper | Rock
+Barefoot Mudskipper | Folk & Acoustic
+Beanie Mudskipper | Indie
+Beep-Boop Mudskipper | Electronic
+Bell-Bottomed Mudskipper | Funk & Disco
+Big-Hearted Mudskipper | Soul
+Bubblegum Mudskipper | Pop
+Chipmunk Mudskipper | Nightcore
+Derpy Mudskipper | Comedy & Meme
+Disco Mudskipper | Dance
+Drippy Mudskipper | Hip Hop & Rap
+Finger-Heart Mudskipper | K-Pop
+Glowstick Mudskipper | House
+Headbanging Mudskipper | Metal
+Hypnotized Mudskipper | Trance
+Jazz-Handed Mudskipper | Jazz
+Jungle Mudskipper | Drum & Bass
+Kawaii Mudskipper | J-Pop
+Kazoo Mudskipper | Instrumental
+Mohawked Mudskipper | Punk
+Monocled Mudskipper | Classical
+Moody Mudskipper | Alternative
+Over-Caffeinated Mudskipper | Speedcore
+Popcorn Mudskipper | TV & Film
+Sleepy Mudskipper | Ambient
+Sparkle-Eyed Mudskipper | Anime
+Spiky-Haired Mudskipper | J-Rock
+Strobe-Lit Mudskipper | Techno
+Tinsel Mudskipper | Holiday
+Twin-Tailed Mudskipper | Vocaloid
+Unhinged Mudskipper | Hardcore
+Velvet Mudskipper | R&B
+Wiggly Mudskipper | Kids & Family
+Wub-Wub Mudskipper | Dubstep
+Zoot-Suited Mudskipper | Swing

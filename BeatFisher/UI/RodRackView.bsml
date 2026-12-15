@@ -1,0 +1,33 @@
+<bg xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:noNamespaceSchemaLocation='https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd'>
+  <vertical bg='round-rect-panel' bg-color='#0b2238' pad='2' spacing='0.5' horizontal-fit='PreferredSize' vertical-fit='PreferredSize' child-expand-height='false'>
+    <text text-key='BF_UI_RODS' active='~expanded' font-size='3' font-color='#9fb3c8' align='Center' preferred-height='4' />
+    <horizontal spacing='1' child-expand-width='false' child-align='MiddleCenter' preferred-height='8'>
+      <button text='←' on-click='prev' active='~expanded' preferred-width='8' preferred-height='8' />
+      <!-- Tap the name for a drop-down list of every rod (it stands in for the stats and description) -->
+      <clickable-text id='rod-name' text='' on-click='toggle-list' font-size='4.4' align='Center' preferred-width='30' word-wrapping='false' overflow-mode='Ellipsis' />
+      <button text='→' on-click='next' active='~expanded' preferred-width='8' preferred-height='8' />
+    </horizontal>
+    <vertical active='~show-body' spacing='0.5' child-expand-height='false' vertical-fit='PreferredSize'>
+      <!-- Stat rows: a label and a 7-segment bar (segments built in code; the 4th is neutral) -->
+      <horizontal spacing='2' child-expand-width='false' child-align='MiddleCenter' preferred-height='4.2'>
+        <text id='label-0' text-key='BF_RODSTAT_HANDLING' font-size='2.8' font-color='#c8d6e5' align='Right' preferred-width='15' />
+        <horizontal id='bar-0' spacing='0.5' child-expand-width='false' child-align='MiddleLeft' preferred-width='27' preferred-height='2.8' />
+      </horizontal>
+      <horizontal spacing='2' child-expand-width='false' child-align='MiddleCenter' preferred-height='4.2'>
+        <text id='label-1' text-key='BF_RODSTAT_CATCHZONE' font-size='2.8' font-color='#c8d6e5' align='Right' preferred-width='15' />
+        <horizontal id='bar-1' spacing='0.5' child-expand-width='false' child-align='MiddleLeft' preferred-width='27' preferred-height='2.8' />
+      </horizontal>
+      <horizontal spacing='2' child-expand-width='false' child-align='MiddleCenter' preferred-height='4.2'>
+        <text id='label-2' text-key='BF_RODSTAT_REELSPEED' font-size='2.8' font-color='#c8d6e5' align='Right' preferred-width='15' />
+        <horizontal id='bar-2' spacing='0.5' child-expand-width='false' child-align='MiddleLeft' preferred-width='27' preferred-height='2.8' />
+      </horizontal>
+      <horizontal spacing='2' child-expand-width='false' child-align='MiddleCenter' preferred-height='4.2'>
+        <text id='label-3' text-key='BF_RODSTAT_BITESPEED' font-size='2.8' font-color='#c8d6e5' align='Right' preferred-width='15' />
+        <horizontal id='bar-3' spacing='0.5' child-expand-width='false' child-align='MiddleLeft' preferred-width='27' preferred-height='2.8' />
+      </horizontal>
+      <!-- Wraps to two lines; its width is pinned in code (TextMeshPro's unwrapped width would stretch the panel) -->
+      <text id='rod-desc' text='' active='~expanded' font-size='2.6' font-color='#c8d6e5' align='Center' word-wrapping='true' preferred-width='48' preferred-height='6.5' />
+    </vertical>
+    <list id='rod-list' active='~list-open' list-style='Simple' visible-cells='5' cell-size='5' list-width='48' show-scrollbar='true' select-cell='list-picked' />
+  </vertical>
+</bg>

@@ -1,0 +1,35 @@
+// The baits, in the order the picker lists them. What unlocks each is in ladder.json; its name and description are in strings.csv.
+//
+// filter: what the bait asks BeatSaver for. Everything is optional: curated, fullSpread, chroma, noodle, vivify (true), leaderboard
+//   (Ranked, BeatLeader, ScoreSaber), tags ("tech", "a|b" for either), minNps and maxNps (any one difficulty), minSeconds and maxSeconds (song length),
+//   uploadedWithinMonths, uploadedBefore ("2020-01-01"). hardestNpsAtMost, hardestNpsAbove and hardestNpsBelow also check the map's hardest difficulty,
+//   since BeatSaver's search matches single difficulties.
+//   Baits only add filters: they never loosen the pond's rating and upvote floors, so a niche bait just finds fewer maps.
+// requires: the mod its maps need; without it the bait grays out with "Needs ...". Chroma maps play fine without Chroma, so the Rainbow Lure has none.
+// choice: an extra choice the player makes (Fish/BaitChoices/). Only "genre" exists so far.
+// retired: no longer offered, but old catches still read right. Keep these rather than deleting them.
+{
+  "schemaVersion": 1,
+  "baits": [
+    { "id": "classic", "color": "#F28C99" },
+    { "id": "curated", "color": "#8CD9D9", "filter": { "curated": true } },
+    { "id": "ranked", "color": "#FFD140", "filter": { "leaderboard": "Ranked" } },
+    { "id": "chill", "color": "#8CD9A6", "filter": { "maxNps": 4, "hardestNpsAtMost": 4 } },
+    { "id": "steady", "color": "#D9D966", "filter": { "minNps": 4, "maxNps": 7, "hardestNpsAbove": 4, "hardestNpsBelow": 7 } },
+    { "id": "speed", "color": "#FF734C", "filter": { "minNps": 7 } },
+    { "id": "tech", "color": "#73BFFF", "filter": { "tags": "tech" } },
+    { "id": "dance", "color": "#D980FF", "filter": { "tags": "dance-style|dance" } },
+    { "id": "short", "color": "#FFBF73", "filter": { "maxSeconds": 120 } },
+    { "id": "long", "color": "#668CF2", "filter": { "minSeconds": 300 } },
+    { "id": "fresh", "color": "#99FF80", "filter": { "uploadedWithinMonths": 3 } },
+    { "id": "fossil", "color": "#CCB28C", "filter": { "uploadedBefore": "2020-01-01" } },
+    { "id": "buffet", "color": "#F29980", "filter": { "fullSpread": true } },
+    { "id": "genre", "color": "#F273A6", "choice": "genre" },
+    { "id": "chroma", "color": "#FF80D9", "filter": { "chroma": true } },
+    { "id": "noodle", "color": "#FFE08C", "filter": { "noodle": true }, "requires": { "plugin": "NoodleExtensions", "name": "Noodle Extensions" } },
+    { "id": "vivify", "color": "#73FFD9", "filter": { "vivify": true }, "requires": { "plugin": "Vivify", "name": "Vivify" } },
+
+    { "id": "fishy", "color": "#66CCF2", "retired": true },
+    { "id": "mystery", "color": "#B28CFF", "retired": true }
+  ]
+}

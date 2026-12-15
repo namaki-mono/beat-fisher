@@ -1,0 +1,59 @@
+<bg xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:noNamespaceSchemaLocation='https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd'>
+  <!-- The game's own setting rows, like the Settings panel: label left, ← value → right. Each row has a fixed cell on its
+       right for the Custom color button (empty on the Dock tab), so every row lines up. Rows, cells and both pages are
+       pinned in code (fixed sizes at layout priority 2), so the rows stack evenly and the tabs and buttons never move. -->
+  <vertical spacing='2' pad-top='3' pad-left='4' pad-right='4' child-expand-height='false' child-align='UpperCenter'>
+    <text-segments id='tabs' contents='tabs' select-cell='tab-selected' preferred-width='50' preferred-height='7' />
+
+    <vertical id='rod-page' spacing='1' child-expand-height='false' child-align='UpperCenter'>
+      <horizontal id='row-0' spacing='1' child-expand-width='false' child-align='MiddleCenter'>
+        <list-setting id='look-0' text-key='BF_COSMETIC_BOBBER' value='look-0' options='looks-0' formatter='format' apply-on-change='true' bind-value='true' />
+        <horizontal id='cell-0'><button id='color-0' text='■' on-click='color-0' preferred-width='9' preferred-height='7' /></horizontal>
+      </horizontal>
+      <horizontal id='row-1' spacing='1' child-expand-width='false' child-align='MiddleCenter'>
+        <list-setting id='look-1' text-key='BF_COSMETIC_LINE' value='look-1' options='looks-1' formatter='format' apply-on-change='true' bind-value='true' />
+        <horizontal id='cell-1'><button id='color-1' text='■' on-click='color-1' preferred-width='9' preferred-height='7' /></horizontal>
+      </horizontal>
+      <horizontal id='row-2' spacing='1' child-expand-width='false' child-align='MiddleCenter'>
+        <list-setting id='look-2' text-key='BF_COSMETIC_TIP_GLOW' value='look-2' options='looks-2' formatter='format' apply-on-change='true' bind-value='true' />
+        <horizontal id='cell-2'><button id='color-2' text='■' on-click='color-2' preferred-width='9' preferred-height='7' /></horizontal>
+      </horizontal>
+      <horizontal id='row-3' spacing='1' child-expand-width='false' child-align='MiddleCenter'>
+        <list-setting id='look-3' text-key='BF_COSMETIC_ROD_COLOR' value='look-3' options='looks-3' formatter='format' apply-on-change='true' bind-value='true' />
+        <horizontal id='cell-3'><button id='color-3' text='■' on-click='color-3' preferred-width='9' preferred-height='7' /></horizontal>
+      </horizontal>
+    </vertical>
+
+    <vertical id='dock-page' spacing='1' child-expand-height='false' child-align='UpperCenter'>
+      <horizontal id='row-4' spacing='1' child-expand-width='false' child-align='MiddleCenter'>
+        <list-setting id='skin-0' text-key='BF_UI_TACKLE_BOX' value='skin-0' options='skins-0' formatter='format' apply-on-change='true' bind-value='true' />
+        <horizontal id='cell-4' />
+      </horizontal>
+      <horizontal id='row-5' spacing='1' child-expand-width='false' child-align='MiddleCenter'>
+        <list-setting id='skin-1' text-key='BF_UI_ROD_CONTAINER' value='skin-1' options='skins-1' formatter='format' apply-on-change='true' bind-value='true' />
+        <horizontal id='cell-5' />
+      </horizontal>
+      <horizontal id='row-6' spacing='1' child-expand-width='false' child-align='MiddleCenter'>
+        <list-setting id='decor-0' text-key='BF_DECOR_SPOT_LEFT' value='decor-0' options='decors-0' formatter='format' apply-on-change='true' bind-value='true' />
+        <horizontal id='cell-6' />
+      </horizontal>
+      <horizontal id='row-7' spacing='1' child-expand-width='false' child-align='MiddleCenter'>
+        <list-setting id='decor-1' text-key='BF_DECOR_SPOT_RIGHT' value='decor-1' options='decors-1' formatter='format' apply-on-change='true' bind-value='true' />
+        <horizontal id='cell-7' />
+      </horizontal>
+      <horizontal id='row-8' spacing='1' child-expand-width='false' child-align='MiddleCenter'>
+        <list-setting id='decor-2' text-key='BF_DECOR_SPOT_WATER' value='decor-2' options='decors-2' formatter='format' apply-on-change='true' bind-value='true' />
+        <horizontal id='cell-8' />
+      </horizontal>
+    </vertical>
+
+    <horizontal spacing='3' child-expand-width='false' child-align='MiddleCenter' preferred-height='8'>
+      <button text-key='BF_UI_RESET' on-click='reset' preferred-width='34' preferred-height='8' />
+      <button text-key='BF_UI_JOURNAL' on-click='journal' preferred-width='26' preferred-height='8' />
+    </horizontal>
+  </vertical>
+
+  <!-- One picker for every slot: the color button sets which slot it edits, then opens it -->
+  <modal-color-picker value='picker-color' show-event='show-picker' click-off-closes='false' color-change='picker-changed'
+                      on-done='picker-done' on-cancel='picker-cancel' />
+</bg>

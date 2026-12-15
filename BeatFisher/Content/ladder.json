@@ -1,0 +1,41 @@
+// What unlocks when: the one place to read and change progression. Everything that can be unlocked appears here exactly once.
+// Ids are kind:id, where the kind is rod, bait, look, skin or decor. Within a level, the order here is the order the banner lists them.
+// Run `dotnet run --project tools/BeatFisher.Tools -- ladder` for a table with names.
+{
+  "schemaVersion": 1,
+
+  "starters": ["rod:twig", "bait:classic", "skin:classic", "skin:barrel"],
+
+  "levels": {
+    "2": ["bait:curated", "bait:ranked"],
+    "3": ["rod:bamboo"],
+    "4": ["bait:chill", "bait:steady", "bait:speed"],
+    "5": ["rod:magnet"],
+    "6": ["look:bobber", "look:line"],
+    "7": ["bait:tech", "bait:dance"],
+    "8": ["rod:carbon"],
+    "9": ["bait:short", "bait:long"],
+    "10": ["rod:heavy"],
+    "11": ["bait:fresh", "bait:fossil"],
+    "12": ["rod:whip"],
+    "13": ["bait:buffet", "bait:genre"],
+    "14": ["rod:lucky"],
+    "15": ["bait:chroma", "bait:noodle", "bait:vivify"],
+    "16": ["look:tip_glow", "look:rod_color"],
+    "17": ["rod:combo"],
+    "18": ["skin:toolbox", "skin:crate"],
+    "19": ["decor:lantern"],
+    "20": ["rod:glass"],
+    "21": ["skin:cooler", "skin:bucket"],
+    "22": ["skin:lunchbox"],
+    "23": ["decor:duck"]
+  },
+
+  // Fishing log goals, counted from the Career journal (the goals themselves are in Fish/Milestone.cs)
+  "milestones": {
+    "golden_fish": ["skin:chest"],
+    "giant_fish": ["decor:plaque"],
+    "species_logged": ["decor:aquarium"],
+    "escapes": ["decor:seagull"]
+  }
+}

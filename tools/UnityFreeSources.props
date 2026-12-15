@@ -1,0 +1,41 @@
+<Project>
+  <!-- The mod's game logic that runs without Unity: compiled into the tests and tools (the mod itself is net48 and needs the game's DLLs). -->
+  <PropertyGroup>
+    <ModDir>$(MSBuildThisFileDirectory)..\BeatFisher\</ModDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(ModDir)Content\balance.json" LogicalName="BeatFisher.Content.balance.json" />
+    <EmbeddedResource Include="$(ModDir)Content\strings.csv" LogicalName="BeatFisher.Content.strings.csv" />
+    <EmbeddedResource Include="$(ModDir)Content\ladder.json" LogicalName="BeatFisher.Content.ladder.json" />
+    <EmbeddedResource Include="$(ModDir)Content\rods.json" LogicalName="BeatFisher.Content.rods.json" />
+    <EmbeddedResource Include="$(ModDir)Content\baits.json" LogicalName="BeatFisher.Content.baits.json" />
+    <Compile Include="$(ModDir)Content\Code\ContentDb.cs" Link="Mod\ContentDb.cs" />
+    <Compile Include="$(ModDir)Minigame\Perks\*.cs" Link="Mod\%(Filename)%(Extension)" />
+    <Compile Include="$(ModDir)Minigame\Traits\*.cs" Link="Mod\%(Filename)%(Extension)" />
+    <Compile Include="$(ModDir)Fish\BaitChoices\*.cs" Link="Mod\%(Filename)%(Extension)" />
+    <Compile Include="$(ModDir)Content\Code\Ladder.cs" Link="Mod\Ladder.cs" />
+    <Compile Include="$(ModDir)Content\Code\ContentValidator.cs" Link="Mod\ContentValidator.cs" />
+    <Compile Include="$(ModDir)Fish\Unlock.cs" Link="Mod\Unlock.cs" />
+    <Compile Include="$(ModDir)Content\Code\Tuning.cs" Link="Mod\Tuning.cs" />
+    <Compile Include="$(ModDir)Content\Code\Loc.cs" Link="Mod\Loc.cs" />
+    <Compile Include="$(ModDir)Minigame\CatchMinigame.cs" Link="Mod\CatchMinigame.cs" />
+    <Compile Include="$(ModDir)Minigame\CatchTuning.cs" Link="Mod\CatchTuning.cs" />
+    <Compile Include="$(ModDir)Fish\FishProfile.cs" Link="Mod\FishProfile.cs" />
+    <Compile Include="$(ModDir)Fish\FishProfileFactory.cs" Link="Mod\FishProfileFactory.cs" />
+    <Compile Include="$(ModDir)Fish\FishTrait.cs" Link="Mod\FishTrait.cs" />
+    <Compile Include="$(ModDir)Fish\FishWeight.cs" Link="Mod\FishWeight.cs" />
+    <Compile Include="$(ModDir)Fish\RodStats.cs" Link="Mod\RodStats.cs" />
+    <Compile Include="$(ModDir)Fish\RodType.cs" Link="Mod\RodType.cs" />
+    <Compile Include="$(ModDir)Fish\Species.cs" Link="Mod\Species.cs" />
+    <Compile Include="$(ModDir)BeatSaver\BeatSaverModels.cs" Link="Mod\BeatSaverModels.cs" />
+    <Compile Include="$(ModDir)Core\BiteSchedule.cs" Link="Mod\BiteSchedule.cs" />
+    <Compile Include="$(ModDir)Data\XpRules.cs" Link="Mod\XpRules.cs" />
+    <Compile Include="$(ModDir)Data\CatchRecord.cs" Link="Mod\CatchRecord.cs" />
+    <Compile Include="$(ModDir)Maps\MapRef.cs" Link="Mod\MapRef.cs" />
+    <Compile Include="$(ModDir)BeatSaver\PondQuery.cs" Link="Mod\PondQuery.cs" />
+    <Compile Include="$(ModDir)Fish\Bait.cs" Link="Mod\Bait.cs" />
+    <Compile Include="$(ModDir)Fish\Cosmetic.cs" Link="Mod\Cosmetic.cs" />
+    <Compile Include="$(ModDir)Fish\Milestone.cs" Link="Mod\Milestone.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)UnityStubs\UnityEngine.cs" Link="Mod\UnityEngine.cs" />
+  </ItemGroup>
+</Project>

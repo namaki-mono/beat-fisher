@@ -1,0 +1,618 @@
+base 30 0 0 = 0.85
+base 30 0 100 = 0.85
+base 30 0 180 = 0.85
+base 30 0 1000 = 0.85
+base 30 2 0 = 0.85
+base 30 2 100 = 0.90000004
+base 30 2 180 = 1.0600001
+base 30 2 1000 = 1.9000001
+base 30 5 0 = 0.85
+base 30 5 100 = 1.2
+base 30 5 180 = 1.6000001
+base 30 5 1000 = 3.7000003
+base 30 15 0 = 0.85
+base 30 15 100 = 2.2
+base 30 15 180 = 3.4
+base 30 15 1000 = 9.7
+base 30 200 0 = 0.85
+base 30 200 100 = 2.2
+base 30 200 180 = 3.4
+base 30 200 1000 = 9.7
+base 120 0 0 = 2.2
+base 120 0 100 = 2.2
+base 120 0 180 = 2.2
+base 120 0 1000 = 2.2
+base 120 2 0 = 2.2
+base 120 2 100 = 1.8000001
+base 120 2 180 = 1.96
+base 120 2 1000 = 2.8000002
+base 120 5 0 = 2.2
+base 120 5 100 = 2.1000001
+base 120 5 180 = 2.5
+base 120 5 1000 = 4.6000004
+base 120 15 0 = 2.2
+base 120 15 100 = 3.1
+base 120 15 180 = 4.3
+base 120 15 1000 = 10.6
+base 120 200 0 = 2.2
+base 120 200 100 = 3.1
+base 120 200 180 = 4.3
+base 120 200 1000 = 10.6
+base 180 0 0 = 3.1
+base 180 0 100 = 3.1
+base 180 0 180 = 3.1
+base 180 0 1000 = 3.1
+base 180 2 0 = 3.1
+base 180 2 100 = 2.4
+base 180 2 180 = 2.56
+base 180 2 1000 = 3.4
+base 180 5 0 = 3.1
+base 180 5 100 = 2.7
+base 180 5 180 = 3.1000001
+base 180 5 1000 = 5.2000003
+base 180 15 0 = 3.1
+base 180 15 100 = 3.7
+base 180 15 180 = 4.9
+base 180 15 1000 = 11.2
+base 180 200 0 = 3.1
+base 180 200 100 = 3.7
+base 180 200 180 = 4.9
+base 180 200 1000 = 11.2
+base 300 0 0 = 4.9
+base 300 0 100 = 4.9
+base 300 0 180 = 4.9
+base 300 0 1000 = 4.9
+base 300 2 0 = 4.9
+base 300 2 100 = 3.6000001
+base 300 2 180 = 3.7600002
+base 300 2 1000 = 4.6000004
+base 300 5 0 = 4.9
+base 300 5 100 = 3.9
+base 300 5 180 = 4.3
+base 300 5 1000 = 6.4000006
+base 300 15 0 = 4.9
+base 300 15 100 = 4.9
+base 300 15 180 = 6.1000004
+base 300 15 1000 = 12.4
+base 300 200 0 = 4.9
+base 300 200 100 = 4.9
+base 300 200 180 = 6.1000004
+base 300 200 1000 = 12.4
+base 600 0 0 = 9.4
+base 600 0 100 = 9.4
+base 600 0 180 = 9.4
+base 600 0 1000 = 9.4
+base 600 2 0 = 9.4
+base 600 2 100 = 6.6
+base 600 2 180 = 6.76
+base 600 2 1000 = 7.6000004
+base 600 5 0 = 9.4
+base 600 5 100 = 6.9
+base 600 5 180 = 7.3
+base 600 5 1000 = 9.400001
+base 600 15 0 = 9.4
+base 600 15 100 = 7.9
+base 600 15 180 = 9.1
+base 600 15 1000 = 15.4
+base 600 200 0 = 9.4
+base 600 200 100 = 7.9
+base 600 200 180 = 9.1
+base 600 200 1000 = 15.4
+base 1200 0 0 = 9.4
+base 1200 0 100 = 9.4
+base 1200 0 180 = 9.4
+base 1200 0 1000 = 9.4
+base 1200 2 0 = 9.4
+base 1200 2 100 = 6.6
+base 1200 2 180 = 6.76
+base 1200 2 1000 = 7.6000004
+base 1200 5 0 = 9.4
+base 1200 5 100 = 6.9
+base 1200 5 180 = 7.3
+base 1200 5 1000 = 9.400001
+base 1200 15 0 = 9.4
+base 1200 15 100 = 7.9
+base 1200 15 180 = 9.1
+base 1200 15 1000 = 15.4
+base 1200 200 0 = 9.4
+base 1200 200 100 = 7.9
+base 1200 200 180 = 9.1
+base 1200 200 1000 = 15.4
+variation 0.72246504 giant False
+variation 1.1530168 giant False
+variation 0.7858803 giant False
+variation 1.1803532 giant False
+variation 0.86498326 giant False
+variation 0.7275868 giant False
+variation 0.7961599 giant False
+variation 1.1500485 giant False
+variation 1.1076698 giant False
+variation 0.98692274 giant False
+variation 0.9733777 giant False
+variation 1.137715 giant False
+variation 1.0006486 giant False
+variation 0.95165396 giant False
+variation 1.1700327 giant False
+variation 0.87540114 giant False
+variation 0.83216035 giant False
+variation 0.8198409 giant False
+variation 1.1387458 giant False
+variation 0.8016445 giant False
+variation 1.0860174 giant False
+variation 0.9591278 giant False
+variation 0.9409025 giant False
+variation 1.0147668 giant False
+variation 1.037589 giant False
+variation 1.0382159 giant False
+variation 1.0644821 giant False
+variation 1.1630832 giant False
+variation 0.9907304 giant False
+variation 0.98553956 giant False
+variation 0.86567146 giant False
+variation 0.899184 giant False
+variation 0.72256994 giant False
+variation 1.16515 giant False
+variation 0.92108 giant False
+variation 1.0044142 giant False
+variation 1.0858332 giant False
+variation 0.95322454 giant False
+variation 0.8663509 giant False
+variation 0.84809995 giant False
+variation 1.0809499 giant False
+variation 1.1549903 giant False
+variation 0.985824 giant False
+variation 1.1957858 giant False
+variation 0.9787481 giant False
+variation 2.1046984 giant True
+variation 1.0279169 giant False
+variation 1.0092208 giant False
+variation 0.7071017 giant False
+variation 1.030777 giant False
+variation 0.7746475 giant False
+variation 1.089648 giant False
+variation 0.73960894 giant False
+variation 1.1212485 giant False
+variation 1.1454954 giant False
+variation 1.1306356 giant False
+variation 1.1159143 giant False
+variation 1.616585 giant True
+variation 2.0190105 giant True
+variation 0.9551195 giant False
+variation 0.87153333 giant False
+variation 1.7360454 giant True
+variation 0.79854214 giant False
+variation 1.1662966 giant False
+variation 0.7028096 giant False
+variation 0.75999033 giant False
+variation 0.95359117 giant False
+variation 0.88620365 giant False
+variation 0.9512781 giant False
+variation 0.7864006 giant False
+variation 1.1470712 giant False
+variation 1.1879451 giant False
+variation 0.7922189 giant False
+variation 1.1588172 giant False
+variation 0.9022669 giant False
+variation 1.1654598 giant False
+variation 1.163065 giant False
+variation 1.1020501 giant False
+variation 1.0848573 giant False
+variation 1.0601168 giant False
+variation 0.77770597 giant False
+variation 0.749642 giant False
+variation 1.0360008 giant False
+variation 1.1527711 giant False
+variation 1.0384848 giant False
+variation 0.97346735 giant False
+variation 1.1867739 giant False
+variation 1.9729226 giant True
+variation 0.74376446 giant False
+variation 0.8060066 giant False
+variation 2.4475582 giant True
+variation 1.1720855 giant False
+variation 0.7895214 giant False
+variation 1.1851017 giant False
+variation 0.8724665 giant False
+variation 0.7356544 giant False
+variation 0.8362148 giant False
+variation 0.8641155 giant False
+variation 1.0936922 giant False
+variation 0.74675614 giant False
+variation 0.8212546 giant False
+variation 1.1647438 giant False
+variation 0.711008 giant False
+variation 1.1471535 giant False
+variation 1.1693474 giant False
+variation 1.1991735 giant False
+variation 0.78541577 giant False
+variation 0.83906054 giant False
+variation 0.9748106 giant False
+variation 1.0009928 giant False
+variation 1.1973674 giant False
+variation 0.86893123 giant False
+variation 0.7530477 giant False
+variation 0.8002374 giant False
+variation 2.2285285 giant True
+variation 2.202113 giant True
+variation 0.84606767 giant False
+variation 1.103262 giant False
+variation 0.89832425 giant False
+variation 0.90732616 giant False
+variation 0.8789096 giant False
+variation 0.8077172 giant False
+variation 0.84409237 giant False
+variation 1.17444 giant False
+variation 1.0374138 giant False
+variation 1.1253648 giant False
+variation 0.99643826 giant False
+variation 0.81238264 giant False
+variation 1.1484882 giant False
+variation 0.76051706 giant False
+variation 0.8287701 giant False
+variation 0.8005844 giant False
+variation 1.0393437 giant False
+variation 0.74596584 giant False
+variation 1.1323385 giant False
+variation 0.91631377 giant False
+variation 0.8239817 giant False
+variation 0.73102814 giant False
+variation 0.9679893 giant False
+variation 0.75112665 giant False
+variation 0.93917173 giant False
+variation 0.8728855 giant False
+variation 0.7816393 giant False
+variation 0.84989524 giant False
+variation 1.0838741 giant False
+variation 1.1049582 giant False
+variation 0.9980036 giant False
+variation 0.9317438 giant False
+variation 1.1347504 giant False
+variation 0.85927206 giant False
+variation 0.99765503 giant False
+variation 1.068276 giant False
+variation 0.7331638 giant False
+variation 2.3891246 giant True
+variation 1.0057902 giant False
+variation 1.1775589 giant False
+variation 0.91839814 giant False
+variation 0.75822467 giant False
+variation 0.9639686 giant False
+variation 2.2852674 giant True
+variation 1.1029447 giant False
+variation 0.905285 giant False
+variation 1.0806563 giant False
+variation 0.8182863 giant False
+variation 0.9087351 giant False
+variation 0.7272822 giant False
+variation 0.7110435 giant False
+variation 1.1117718 giant False
+variation 1.131347 giant False
+variation 0.76654124 giant False
+variation 1.0337204 giant False
+variation 0.703459 giant False
+variation 0.8801549 giant False
+variation 0.91040134 giant False
+variation 1.0517051 giant False
+variation 1.178087 giant False
+variation 0.9646697 giant False
+variation 0.8883077 giant False
+variation 0.87999594 giant False
+variation 0.8711434 giant False
+variation 1.0907886 giant False
+variation 0.84722424 giant False
+variation 1.8215221 giant True
+variation 0.9671291 giant False
+variation 1.1393185 giant False
+variation 1.0978004 giant False
+variation 1.1343381 giant False
+variation 0.93350047 giant False
+variation 0.9332575 giant False
+variation 0.7944698 giant False
+variation 0.77711296 giant False
+variation 1.0623468 giant False
+variation 1.0108856 giant False
+variation 1.0579458 giant False
+variation 0.97156656 giant False
+variation 0.8738948 giant False
+variation 1.1499426 giant False
+variation 0.881776 giant False
+variation 0.84671164 giant False
+variation 0.8104562 giant False
+njs -1 = 1
+njs 0 = 1
+njs 4 = 1.3
+njs 6 = 1.3
+njs 12 = 1.0758947
+njs 16 = 1
+njs 20 = 0.92410535
+njs 24 = 0.78533745
+njs 26 = 0.7
+njs 40 = 0.7
+map  1 60 90 False: Goofy Goby | d 0.05 Sinker 0.8 kg None giant False zone 1.0375
+map  1 60 90 True: Goofy Goby | d 0.1 Sinker 1 kg Chameleon giant False zone 1.0375
+map  1 60 130 False: Goofy Goby | d 0.05 Mixed 2.4 kg None giant True zone 1.0375
+map  1 60 130 True: Goofy Goby | d 0.1 Smooth 0.8 kg None giant False zone 1.0375
+map  1 60 200 False: Goofy Goby | d 0.05 Floater 2 kg None giant True zone 1.0375
+map  1 60 200 True: Goofy Goby | d 0.1 Floater 1.1 kg None giant False zone 1.0375
+map  1 200 90 False: Goofy Goby | d 0.05 Sinker 3 kg Teleporting giant False zone 1.0375
+map  1 200 90 True: Goofy Goby | d 0.12666667 Sinker 2.1 kg None giant False zone 1.0375
+map  1 200 130 False: Goofy Goby | d 0.05 Mixed 2.5 kg None giant False zone 1.0375
+map  1 200 130 True: Goofy Goby | d 0.12666667 Smooth 2.9 kg None giant False zone 1.0375
+map  1 200 200 False: Goofy Goby | d 0.05 Floater 1.9 kg Chameleon giant False zone 1.0375
+map  1 200 200 True: Goofy Goby | d 0.12666667 Floater 2.3 kg None giant False zone 1.0375
+map  1 500 90 False: Goofy Goby | d 0.1 Sinker 6.1 kg None giant False zone 1.0375
+map  1 500 90 True: Goofy Goby | d 0.2 Sinker 7 kg None giant False zone 1.0375
+map  1 500 130 False: Goofy Goby | d 0.1 Mixed 4.9 kg None giant False zone 1.0375
+map  1 500 130 True: Goofy Goby | d 0.2 Mixed 5.8 kg Teleporting giant False zone 1.0375
+map  1 500 200 False: Goofy Goby | d 0.1 Floater 6.6 kg None giant False zone 1.0375
+map  1 500 200 True: Goofy Goby | d 0.2 Floater 4.6 kg None giant False zone 1.0375
+map  4 60 90 False: Goofy Goby | d 0.2857143 Sinker 1.1 kg None giant False zone 0.9731672
+map  4 60 90 True: Goofy Goby | d 0.3857143 Sinker 1.3 kg None giant False zone 0.9731672
+map  4 60 130 False: Goofy Goby | d 0.2857143 Smooth 0.9 kg None giant False zone 0.9731672
+map  4 60 130 True: Goofy Goby | d 0.3857143 Mixed 1.1 kg None giant False zone 0.9731672
+map  4 60 200 False: Goofy Goby | d 0.2857143 Floater 1.2 kg None giant False zone 0.9731672
+map  4 60 200 True: Goofy Goby | d 0.3857143 Floater 1.4 kg None giant False zone 0.9731672
+map  4 200 90 False: Goofy Goby | d 0.31238097 Sinker 2.6 kg Teleporting giant False zone 0.9731672
+map  4 200 90 True: Goofy Goby | d 0.41238096 Sinker 6.5 kg None giant True zone 0.9731672
+map  4 200 130 False: Goofy Goby | d 0.31238097 Smooth 3.5 kg Spinny giant False zone 0.9731672
+map  4 200 130 True: Goofy Goby | d 0.41238096 Smooth 2.4 kg None giant False zone 0.9731672
+map  4 200 200 False: Goofy Goby | d 0.31238097 Floater 2.8 kg None giant False zone 0.9731672
+map  4 200 200 True: Goofy Goby | d 0.41238096 Floater 5.3 kg Chonky giant False zone 0.9731672
+map  4 500 90 False: Goofy Goby | d 0.3857143 Sinker 8.7 kg None giant False zone 0.9731672
+map  4 500 90 True: Goofy Goby | d 0.4857143 Sinker 6.1 kg None giant False zone 0.9731672
+map  4 500 130 False: Goofy Goby | d 0.3857143 Mixed 7.2 kg None giant False zone 0.9731672
+map  4 500 130 True: Goofy Goby | d 0.4857143 Smooth 8.3 kg None giant False zone 0.9731672
+map  4 500 200 False: Goofy Goby | d 0.3857143 Floater 5.7 kg Spinny giant False zone 0.9731672
+map  4 500 200 True: Goofy Goby | d 0.4857143 Floater 6.8 kg None giant False zone 0.9731672
+map  7 60 90 False: Cryptid Coelacanth | d 0.62857145 Sinker 1.5 kg None giant False zone 0.84278595
+map  7 60 90 True: Cryptid Coelacanth | d 0.7285715 Sinker 1 kg None giant False zone 0.84278595
+map  7 60 130 False: Cryptid Coelacanth | d 0.62857145 Mixed 1.2 kg Golden giant False zone 0.84278595
+map  7 60 130 True: Cryptid Coelacanth | d 0.7285715 Smooth 1.4 kg None giant False zone 0.84278595
+map  7 60 200 False: Cryptid Coelacanth | d 0.62857145 Floater 1.6 kg None giant False zone 0.84278595
+map  7 60 200 True: Cryptid Coelacanth | d 0.7285715 Floater 1.1 kg None giant False zone 0.84278595
+map  7 200 90 False: Cryptid Coelacanth | d 0.6552381 Sinker 3.6 kg None giant False zone 0.84278595
+map  7 200 90 True: Cryptid Coelacanth | d 0.7552381 Sinker 4.1 kg Spinny giant False zone 0.84278595
+map  7 200 130 False: Cryptid Coelacanth | d 0.6552381 Mixed 2.8 kg None giant False zone 0.84278595
+map  7 200 130 True: Cryptid Coelacanth | d 0.7552381 Mixed 3.3 kg None giant False zone 0.84278595
+map  7 200 200 False: Cryptid Coelacanth | d 0.6552381 Floater 8.3 kg None giant True zone 0.84278595
+map  7 200 200 True: Cryptid Coelacanth | d 0.7552381 Floater 4.5 kg None giant False zone 0.84278595
+map  7 500 90 False: Cryptid Coelacanth | d 0.7285715 Sinker 16.2 kg Teleporting giant True zone 0.84278595
+map  7 500 90 True: Cryptid Coelacanth | d 0.8285715 Sinker 8.6 kg None giant False zone 0.84278595
+map  7 500 130 False: Cryptid Coelacanth | d 0.7285715 Smooth 9.9 kg None giant False zone 0.84278595
+map  7 500 130 True: Cryptid Coelacanth | d 0.8285715 Mixed 6.8 kg None giant False zone 0.84278595
+map  7 500 200 False: Cryptid Coelacanth | d 0.7285715 Floater 8.1 kg Golden giant False zone 0.84278595
+map  7 500 200 True: Cryptid Coelacanth | d 0.8285715 Floater 9.4 kg None giant False zone 0.84278595
+map  10 60 90 False: Mythic Megamouth | d 0.8 Sinker 1.1 kg None giant False zone 0.7
+map  10 60 90 True: Mythic Megamouth | d 0.90000004 Sinker 1.4 kg None giant False zone 0.7
+map  10 60 130 False: Mythic Megamouth | d 0.8 Smooth 1.6 kg None giant False zone 0.7
+map  10 60 130 True: Mythic Megamouth | d 0.90000004 Smooth 1.8 kg Spinny giant False zone 0.7
+map  10 60 200 False: Mythic Megamouth | d 0.8 Floater 1.3 kg None giant False zone 0.7
+map  10 60 200 True: Mythic Megamouth | d 0.90000004 Floater 1.5 kg None giant False zone 0.7
+map  10 200 90 False: Mythic Megamouth | d 0.82666665 Sinker 4.8 kg None giant False zone 0.7
+map  10 200 90 True: Mythic Megamouth | d 0.9266667 Sinker 3.2 kg None giant False zone 0.7
+map  10 200 130 False: Mythic Megamouth | d 0.82666665 Mixed 3.9 kg None giant False zone 0.7
+map  10 200 130 True: Mythic Megamouth | d 0.9266667 Smooth 4.5 kg None giant False zone 0.7
+map  10 200 200 False: Mythic Megamouth | d 0.82666665 Floater 5.1 kg None giant False zone 0.7
+map  10 200 200 True: Mythic Megamouth | d 0.9266667 Floater 3.6 kg None giant False zone 0.7
+map  10 500 90 False: Mythic Megamouth | d 0.90000004 Sinker 10 kg None giant False zone 0.7
+map  10 500 90 True: Mythic Megamouth | d 1 Sinker 11.5 kg None giant False zone 0.7
+map  10 500 130 False: Mythic Megamouth | d 0.90000004 Mixed 7.9 kg Dancer giant False zone 0.7
+map  10 500 130 True: Mythic Megamouth | d 1 Smooth 20.4 kg None giant True zone 0.7
+map  10 500 200 False: Mythic Megamouth | d 0.90000004 Floater 10.9 kg None giant False zone 0.7
+map  10 500 200 True: Mythic Megamouth | d 1 Floater 41.4 kg Chonky giant True zone 0.7
+map tech+pop 1 60 90 False: Bubblegum Pretzel Squid | d 0.05 Dart 0.9 kg None giant False zone 1.0375
+map tech+pop 1 60 90 True: Bubblegum Pretzel Squid | d 0.1 Dart 1 kg None giant False zone 1.0375
+map tech+pop 1 60 130 False: Bubblegum Pretzel Squid | d 0.05 Dart 1.2 kg None giant False zone 1.0375
+map tech+pop 1 60 130 True: Bubblegum Pretzel Squid | d 0.1 Dart 0.8 kg None giant False zone 1.0375
+map tech+pop 1 60 200 False: Bubblegum Pretzel Squid | d 0.05 Dart 1 kg Dancer giant False zone 1.0375
+map tech+pop 1 60 200 True: Bubblegum Pretzel Squid | d 0.1 Dart 1.1 kg None giant False zone 1.0375
+map tech+pop 1 200 90 False: Bubblegum Pretzel Squid | d 0.05 Dart 1.9 kg None giant False zone 1.0375
+map tech+pop 1 200 90 True: Bubblegum Pretzel Squid | d 0.12666667 Dart 2.3 kg None giant False zone 1.0375
+map tech+pop 1 200 130 False: Bubblegum Pretzel Squid | d 0.05 Dart 2.6 kg None giant False zone 1.0375
+map tech+pop 1 200 130 True: Bubblegum Pretzel Squid | d 0.12666667 Dart 3 kg Spinny giant False zone 1.0375
+map tech+pop 1 200 200 False: Bubblegum Pretzel Squid | d 0.05 Dart 2.1 kg None giant False zone 1.0375
+map tech+pop 1 200 200 True: Bubblegum Pretzel Squid | d 0.12666667 Dart 2.5 kg None giant False zone 1.0375
+map tech+pop 1 500 90 False: Bubblegum Pretzel Squid | d 0.1 Dart 6.5 kg None giant False zone 1.0375
+map tech+pop 1 500 90 True: Bubblegum Pretzel Squid | d 0.2 Dart 4.4 kg Dancer giant False zone 1.0375
+map tech+pop 1 500 130 False: Bubblegum Pretzel Squid | d 0.1 Dart 5.3 kg None giant False zone 1.0375
+map tech+pop 1 500 130 True: Bubblegum Pretzel Squid | d 0.2 Dart 6.2 kg None giant False zone 1.0375
+map tech+pop 1 500 200 False: Bubblegum Pretzel Squid | d 0.1 Dart 7 kg None giant False zone 1.0375
+map tech+pop 1 500 200 True: Bubblegum Pretzel Squid | d 0.2 Dart 4.9 kg None giant False zone 1.0375
+map tech+pop 4 60 90 False: Bubblegum Pretzel Squid | d 0.2857143 Dart 1.9 kg Chonky giant False zone 0.9731672
+map tech+pop 4 60 90 True: Bubblegum Pretzel Squid | d 0.3857143 Dart 1.4 kg None giant False zone 0.9731672
+map tech+pop 4 60 130 False: Bubblegum Pretzel Squid | d 0.2857143 Dart 2.2 kg None giant True zone 0.9731672
+map tech+pop 4 60 130 True: Bubblegum Pretzel Squid | d 0.3857143 Dart 1.1 kg None giant False zone 0.9731672
+map tech+pop 4 60 200 False: Bubblegum Pretzel Squid | d 0.2857143 Dart 1.3 kg None giant False zone 0.9731672
+map tech+pop 4 60 200 True: Bubblegum Pretzel Squid | d 0.3857143 Dart 0.9 kg Teleporting giant False zone 0.9731672
+map tech+pop 4 200 90 False: Bubblegum Pretzel Squid | d 0.31238097 Dart 2.8 kg None giant False zone 0.9731672
+map tech+pop 4 200 90 True: Bubblegum Pretzel Squid | d 0.41238096 Dart 3.2 kg None giant False zone 0.9731672
+map tech+pop 4 200 130 False: Bubblegum Pretzel Squid | d 0.31238097 Dart 3.7 kg None giant False zone 0.9731672
+map tech+pop 4 200 130 True: Bubblegum Pretzel Squid | d 0.41238096 Dart 2.6 kg Teleporting giant False zone 0.9731672
+map tech+pop 4 200 200 False: Bubblegum Pretzel Squid | d 0.31238097 Dart 3 kg None giant False zone 0.9731672
+map tech+pop 4 200 200 True: Bubblegum Pretzel Squid | d 0.41238096 Dart 3.5 kg None giant False zone 0.9731672
+map tech+pop 4 500 90 False: Bubblegum Pretzel Squid | d 0.3857143 Dart 5.5 kg None giant False zone 0.9731672
+map tech+pop 4 500 90 True: Bubblegum Pretzel Squid | d 0.4857143 Dart 6.6 kg None giant False zone 0.9731672
+map tech+pop 4 500 130 False: Bubblegum Pretzel Squid | d 0.3857143 Dart 7.7 kg Teleporting giant False zone 0.9731672
+map tech+pop 4 500 130 True: Bubblegum Pretzel Squid | d 0.4857143 Dart 8.8 kg None giant False zone 0.9731672
+map tech+pop 4 500 200 False: Bubblegum Pretzel Squid | d 0.3857143 Dart 6.1 kg None giant False zone 0.9731672
+map tech+pop 4 500 200 True: Bubblegum Pretzel Squid | d 0.4857143 Dart 7.2 kg None giant False zone 0.9731672
+map tech+pop 7 60 90 False: Bubblegum Pretzel Squid | d 0.62857145 Dart 1.6 kg None giant False zone 0.84278595
+map tech+pop 7 60 90 True: Bubblegum Pretzel Squid | d 0.7285715 Dart 1.1 kg Dancer giant False zone 0.84278595
+map tech+pop 7 60 130 False: Bubblegum Pretzel Squid | d 0.62857145 Dart 1.3 kg None giant False zone 0.84278595
+map tech+pop 7 60 130 True: Bubblegum Pretzel Squid | d 0.7285715 Dart 1.5 kg None giant False zone 0.84278595
+map tech+pop 7 60 200 False: Bubblegum Pretzel Squid | d 0.62857145 Dart 1 kg None giant False zone 0.84278595
+map tech+pop 7 60 200 True: Bubblegum Pretzel Squid | d 0.7285715 Dart 2.7 kg Teleporting giant True zone 0.84278595
+map tech+pop 7 200 90 False: Bubblegum Pretzel Squid | d 0.6552381 Dart 3.8 kg None giant False zone 0.84278595
+map tech+pop 7 200 90 True: Bubblegum Pretzel Squid | d 0.7552381 Dart 9.2 kg None giant True zone 0.84278595
+map tech+pop 7 200 130 False: Bubblegum Pretzel Squid | d 0.6552381 Dart 3 kg None giant False zone 0.84278595
+map tech+pop 7 200 130 True: Bubblegum Pretzel Squid | d 0.7552381 Dart 3.6 kg None giant False zone 0.84278595
+map tech+pop 7 200 200 False: Bubblegum Pretzel Squid | d 0.6552381 Dart 4.1 kg Teleporting giant False zone 0.84278595
+map tech+pop 7 200 200 True: Bubblegum Pretzel Squid | d 0.7552381 Dart 2.8 kg None giant False zone 0.84278595
+map tech+pop 7 500 90 False: Bubblegum Pretzel Squid | d 0.7285715 Dart 7.9 kg None giant False zone 0.84278595
+map tech+pop 7 500 90 True: Bubblegum Pretzel Squid | d 0.8285715 Dart 9.2 kg None giant False zone 0.84278595
+map tech+pop 7 500 130 False: Bubblegum Pretzel Squid | d 0.7285715 Dart 10.5 kg None giant False zone 0.84278595
+map tech+pop 7 500 130 True: Bubblegum Pretzel Squid | d 0.8285715 Dart 11.7 kg Chonky giant False zone 0.84278595
+map tech+pop 7 500 200 False: Bubblegum Pretzel Squid | d 0.7285715 Dart 8.6 kg None giant False zone 0.84278595
+map tech+pop 7 500 200 True: Bubblegum Pretzel Squid | d 0.8285715 Dart 10 kg None giant False zone 0.84278595
+map tech+pop 10 60 90 False: Bubblegum Pretzel Squid | d 0.8 Dart 1.2 kg None giant False zone 0.7
+map tech+pop 10 60 90 True: Bubblegum Pretzel Squid | d 0.90000004 Dart 1.5 kg Chameleon giant False zone 0.7
+map tech+pop 10 60 130 False: Bubblegum Pretzel Squid | d 0.8 Dart 1.7 kg None giant False zone 0.7
+map tech+pop 10 60 130 True: Bubblegum Pretzel Squid | d 0.90000004 Dart 1.1 kg None giant False zone 0.7
+map tech+pop 10 60 200 False: Bubblegum Pretzel Squid | d 0.8 Dart 1.4 kg None giant False zone 0.7
+map tech+pop 10 60 200 True: Bubblegum Pretzel Squid | d 0.90000004 Dart 1.6 kg None giant False zone 0.7
+map tech+pop 10 200 90 False: Bubblegum Pretzel Squid | d 0.82666665 Dart 5 kg Dancer giant False zone 0.7
+map tech+pop 10 200 90 True: Bubblegum Pretzel Squid | d 0.9266667 Dart 3.5 kg None giant False zone 0.7
+map tech+pop 10 200 130 False: Bubblegum Pretzel Squid | d 0.82666665 Dart 4.1 kg None giant False zone 0.7
+map tech+pop 10 200 130 True: Bubblegum Pretzel Squid | d 0.9266667 Dart 4.8 kg None giant False zone 0.7
+map tech+pop 10 200 200 False: Bubblegum Pretzel Squid | d 0.82666665 Dart 7.3 kg None giant True zone 0.7
+map tech+pop 10 200 200 True: Bubblegum Pretzel Squid | d 0.9266667 Dart 3.9 kg Teleporting giant False zone 0.7
+map tech+pop 10 500 90 False: Bubblegum Pretzel Squid | d 0.90000004 Dart 22.7 kg None giant True zone 0.7
+map tech+pop 10 500 90 True: Bubblegum Pretzel Squid | d 1 Dart 12.2 kg None giant False zone 0.7
+map tech+pop 10 500 130 False: Bubblegum Pretzel Squid | d 0.90000004 Dart 8.5 kg None giant False zone 0.7
+map tech+pop 10 500 130 True: Bubblegum Pretzel Squid | d 1 Dart 10 kg None giant False zone 0.7
+map tech+pop 10 500 200 False: Bubblegum Pretzel Squid | d 0.90000004 Dart 11.6 kg None giant False zone 0.7
+map tech+pop 10 500 200 True: Bubblegum Pretzel Squid | d 1 Dart 7.9 kg None giant False zone 0.7
+map balanced+speed+swing+pop 1 60 90 False: Zoot-Suited Turbo Tuna | d 0.05 Dart 1 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 60 90 True: Zoot-Suited Turbo Tuna | d 0.1 Dart 1.1 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 60 130 False: Zoot-Suited Turbo Tuna | d 0.05 Dart 1.3 kg Spinny giant False zone 1.0375
+map balanced+speed+swing+pop 1 60 130 True: Zoot-Suited Turbo Tuna | d 0.1 Dart 0.9 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 60 200 False: Zoot-Suited Turbo Tuna | d 0.05 Dart 1.1 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 60 200 True: Zoot-Suited Turbo Tuna | d 0.1 Dart 1.2 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 200 90 False: Zoot-Suited Turbo Tuna | d 0.05 Dart 2 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 200 90 True: Zoot-Suited Turbo Tuna | d 0.12666667 Dart 2.4 kg Chameleon giant False zone 1.0375
+map balanced+speed+swing+pop 1 200 130 False: Zoot-Suited Turbo Tuna | d 0.05 Dart 2.8 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 200 130 True: Zoot-Suited Turbo Tuna | d 0.12666667 Dart 1.9 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 200 200 False: Zoot-Suited Turbo Tuna | d 0.05 Dart 2.3 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 200 200 True: Zoot-Suited Turbo Tuna | d 0.12666667 Dart 2.7 kg Golden giant False zone 1.0375
+map balanced+speed+swing+pop 1 500 90 False: Zoot-Suited Turbo Tuna | d 0.1 Dart 6.9 kg Dancer giant False zone 1.0375
+map balanced+speed+swing+pop 1 500 90 True: Zoot-Suited Turbo Tuna | d 0.2 Dart 4.8 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 500 130 False: Zoot-Suited Turbo Tuna | d 0.1 Dart 5.7 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 1 500 130 True: Zoot-Suited Turbo Tuna | d 0.2 Dart 13.8 kg None giant True zone 1.0375
+map balanced+speed+swing+pop 1 500 200 False: Zoot-Suited Turbo Tuna | d 0.1 Dart 4.4 kg Spinny giant False zone 1.0375
+map balanced+speed+swing+pop 1 500 200 True: Zoot-Suited Turbo Tuna | d 0.2 Dart 5.3 kg None giant False zone 1.0375
+map balanced+speed+swing+pop 4 60 90 False: Zoot-Suited Turbo Tuna | d 0.2857143 Dart 1.3 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 60 90 True: Zoot-Suited Turbo Tuna | d 0.3857143 Dart 1.5 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 60 130 False: Zoot-Suited Turbo Tuna | d 0.2857143 Dart 1 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 60 130 True: Zoot-Suited Turbo Tuna | d 0.3857143 Dart 1.2 kg Teleporting giant False zone 0.9731672
+map balanced+speed+swing+pop 4 60 200 False: Zoot-Suited Turbo Tuna | d 0.2857143 Dart 1.4 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 60 200 True: Zoot-Suited Turbo Tuna | d 0.3857143 Dart 1 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 200 90 False: Zoot-Suited Turbo Tuna | d 0.31238097 Dart 3 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 200 90 True: Zoot-Suited Turbo Tuna | d 0.41238096 Dart 3.4 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 200 130 False: Zoot-Suited Turbo Tuna | d 0.31238097 Dart 2.3 kg Spinny giant False zone 0.9731672
+map balanced+speed+swing+pop 4 200 130 True: Zoot-Suited Turbo Tuna | d 0.41238096 Dart 2.8 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 200 200 False: Zoot-Suited Turbo Tuna | d 0.31238097 Dart 3.2 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 200 200 True: Zoot-Suited Turbo Tuna | d 0.41238096 Dart 3.7 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 500 90 False: Zoot-Suited Turbo Tuna | d 0.3857143 Dart 6 kg Teleporting giant False zone 0.9731672
+map balanced+speed+swing+pop 4 500 90 True: Zoot-Suited Turbo Tuna | d 0.4857143 Dart 7.1 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 500 130 False: Zoot-Suited Turbo Tuna | d 0.3857143 Dart 8.1 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 500 130 True: Zoot-Suited Turbo Tuna | d 0.4857143 Dart 5.5 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 500 200 False: Zoot-Suited Turbo Tuna | d 0.3857143 Dart 6.6 kg None giant False zone 0.9731672
+map balanced+speed+swing+pop 4 500 200 True: Zoot-Suited Turbo Tuna | d 0.4857143 Dart 7.7 kg Spinny giant False zone 0.9731672
+map balanced+speed+swing+pop 7 60 90 False: Zoot-Suited Turbo Tuna | d 0.62857145 Dart 3.5 kg None giant True zone 0.84278595
+map balanced+speed+swing+pop 7 60 90 True: Zoot-Suited Turbo Tuna | d 0.7285715 Dart 1.2 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 60 130 False: Zoot-Suited Turbo Tuna | d 0.62857145 Dart 3 kg None giant True zone 0.84278595
+map balanced+speed+swing+pop 7 60 130 True: Zoot-Suited Turbo Tuna | d 0.7285715 Dart 1.6 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 60 200 False: Zoot-Suited Turbo Tuna | d 0.62857145 Dart 1.1 kg Spinny giant False zone 0.84278595
+map balanced+speed+swing+pop 7 60 200 True: Zoot-Suited Turbo Tuna | d 0.7285715 Dart 1.3 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 200 90 False: Zoot-Suited Turbo Tuna | d 0.6552381 Dart 4.1 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 200 90 True: Zoot-Suited Turbo Tuna | d 0.7552381 Dart 2.7 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 200 130 False: Zoot-Suited Turbo Tuna | d 0.6552381 Dart 3.3 kg Spinny giant False zone 0.84278595
+map balanced+speed+swing+pop 7 200 130 True: Zoot-Suited Turbo Tuna | d 0.7552381 Dart 3.8 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 200 200 False: Zoot-Suited Turbo Tuna | d 0.6552381 Dart 4.4 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 200 200 True: Zoot-Suited Turbo Tuna | d 0.7552381 Dart 3 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 500 90 False: Zoot-Suited Turbo Tuna | d 0.7285715 Dart 8.4 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 500 90 True: Zoot-Suited Turbo Tuna | d 0.8285715 Dart 9.7 kg Spinny giant False zone 0.84278595
+map balanced+speed+swing+pop 7 500 130 False: Zoot-Suited Turbo Tuna | d 0.7285715 Dart 6.6 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 500 130 True: Zoot-Suited Turbo Tuna | d 0.8285715 Dart 7.9 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 500 200 False: Zoot-Suited Turbo Tuna | d 0.7285715 Dart 9.2 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 7 500 200 True: Zoot-Suited Turbo Tuna | d 0.8285715 Dart 10.5 kg None giant False zone 0.84278595
+map balanced+speed+swing+pop 10 60 90 False: Zoot-Suited Turbo Tuna | d 0.8 Dart 1.3 kg Chameleon giant False zone 0.7
+map balanced+speed+swing+pop 10 60 90 True: Zoot-Suited Turbo Tuna | d 0.90000004 Dart 1.6 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 60 130 False: Zoot-Suited Turbo Tuna | d 0.8 Dart 1.8 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 60 130 True: Zoot-Suited Turbo Tuna | d 0.90000004 Dart 1.2 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 60 200 False: Zoot-Suited Turbo Tuna | d 0.8 Dart 2.4 kg Chonky giant False zone 0.7
+map balanced+speed+swing+pop 10 60 200 True: Zoot-Suited Turbo Tuna | d 0.90000004 Dart 3.6 kg None giant True zone 0.7
+map balanced+speed+swing+pop 10 200 90 False: Zoot-Suited Turbo Tuna | d 0.82666665 Dart 3.1 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 200 90 True: Zoot-Suited Turbo Tuna | d 0.9266667 Dart 8.3 kg None giant True zone 0.7
+map balanced+speed+swing+pop 10 200 130 False: Zoot-Suited Turbo Tuna | d 0.82666665 Dart 4.4 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 200 130 True: Zoot-Suited Turbo Tuna | d 0.9266667 Dart 5.1 kg Chameleon giant False zone 0.7
+map balanced+speed+swing+pop 10 200 200 False: Zoot-Suited Turbo Tuna | d 0.82666665 Dart 3.5 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 200 200 True: Zoot-Suited Turbo Tuna | d 0.9266667 Dart 4.1 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 500 90 False: Zoot-Suited Turbo Tuna | d 0.90000004 Dart 11.3 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 500 90 True: Zoot-Suited Turbo Tuna | d 1 Dart 7.6 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 500 130 False: Zoot-Suited Turbo Tuna | d 0.90000004 Dart 9.2 kg Spinny giant False zone 0.7
+map balanced+speed+swing+pop 10 500 130 True: Zoot-Suited Turbo Tuna | d 1 Dart 10.7 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 500 200 False: Zoot-Suited Turbo Tuna | d 0.90000004 Dart 12.2 kg None giant False zone 0.7
+map balanced+speed+swing+pop 10 500 200 True: Zoot-Suited Turbo Tuna | d 1 Dart 8.5 kg None giant False zone 0.7
+map anime 1 60 90 False: Sparkle-Eyed Mudskipper | d 0.05 Sinker 1 kg Chameleon giant False zone 1.0375
+map anime 1 60 90 True: Sparkle-Eyed Mudskipper | d 0.1 Sinker 1.2 kg None giant False zone 1.0375
+map anime 1 60 130 False: Sparkle-Eyed Mudskipper | d 0.05 Mixed 0.8 kg None giant False zone 1.0375
+map anime 1 60 130 True: Sparkle-Eyed Mudskipper | d 0.1 Smooth 1 kg None giant False zone 1.0375
+map anime 1 60 200 False: Sparkle-Eyed Mudskipper | d 0.05 Floater 1.1 kg None giant False zone 1.0375
+map anime 1 60 200 True: Sparkle-Eyed Mudskipper | d 0.1 Floater 0.7 kg Teleporting giant False zone 1.0375
+map anime 1 200 90 False: Sparkle-Eyed Mudskipper | d 0.05 Sinker 2.2 kg None giant False zone 1.0375
+map anime 1 200 90 True: Sparkle-Eyed Mudskipper | d 0.12666667 Sinker 2.6 kg None giant False zone 1.0375
+map anime 1 200 130 False: Sparkle-Eyed Mudskipper | d 0.05 Mixed 3 kg None giant False zone 1.0375
+map anime 1 200 130 True: Sparkle-Eyed Mudskipper | d 0.12666667 Smooth 2.1 kg None giant False zone 1.0375
+map anime 1 200 200 False: Sparkle-Eyed Mudskipper | d 0.05 Floater 5.3 kg Dancer giant True zone 1.0375
+map anime 1 200 200 True: Sparkle-Eyed Mudskipper | d 0.12666667 Floater 2.8 kg None giant False zone 1.0375
+map anime 1 500 90 False: Sparkle-Eyed Mudskipper | d 0.1 Sinker 4.3 kg None giant False zone 1.0375
+map anime 1 500 90 True: Sparkle-Eyed Mudskipper | d 0.2 Sinker 5.2 kg None giant False zone 1.0375
+map anime 1 500 130 False: Sparkle-Eyed Mudskipper | d 0.1 Mixed 6 kg Chameleon giant False zone 1.0375
+map anime 1 500 130 True: Sparkle-Eyed Mudskipper | d 0.2 Mixed 6.9 kg None giant False zone 1.0375
+map anime 1 500 200 False: Sparkle-Eyed Mudskipper | d 0.1 Floater 4.8 kg None giant False zone 1.0375
+map anime 1 500 200 True: Sparkle-Eyed Mudskipper | d 0.2 Floater 5.7 kg None giant False zone 1.0375
+map anime 4 60 90 False: Sparkle-Eyed Mudskipper | d 0.2857143 Sinker 1.4 kg None giant False zone 0.9731672
+map anime 4 60 90 True: Sparkle-Eyed Mudskipper | d 0.3857143 Sinker 1.4 kg Chonky giant False zone 0.9731672
+map anime 4 60 130 False: Sparkle-Eyed Mudskipper | d 0.2857143 Smooth 1.1 kg None giant False zone 0.9731672
+map anime 4 60 130 True: Sparkle-Eyed Mudskipper | d 0.3857143 Mixed 1.3 kg None giant False zone 0.9731672
+map anime 4 60 200 False: Sparkle-Eyed Mudskipper | d 0.2857143 Floater 1.5 kg None giant False zone 0.9731672
+map anime 4 60 200 True: Sparkle-Eyed Mudskipper | d 0.3857143 Floater 1 kg None giant False zone 0.9731672
+map anime 4 200 90 False: Sparkle-Eyed Mudskipper | d 0.31238097 Sinker 3.2 kg Spinny giant False zone 0.9731672
+map anime 4 200 90 True: Sparkle-Eyed Mudskipper | d 0.41238096 Sinker 3.6 kg None giant False zone 0.9731672
+map anime 4 200 130 False: Sparkle-Eyed Mudskipper | d 0.31238097 Smooth 2.5 kg None giant False zone 0.9731672
+map anime 4 200 130 True: Sparkle-Eyed Mudskipper | d 0.41238096 Smooth 3 kg Dancer giant False zone 0.9731672
+map anime 4 200 200 False: Sparkle-Eyed Mudskipper | d 0.31238097 Floater 3.4 kg None giant False zone 0.9731672
+map anime 4 200 200 True: Sparkle-Eyed Mudskipper | d 0.41238096 Floater 2.3 kg Chameleon giant False zone 0.9731672
+map anime 4 500 90 False: Sparkle-Eyed Mudskipper | d 0.3857143 Sinker 6.4 kg None giant False zone 0.9731672
+map anime 4 500 90 True: Sparkle-Eyed Mudskipper | d 0.4857143 Sinker 16.1 kg None giant True zone 0.9731672
+map anime 4 500 130 False: Sparkle-Eyed Mudskipper | d 0.3857143 Mixed 8.6 kg None giant False zone 0.9731672
+map anime 4 500 130 True: Sparkle-Eyed Mudskipper | d 0.4857143 Smooth 13.3 kg None giant True zone 0.9731672
+map anime 4 500 200 False: Sparkle-Eyed Mudskipper | d 0.3857143 Floater 7.1 kg None giant False zone 0.9731672
+map anime 4 500 200 True: Sparkle-Eyed Mudskipper | d 0.4857143 Floater 8.2 kg None giant False zone 0.9731672
+map anime 7 60 90 False: Sparkle-Eyed Mudskipper | d 0.62857145 Sinker 1.1 kg None giant False zone 0.84278595
+map anime 7 60 90 True: Sparkle-Eyed Mudskipper | d 0.7285715 Sinker 1.3 kg None giant False zone 0.84278595
+map anime 7 60 130 False: Sparkle-Eyed Mudskipper | d 0.62857145 Mixed 1.5 kg Chameleon giant False zone 0.84278595
+map anime 7 60 130 True: Sparkle-Eyed Mudskipper | d 0.7285715 Smooth 1.7 kg None giant False zone 0.84278595
+map anime 7 60 200 False: Sparkle-Eyed Mudskipper | d 0.62857145 Floater 1.2 kg None giant False zone 0.84278595
+map anime 7 60 200 True: Sparkle-Eyed Mudskipper | d 0.7285715 Floater 1.4 kg None giant False zone 0.84278595
+map anime 7 200 90 False: Sparkle-Eyed Mudskipper | d 0.6552381 Sinker 4.3 kg Golden giant False zone 0.84278595
+map anime 7 200 90 True: Sparkle-Eyed Mudskipper | d 0.7552381 Sinker 3 kg Dancer giant False zone 0.84278595
+map anime 7 200 130 False: Sparkle-Eyed Mudskipper | d 0.6552381 Mixed 3.5 kg None giant False zone 0.84278595
+map anime 7 200 130 True: Sparkle-Eyed Mudskipper | d 0.7552381 Mixed 4.1 kg Teleporting giant False zone 0.84278595
+map anime 7 200 200 False: Sparkle-Eyed Mudskipper | d 0.6552381 Floater 2.7 kg None giant False zone 0.84278595
+map anime 7 200 200 True: Sparkle-Eyed Mudskipper | d 0.7552381 Floater 3.3 kg Teleporting giant False zone 0.84278595
+map anime 7 500 90 False: Sparkle-Eyed Mudskipper | d 0.7285715 Sinker 9 kg None giant False zone 0.84278595
+map anime 7 500 90 True: Sparkle-Eyed Mudskipper | d 0.8285715 Sinker 10.3 kg None giant False zone 0.84278595
+map anime 7 500 130 False: Sparkle-Eyed Mudskipper | d 0.7285715 Smooth 7.2 kg None giant False zone 0.84278595
+map anime 7 500 130 True: Sparkle-Eyed Mudskipper | d 0.8285715 Mixed 8.5 kg None giant False zone 0.84278595
+map anime 7 500 200 False: Sparkle-Eyed Mudskipper | d 0.7285715 Floater 9.8 kg Dancer giant False zone 0.84278595
+map anime 7 500 200 True: Sparkle-Eyed Mudskipper | d 0.8285715 Floater 6.6 kg None giant False zone 0.84278595
+map anime 10 60 90 False: Sparkle-Eyed Mudskipper | d 0.8 Sinker 3.1 kg None giant True zone 0.7
+map anime 10 60 90 True: Sparkle-Eyed Mudskipper | d 0.90000004 Sinker 1.7 kg None giant False zone 0.7
+map anime 10 60 130 False: Sparkle-Eyed Mudskipper | d 0.8 Smooth 4 kg Spinny giant True zone 0.7
+map anime 10 60 130 True: Sparkle-Eyed Mudskipper | d 0.90000004 Mixed 1.3 kg None giant False zone 0.7
+map anime 10 60 200 False: Sparkle-Eyed Mudskipper | d 0.8 Floater 1.6 kg None giant False zone 0.7
+map anime 10 60 200 True: Sparkle-Eyed Mudskipper | d 0.90000004 Floater 1.8 kg None giant False zone 0.7
+map anime 10 200 90 False: Sparkle-Eyed Mudskipper | d 0.82666665 Sinker 3.4 kg None giant False zone 0.7
+map anime 10 200 90 True: Sparkle-Eyed Mudskipper | d 0.9266667 Sinker 6.4 kg Chonky giant False zone 0.7
+map anime 10 200 130 False: Sparkle-Eyed Mudskipper | d 0.82666665 Smooth 4.7 kg None giant False zone 0.7
+map anime 10 200 130 True: Sparkle-Eyed Mudskipper | d 0.9266667 Smooth 3.1 kg None giant False zone 0.7
+map anime 10 200 200 False: Sparkle-Eyed Mudskipper | d 0.82666665 Floater 3.8 kg None giant False zone 0.7
+map anime 10 200 200 True: Sparkle-Eyed Mudskipper | d 0.9266667 Floater 4.4 kg None giant False zone 0.7
+map anime 10 500 90 False: Sparkle-Eyed Mudskipper | d 0.90000004 Sinker 12 kg Spinny giant False zone 0.7
+map anime 10 500 90 True: Sparkle-Eyed Mudskipper | d 1 Sinker 8.3 kg None giant False zone 0.7
+map anime 10 500 130 False: Sparkle-Eyed Mudskipper | d 0.90000004 Mixed 9.8 kg None giant False zone 0.7
+map anime 10 500 130 True: Sparkle-Eyed Mudskipper | d 1 Smooth 11.4 kg Teleporting giant False zone 0.7
+map anime 10 500 200 False: Sparkle-Eyed Mudskipper | d 0.90000004 Floater 7.7 kg None giant False zone 0.7
+map anime 10 500 200 True: Sparkle-Eyed Mudskipper | d 1 Floater 9.2 kg Chameleon giant False zone 0.7

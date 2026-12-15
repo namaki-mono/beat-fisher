@@ -1,0 +1,47 @@
+<bg xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:noNamespaceSchemaLocation='https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd'>
+  <!-- Must fit the screen (~80 high) with room to spare, or the layout squeezes texts to nothing; every text
+       has an explicit size so a long song name can't grow over the clickable covers -->
+  <vertical bg='round-rect-panel' bg-color='#0b2238' pad-top='1' pad-bottom='2' pad-left='2' pad-right='2' spacing='0.5' preferred-width='90' child-expand-height='false' vertical-fit='PreferredSize'>
+    <text text-key='BF_UI_ANGLER_RECORDS' font-size='4.6' align='Center' preferred-height='4.5' />
+    <!-- Angler level: title, XP bar (drawn in code) and numbers -->
+    <vertical spacing='0.5' child-expand-height='false' child-expand-width='false' child-align='MiddleCenter'>
+      <text id='level' text='' font-size='4' align='Center' rich-text='true' preferred-height='5' />
+      <horizontal id='xp-track' preferred-width='72' preferred-height='3' />
+      <text id='xp' text='' font-size='2.8' font-color='#9fb3c8' align='Center' rich-text='true' preferred-height='3.5' />
+      <text id='next-unlock' text='' font-size='2.8' font-color='#9fb3c8' align='Center' rich-text='true' word-wrapping='false' overflow-mode='Ellipsis' preferred-width='80' preferred-height='3.5' />
+    </vertical>
+    <!-- Stats on the left (labels and values in their own columns), personal bests on the right -->
+    <horizontal spacing='2' child-expand-width='false' child-align='UpperLeft'>
+      <text id='labels' text='' font-size='2.8' align='TopLeft' rich-text='true' word-wrapping='false' preferred-width='22' preferred-height='35' />
+      <text id='values' text='' font-size='2.8' align='TopRight' rich-text='true' word-wrapping='false' preferred-width='12' preferred-height='35' />
+      <!-- Each best card's text holds three lines at 2.6, which needs 12 high (11 cut the last line) -->
+      <vertical spacing='0' preferred-width='48' child-expand-height='false' child-align='UpperLeft'>
+        <horizontal spacing='2' child-expand-width='false' child-align='MiddleLeft' preferred-height='12'>
+          <clickable-image id='best-0-image' on-click='best-0' preserve-aspect='true' preferred-width='11' preferred-height='11'
+                           hover-hint-key='BF_HINT_SHOW_FISH' />
+          <text id='best-0-text' text='' font-size='2.6' align='Left' rich-text='true' word-wrapping='false' overflow-mode='Ellipsis'
+                preferred-width='35' preferred-height='12' />
+        </horizontal>
+        <horizontal spacing='2' child-expand-width='false' child-align='MiddleLeft' preferred-height='12'>
+          <clickable-image id='best-1-image' on-click='best-1' preserve-aspect='true' preferred-width='11' preferred-height='11'
+                           hover-hint-key='BF_HINT_SHOW_FISH' />
+          <text id='best-1-text' text='' font-size='2.6' align='Left' rich-text='true' word-wrapping='false' overflow-mode='Ellipsis'
+                preferred-width='35' preferred-height='12' />
+        </horizontal>
+        <horizontal spacing='2' child-expand-width='false' child-align='MiddleLeft' preferred-height='12'>
+          <clickable-image id='best-2-image' on-click='best-2' preserve-aspect='true' preferred-width='11' preferred-height='11'
+                           hover-hint-key='BF_HINT_SHOW_FISH' />
+          <text id='best-2-text' text='' font-size='2.6' align='Left' rich-text='true' word-wrapping='false' overflow-mode='Ellipsis'
+                preferred-width='35' preferred-height='12' />
+        </horizontal>
+      </vertical>
+    </horizontal>
+    <!-- Full-width lines: the collection, traited fish and favorite gear -->
+    <text id='collection' text='' font-size='2.8' align='Center' rich-text='true' word-wrapping='false' overflow-mode='Ellipsis'
+          preferred-width='84' preferred-height='3.4' />
+    <text id='traits' text='' font-size='2.8' align='Center' rich-text='true' word-wrapping='false' overflow-mode='Ellipsis'
+          preferred-width='84' preferred-height='3.4' />
+    <text id='gear' text='' font-size='2.8' align='Center' rich-text='true' word-wrapping='false' overflow-mode='Ellipsis'
+          preferred-width='84' preferred-height='3.4' />
+  </vertical>
+</bg>

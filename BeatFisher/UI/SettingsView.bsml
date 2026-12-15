@@ -1,0 +1,105 @@
+<bg xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:noNamespaceSchemaLocation='https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd'>
+  <!-- Tab selector and tab contents are separate layers (the standard BSML tab layout): nothing in the
+       layout flow can be placed on top of a tab's rows and swallow their clicks -->
+  <vertical child-control-height='false' child-expand-height='false' child-align='UpperCenter' pad-top='2'>
+    <tab-selector tab-tag='fishing-settings' preferred-width='100' />
+  </vertical>
+  <vertical child-control-height='false' child-expand-height='false' child-align='UpperCenter' pad-top='14'>
+    <tab tags='fishing-settings' tab-name-key='BF_SET_TAB_GENERAL'>
+      <vertical child-control-height='false' child-expand-height='false' spacing='1' preferred-width='100'>
+        <bool-setting value='enabled' text-key='BF_SET_ENABLED' apply-on-change='true'
+                      hover-hint-key='BF_HINT_SET_ENABLED' />
+        <list-setting value='difficulty' options='difficulties' text-key='BF_SET_DIFFICULTY' apply-on-change='true' formatter='difficulty-name'
+                      hover-hint-key='BF_HINT_SET_DIFFICULTY' />
+        <slider-setting value='sfx-volume' text-key='BF_SET_SFX' min='0' max='100' increment='5' integer-only='true' show-buttons='true' apply-on-change='true' formatter='percent'
+                        hover-hint-key='BF_HINT_SET_SFX' />
+        <text text='~version' font-size='2.6' font-color='#5b708a' size-delta-x='95' size-delta-y='5' />
+      </vertical>
+    </tab>
+
+    <tab tags='fishing-settings' tab-name-key='BF_SET_TAB_COMFORT'>
+      <vertical child-control-height='false' child-expand-height='false' spacing='1' preferred-width='100'>
+        <list-setting value='input-mode' options='input-modes' text-key='BF_SET_INPUT' apply-on-change='true' formatter='input-name'
+                      hover-hint-key='BF_HINT_SET_INPUT' />
+        <slider-setting value='tilt-sensitivity' text-key='BF_SET_TILT' min='0.3' max='2.5' increment='0.1' show-buttons='true' apply-on-change='true' formatter='multiplier'
+                        hover-hint-key='BF_HINT_SET_TILT' />
+        <slider-setting value='hook-flick' text-key='BF_SET_FLICK' min='1' max='8' increment='0.1' show-buttons='true' apply-on-change='true' formatter='flick'
+                        hover-hint-key='BF_HINT_SET_FLICK' />
+        <slider-setting value='stand-height' text-key='BF_SET_STAND' min='50' max='150' increment='5' integer-only='true' show-buttons='true' apply-on-change='true' formatter='centimeters'
+                        hover-hint-key='BF_HINT_SET_STAND' />
+        <bool-setting value='haptics' text-key='BF_SET_HAPTICS' apply-on-change='true'
+                      hover-hint-key='BF_HINT_SET_HAPTICS' />
+      </vertical>
+    </tab>
+
+    <tab tags='fishing-settings' tab-name-key='BF_SET_TAB_UI'>
+      <vertical child-control-height='false' child-expand-height='false' spacing='1' preferred-width='100'>
+        <slider-setting value='bar-scale' text-key='BF_SET_BAR_SCALE' min='0.6' max='2' increment='0.1' show-buttons='true' apply-on-change='true' formatter='multiplier'
+                        hover-hint-key='BF_HINT_SET_BAR_SCALE' />
+        <bool-setting value='fight-timer' text-key='BF_SET_TIMER' apply-on-change='true'
+                      hover-hint-key='BF_HINT_SET_TIMER' />
+      </vertical>
+    </tab>
+
+    <tab tags='fishing-settings' tab-name-key='BF_SET_TAB_POND'>
+      <vertical child-control-height='false' child-expand-height='false' spacing='1' preferred-width='100'>
+        <slider-setting value='min-rating' text-key='BF_SET_MIN_RATING' min='0' max='95' increment='5' integer-only='true' show-buttons='true' apply-on-change='true' formatter='percent'
+                        hover-hint-key='BF_HINT_SET_MIN_RATING' />
+        <slider-setting value='min-upvotes' text-key='BF_SET_MIN_UPVOTES' min='0' max='200' increment='5' integer-only='true' show-buttons='true' apply-on-change='true'
+                        hover-hint-key='BF_HINT_SET_MIN_UPVOTES' />
+        <list-setting value='pond-size' options='pond-sizes' text-key='BF_SET_POND_SIZE' apply-on-change='true' formatter='pond-size-name'
+                      hover-hint-key='BF_HINT_SET_POND_SIZE' />
+        <!-- Mini only: where the small pond sits -->
+        <vertical active='~mini-pond' child-control-height='false' child-expand-height='false' spacing='1' preferred-width='100'>
+          <slider-setting value='mini-pond-x' text-key='BF_SET_POND_X' min='-200' max='200' increment='10' integer-only='true' show-buttons='true' apply-on-change='true' formatter='centimeters'
+                          hover-hint-key='BF_HINT_SET_POND_X' />
+          <slider-setting value='mini-pond-z' text-key='BF_SET_POND_Z' min='-100' max='200' increment='10' integer-only='true' show-buttons='true' apply-on-change='true' formatter='centimeters'
+                          hover-hint-key='BF_HINT_SET_POND_Z' />
+        </vertical>
+      </vertical>
+    </tab>
+
+    <!-- Free Play only, which takes Developer Mode (hidden in Career, where the rod picked at the stand sets these) -->
+    <tab id='rod-tab' tags='fishing-settings' tab-name='Rod'>
+      <vertical child-control-height='false' child-expand-height='false' spacing='1' preferred-width='100'>
+        <text text='Picking a rod at the stand loads its stats here. Tweak them however you like.' font-size='3' font-color='#c8d6e5' word-wrapping='true' size-delta-x='95' size-delta-y='5' />
+        <slider-setting value='rod-handling' bind-value='true' text='Handling' min='-3' max='3' increment='1' integer-only='true' show-buttons='true' apply-on-change='true' formatter='rating'
+                        hover-hint='How quickly the catch zone moves. High is snappy (easy to overshoot), low is slow and steady.' />
+        <slider-setting value='rod-catch-zone' bind-value='true' text='Catch Zone' min='-3' max='3' increment='1' integer-only='true' show-buttons='true' apply-on-change='true' formatter='rating'
+                        hover-hint='How big the green catch zone is.' />
+        <slider-setting value='rod-reel-speed' bind-value='true' text='Reel Speed' min='-3' max='3' increment='1' integer-only='true' show-buttons='true' apply-on-change='true' formatter='rating'
+                        hover-hint='How fast the catch meter fills, and drains. High means short fights either way.' />
+        <slider-setting value='rod-bite-speed' bind-value='true' text='Bite Speed' min='-3' max='3' increment='1' integer-only='true' show-buttons='true' apply-on-change='true' formatter='rating'
+                        hover-hint='How soon fish bite after the bobber lands.' />
+      </vertical>
+    </tab>
+
+    <!-- Developer Mode only (set in UserData/BeatFisher.json); the cheats work in either game mode -->
+    <tab id='dev-tab' tags='fishing-settings' tab-name='Developer'>
+      <vertical child-control-height='false' child-expand-height='false' spacing='1' preferred-width='100'>
+        <dropdown-list-setting value='mode' options='modes' text='Game Mode' apply-on-change='true' formatter='mode-name'
+                               hover-hint='Career: level up and unlock rods and baits. Free Play: everything unlocked and tunable, with its own journal, but no XP.' />
+        <bool-setting value='debug-overlay' text='Debug Overlay' apply-on-change='true'
+                      hover-hint='Live cast speed, hook flicks and tilt values beside you while fishing.' />
+        <list-setting value='forced-trait' bind-value='true' options='trait-options' text='Force Trait' apply-on-change='true' formatter='trait-option'
+                      hover-hint='Every fish gets this trait (the M key cycles it too).' />
+        <list-setting value='forced-family' options='family-options' text='Force Species' apply-on-change='true' formatter='family-option'
+                      hover-hint='Only this species bites. A bait that rules it out finds no fish.' />
+        <bool-setting value='instant-bite' text='Instant Bite' apply-on-change='true'
+                      hover-hint='A fish bites as soon as the bobber lands.' />
+        <bool-setting value='instant-catch' text='Instant Catch' apply-on-change='true'
+                      hover-hint='Hooking a fish lands it straight away, no fight.' />
+        <horizontal preferred-width='95' preferred-height='8' spacing='2'>
+          <button text='Shader Test' on-click='shader-test' preferred-width='25' preferred-height='8'
+                  hover-hint='Cycles tiles over the lake, one per game-style shader: color alpha 0, alpha 1, then off. For picking shaders on a new game version.' />
+          <button text='Reload Content' on-click='reload-content' preferred-width='30' preferred-height='8'
+                  hover-hint='Reads the files in UserData/BeatFisher/Content/, merged over the built-in ones. A new fish or fight uses them straight away.' />
+          <button text='Test Level-Up Banner' on-click='test-level-up' preferred-width='36' preferred-height='8'
+                  hover-hint='Shows a sample level-up banner for the next level. No XP is awarded.' />
+        </horizontal>
+        <text text='~content-status' font-size='3' font-color='#c8d6e5' rich-text='true' align='Center' word-wrapping='false' overflow-mode='Ellipsis' preferred-width='95' preferred-height='5' size-delta-x='95' size-delta-y='5' />
+      </vertical>
+    </tab>
+
+  </vertical>
+</bg>

@@ -1,0 +1,18 @@
+<bg xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:noNamespaceSchemaLocation='https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd'>
+  <vertical bg='round-rect-panel' bg-color='#0b2238' pad='3' spacing='2' preferred-width='84' vertical-fit='PreferredSize'>
+    <horizontal spacing='3' child-align='UpperLeft' child-expand-width='false'>
+      <image id='cover' preserve-aspect='true' preferred-width='25' preferred-height='25' />
+      <!-- Title, then one tightly spaced block: artist [mapper] / duration · BPM / date · votes (rating) / difficulties -->
+      <vertical spacing='0.5' child-align='UpperLeft' preferred-width='50' child-expand-height='false' child-control-height='true'>
+        <text id='title' text='' font-size='5.5' font-color='#ffffff' word-wrapping='false' overflow-mode='Ellipsis' />
+        <text id='details' text='' font-size='3.3' font-color='#c8d6e5' word-wrapping='true' rich-text='true' />
+      </vertical>
+    </horizontal>
+    <horizontal spacing='2' child-expand-width='false' horizontal-fit='PreferredSize'>
+      <button id='release-button' text-key='BF_UI_RELEASE' on-click='release' preferred-width='22' preferred-height='9' hover-hint-key='BF_HINT_RELEASE' />
+      <button id='keep-button' text-key='BF_UI_KEEP' on-click='keep' preferred-width='22' preferred-height='9' hover-hint-key='BF_HINT_KEEP' />
+      <primary-button id='play-button' text-key='BF_UI_PLAY' on-click='play' preferred-width='24' preferred-height='9' hover-hint-key='BF_HINT_PLAY_CATCH' />
+    </horizontal>
+    <text id='status' text='' font-size='3' align='Center' font-color='#c8d6e5' />
+  </vertical>
+</bg>

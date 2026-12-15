@@ -1,0 +1,194 @@
+// BeatFisher's balance numbers: every value that changes how the game plays or progresses.
+// To try changes without a rebuild, turn on Developer Mode and put a balance.json with just the values you want to change in
+// UserData/BeatFisher/Content/, then press Reload Content on the Developer settings tab. Those values merge over this file.
+// A change to this file itself: run `dotnet test tests/BeatFisher.Tests` and review what the golden files say changed.
+{
+  "schemaVersion": 1,
+
+  "progression": {
+    // XP to get from level L to the next = xpPerLevelBase + xpPerLevelStep x (L - 1). Level comes from total XP,
+    // so changing this after release moves existing players up or down.
+    "xpPerLevelBase": 120,
+    "xpPerLevelStep": 30,
+    // Catch XP = catchXpBase x (1 + catchXpLinear x d + catchXpCubic x d^3) x (kg / catchXpKgDivisor, counting at least catchXpMinKg)
+    // / zone scale x perfect x trait, where d is the fish's difficulty, 0 to 1
+    "catchXpBase": 5,
+    "catchXpLinear": 2,
+    "catchXpCubic": 3,
+    "catchXpKgDivisor": 2,
+    "catchXpMinKg": 1,
+    // A perfect catch: the fish stayed in the zone for this share of the fight, and the XP is multiplied by this
+    "perfectZoneShare": 0.85,
+    "perfectMultiplier": 1.5,
+    "escapeXp": 3,
+    // Clear XP = clearXpBase x (1 + NPS, counting at most clearXpMaxNps) x score share^2, times fullComboMultiplier for a full combo
+    "clearXpBase": 10,
+    "clearXpMaxNps": 20,
+    "fullComboMultiplier": 1.2
+  },
+
+  // The Catch Difficulty setting. fishScale: how lively fish are. zoneSize: the catch zone as a share of the bar.
+  // lossScale: how fast the meter drains. weightScale: fish weight, which is how harder settings pay more XP.
+  "difficulty": {
+    "easy": { "fishScale": 0.55, "zoneSize": 0.36, "lossScale": 0.7, "weightScale": 0.75 },
+    "normal": { "fishScale": 0.78, "zoneSize": 0.32, "lossScale": 0.85, "weightScale": 1 },
+    "hard": { "fishScale": 1, "zoneSize": 0.28, "lossScale": 1, "weightScale": 1.25 },
+    "expert": { "fishScale": 1.15, "zoneSize": 0.24, "lossScale": 1.15, "weightScale": 1.5 }
+  },
+
+  // What each rod stat rating means: multipliers for ratings -3, -2, -1, 0, +1, +2, +3
+  "rodStats": {
+    "handling": [0.6, 0.72, 0.86, 1, 1.2, 1.45, 1.75],    // catch zone speed
+    "catchZone": [0.7, 0.8, 0.9, 1, 1.12, 1.25, 1.4],     // catch zone size
+    "reelSpeed": [1.5, 1.3, 1.15, 1, 0.87, 0.75, 0.62],   // fight length (lower is shorter)
+    "biteSpeed": [1.6, 1.35, 1.15, 1, 0.8, 0.62, 0.45]    // wait for bites (lower is sooner)
+  },
+
+  "fishWeight": {
+    // Kg = minKg + kgPerMinute x minutes + kgPerNote x notes. Past maxSeconds and maxNps a map counts no more, which also bounds XP
+    "minKg": 0.4,
+    "kgPerMinute": 0.6,
+    "kgPerNote": 0.001,
+    "kgPerMinuteNoNotes": 0.9,   // no difficulty data: length stands in for the notes too
+    "maxSeconds": 600,
+    "maxNps": 15,
+    // Natural variation: most fish are multiplied by normalMin to normalMax, and giantChance of them by giantMin to giantMax
+    "giantChance": 0.07,
+    "giantMin": 1.6,
+    "giantMax": 2.5,
+    "normalMin": 0.7,
+    "normalMax": 1.2
+  },
+
+  // How a map becomes a fish
+  "fishProfile": {
+    // Difficulty (0 to 1) from the hardest NPS, an Expert+ difficulty, and the song's length
+    "npsEasiest": 1.5,
+    "npsHardest": 8.5,
+    "npsShare": 0.8,
+    "expertPlusBonus": 0.1,
+    "shortestSeconds": 120,
+    "longestSeconds": 420,
+    "lengthShare": 0.1,
+    "minDifficulty": 0.05,
+    // The catch zone from the map's NJS: scaled by up to maxZoneChange, more steeply further from neutralNjs
+    "neutralNjs": 16,
+    "maxZoneChange": 0.3,
+    "zoneChangeRange": 10,
+    "zoneChangePower": 1.5,
+    // Fish with no style tag fight by tempo: below slowBpm they sink, above fastBpm they float
+    "slowBpm": 110,
+    "fastBpm": 175
+  },
+
+  "traits": {
+    "goldenChance": 0.015,   // rolled first, on any fish
+    "traitChance": 0.2,      // otherwise, the chance of one of the other traits
+    "favoriteShare": 0.5,    // share of those that go to the species' favorite trait
+    "chonkyWeight": 1.6,
+    "xp": { "teleporting": 1.4, "dancer": 1.3, "chonky": 1.3, "golden": 2, "spinny": 1.3, "chameleon": 1.4 }
+  },
+
+  "bites": {
+    "minWait": 5,
+    "maxWait": 15,
+    "maxNibbles": 3,
+    "nibbleMinSpacing": 0.8,
+    "firstNibbleAfter": 1.5,
+    "lastNibbleBefore": 1.2,
+    "biteWindow": 1,         // seconds to hook a bite
+    "nibbleWindow": 0.45     // reacting within this long of a nibble spooks the fish
+  },
+
+  // Where the fish bites scales it: from the shore (-) to the lake's center (+), plus a little randomness
+  "castingSpot": {
+    "weightRange": 0.2,
+    "weightNoise": 0.06,
+    "fightRange": 0.1,
+    "fightNoise": 0.03
+  },
+
+  // The catch bar fight. Positions and speeds are in bars: 1 is the whole bar.
+  "fight": {
+    "startProgress": 0.3,
+    // Meter per second, before the rod's Reel Speed. Filling beats draining on every difficulty:
+    // real players drift in and out of the zone far more than the sim's bots, and a slip shouldn't cost more than it earns
+    "gainRate": 0.1,
+    "lossRate": 0.08,
+    "minZoneSize": 0.15,
+    "maxZoneSize": 0.6,
+
+    // The catch zone, scaled by the rod's Handling
+    "triggerAcceleration": 3.2,
+    "triggerGravity": 2.6,
+    "maxZoneSpeed": 1.6,
+    "bottomBounce": 0.35,
+    "tiltMaxSpeed": 1.4,
+    "tiltResponsiveness": 6,
+    "tiltSag": 0.1,          // "level" slowly sinks, like a fish pulling
+
+    // How fish move, by difficulty d (0 to 1)
+    "retargetBase": 0.4,     // new targets per second = retargetBase + retargetPerDifficulty x d
+    "retargetPerDifficulty": 2.2,
+    "smoothRetargetShare": 0.6,
+    "reachBase": 0.15,       // how far a new target can be
+    "reachPerDifficulty": 0.7,
+    "dartChancePerDifficulty": 1.5,
+    "dartCooldown": 1.2,
+    "dartBurst": 0.8,
+    "smoothSpeedShare": 0.75,
+    "stiffnessBase": 6,      // snappier for harder fish
+    "stiffnessPerDifficulty": 22,
+    "dampingBase": 4,
+    "dampingPerCalm": 4,
+
+    // Teleporting
+    "blinkDelayBase": 2.2,   // seconds to the next blink = base - perDifficulty x d + up to spread
+    "blinkDelayPerDifficulty": 0.8,
+    "blinkDelaySpread": 0.8,
+    "blinkWarnTime": 0.6,    // the icon flickers and its landing spot shows this long before a blink
+    "blinkMinJump": 0.3,
+    "blinkGrace": 0.4,       // no drain right after a blink
+    "chainBlinkChance": 0.25,
+    "chainBlinkDelay": 0.9,
+
+    // Dancer
+    "danceRestBase": 1.4,
+    "danceRestPerDifficulty": 0.6,
+    "danceRestSpread": 0.2,
+    "danceShowBase": 0.6,    // the notes show this long, plus danceShowPerNote per note...
+    "danceShowPerNote": 0.35,
+    "danceHideTime": 0.3,    // ...then vanish this long before the first dash
+    "dashTime": 0.22,        // each dash snaps to its spot in this long...
+    "dashHold": 0.35,        // ...and holds there this long (less for lively fish) before the next
+    "dashGrace": 0.15,       // no drain this long as each dash starts
+
+    // Chonky
+    "chargeDelayMin": 2.5,
+    "chargeDelaySpread": 1.5,
+    "chargeWindup": 0.35,
+    "chargeSpeed": 2.2,
+    "chonkyGain": 0.8,       // heavy fish reel in slower
+    "chonkySag": 0.25,       // extra pull down on tilt
+    "chonkyGravity": 0.8,    // extra fall on trigger
+    "slamSpeed": 0.15,       // hitting the top or bottom this fast bonks (Chonky: dazes it)
+    "bonkCooldown": 0.4,
+    "dazeTime": 0.8          // no drain for this long, with the catch zone stunned too
+  },
+
+  "casting": {
+    // The swing launches the bobber. The look-back is short, so release timing matters.
+    "swingWindow": 0.2,      // how far back a release looks for the swing's peak
+    "swingSpan": 0.08,       // its speed is averaged over this long, so one jittery frame does not count
+    "minSpeed": 2.5,          // a slower launch does not cast
+    "maxSwingSpeed": 26,      // a backstop well past the far shore (about 22 m), so wild swings and tracking spikes stay in view
+    "lift": 20,               // a swing's fastest moment often points down: this keeps it off the water
+    "minPitch": 20,
+    "maxPitch": 50,
+    "desktopPitch": 31,
+    "desktopMaxSpeed": 19,    // a full charge has no swing to measure: this lands on the water, near the far shore
+    // The bobber in flight: heavier than real gravity and slowed by the air, so it snaps out and drops instead of floating
+    "gravity": 14,
+    "airDrag": 0.25
+  }
+}

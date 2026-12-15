@@ -1,0 +1,37 @@
+<bg xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:noNamespaceSchemaLocation='https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd'>
+  <!-- The journal's selected fish, laid out like the catch panel. Every text has an explicit size so a long
+       name can't grow its rect over the controls. -->
+  <vertical bg='round-rect-panel' bg-color='#0b2238' pad='3' spacing='2' preferred-width='90' child-expand-height='false' vertical-fit='PreferredSize'>
+    <horizontal spacing='3' child-align='UpperLeft' child-expand-width='false'>
+      <!-- Put this fish on the trophy plaque / in the aquarium (each shows once that decoration is unlocked) -->
+      <vertical id='display-column' spacing='2' child-align='UpperCenter' preferred-width='8' child-expand-height='false'>
+        <clickable-image id='plaque-button' src='BeatFisher.Resources.plaque.png' on-click='toggle-plaque' preserve-aspect='true'
+                         preferred-width='8' preferred-height='8' hover-hint=' ' />
+        <clickable-image id='aquarium-button' src='BeatFisher.Resources.aquarium.png' on-click='toggle-aquarium' preserve-aspect='true'
+                         preferred-width='8' preferred-height='8' hover-hint=' ' />
+      </vertical>
+      <image id='cover' preserve-aspect='true' preferred-width='25' preferred-height='25' />
+      <vertical spacing='0.5' child-align='UpperLeft' preferred-width='45' child-expand-height='false' child-control-height='true'>
+        <text id='title' text='' font-size='5.5' font-color='#ffffff' word-wrapping='false' overflow-mode='Ellipsis' />
+        <text id='details' text='' font-size='3.3' font-color='#c8d6e5' word-wrapping='true' rich-text='true' />
+      </vertical>
+    </horizontal>
+    <vertical spacing='0.5' child-expand-height='false' vertical-fit='PreferredSize'>
+      <text id='catch' text='' font-size='3.6' align='Center' rich-text='true' word-wrapping='false' overflow-mode='Ellipsis'
+            preferred-width='84' preferred-height='5' />
+      <text id='catch-meta' text='' font-size='3' font-color='#9fb3c8' align='Center' rich-text='true' word-wrapping='false' overflow-mode='Ellipsis'
+            preferred-width='84' preferred-height='4' />
+    </vertical>
+    <!-- Close comes first, where the catch panel has Release -->
+    <horizontal spacing='2' child-expand-width='false' horizontal-fit='PreferredSize'>
+      <button text-key='BF_UI_CLOSE' on-click='close' preferred-width='20' preferred-height='9'
+              hover-hint-key='BF_HINT_CLOSE_DETAILS' />
+      <button id='keep-button' text-key='BF_UI_KEEP' on-click='keep' preferred-width='26' preferred-height='9'
+              hover-hint-key='BF_HINT_KEEP' />
+      <primary-button id='play-button' text-key='BF_UI_PLAY' on-click='play' preferred-width='26' preferred-height='9'
+                      hover-hint-key='BF_HINT_PLAY' />
+    </horizontal>
+    <text id='status' text='' font-size='3' font-color='#c8d6e5' align='Center' rich-text='true' word-wrapping='false' overflow-mode='Ellipsis'
+          preferred-width='84' preferred-height='4' />
+  </vertical>
+</bg>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy to BeatFisher.csproj.user (git-ignored) and fill in your paths. -->
+<Project>
+	<PropertyGroup>
+		<!-- Your Beat Saber 1.40.8 install: the build references its DLLs and copies BeatFisher.dll into its Plugins folder. -->
+		<BeatSaberDir>C:\Path\To\Beat Saber</BeatSaberDir>
+		<!-- Optional: a second, newer install that also gets the built DLL (check it with the tools' compat command). -->
+		<!--<ExtraGameDir>C:\Path\To\Another\Beat Saber</ExtraGameDir>-->
+	</PropertyGroup>
+</Project>

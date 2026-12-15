@@ -1,0 +1,37 @@
+<bg xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:noNamespaceSchemaLocation='https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd'>
+  <!-- Every page has the same rows at the same heights (title, a pinned 50-high grid or list, Back + counter) and fits
+       the screen (~80 high) with room to spare. Taller, the layout squeezed the texts to nothing and shifted the tabs;
+       a height that changed between pages shifted them too. Explicit sizes on every text: a text without them can grow
+       over the controls and swallow their clicks. -->
+  <vertical spacing='1' pad-top='2' pad-left='4' pad-right='4' child-expand-height='false' child-align='UpperCenter'>
+    <text-segments id='filter' contents='filters' select-cell='filter-selected' preferred-width='60' preferred-height='7' />
+    <text id='header' text='' font-size='3.8' font-color='#ffffff' align='Center' word-wrapping='false' overflow-mode='Ellipsis'
+          preferred-width='100' preferred-height='5' />
+    <!-- Journal top level: one tile per family (the Unidentified tile hides when there's nothing older) -->
+    <grid id='tiles' cell-size-x='18.5' cell-size-y='24' spacing-x='1.5' spacing-y='2' preferred-width='100' preferred-height='50'
+          child-align='UpperCenter'>
+      <macro.for-each hosts='family-tiles'>
+        <vertical id='tile' spacing='0.3' child-align='UpperCenter' child-expand-height='false' child-control-height='true'>
+          <clickable-image id='tile-image' on-click='clicked' preserve-aspect='true' preferred-width='15' preferred-height='15'
+                           hover-hint=' ' />
+          <text id='tile-name' text='' font-size='2.6' font-color='#ffffff' align='Center' word-wrapping='true' overflow-mode='Ellipsis'
+                preferred-width='18' preferred-height='5' />
+          <text id='tile-sub' text='' font-size='2.4' font-color='#9fb3c8' align='Center' word-wrapping='false' overflow-mode='Ellipsis'
+                preferred-width='18' preferred-height='3' />
+        </vertical>
+      </macro.for-each>
+    </grid>
+    <vertical id='list-box' preferred-width='100' preferred-height='50'>
+      <list id='list' select-cell='entry-selected' visible-cells='6' list-style='List' preferred-width='100' preferred-height='50' />
+    </vertical>
+    <!-- Back, the counter and Customize share the last row, which keeps its height whether Back shows or not -->
+    <horizontal spacing='3' preferred-width='100' preferred-height='7' min-height='7' child-expand-width='false' child-align='MiddleCenter'>
+      <button id='back-button' text-key='BF_UI_BACK' on-click='back' preferred-width='20' preferred-height='7' active='false'
+              hover-hint-key='BF_HINT_BACK' />
+      <text id='empty' text='' font-size='3.4' font-color='#9fb3c8' align='Center' word-wrapping='false' overflow-mode='Ellipsis'
+            preferred-width='50' preferred-height='5' />
+      <button text-key='BF_UI_CUSTOMIZE' on-click='customize' preferred-width='22' preferred-height='7'
+              hover-hint-key='BF_HINT_CUSTOMIZE' />
+    </horizontal>
+  </vertical>
+</bg>

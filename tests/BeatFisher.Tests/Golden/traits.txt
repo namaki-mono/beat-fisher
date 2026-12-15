@@ -1,0 +1,18 @@
+None: name '' xp 1 hex #FFFFFF
+Teleporting: name 'Teleporting' xp 1.4 hex #C799FF
+Dancer: name 'Dancer' xp 1.3 hex #FF8AD9
+Chonky: name 'Chonky' xp 1.3 hex #FFB066
+Golden: name 'Golden' xp 2 hex #FFBD0D
+Spinny: name 'Spinny' xp 1.3 hex #80E8FF
+Chameleon: name 'Chameleon' xp 1.4 hex #73D9A6
+Bullseye Bass: None=15728 Teleporting=1368 Dancer=368 Chonky=393 Golden=324 Spinny=415 Chameleon=1404
+Seesaw Sunfish: None=15728 Teleporting=414 Dancer=368 Chonky=393 Golden=324 Spinny=2380 Chameleon=393
+Tryhard Trout: None=15728 Teleporting=414 Dancer=368 Chonky=393 Golden=324 Spinny=2380 Chameleon=393
+Boogie Betta: None=15728 Teleporting=414 Dancer=2333 Chonky=393 Golden=324 Spinny=415 Chameleon=393
+Swole Salmon: None=15728 Teleporting=414 Dancer=368 Chonky=2358 Golden=324 Spinny=415 Chameleon=393
+Poodlefish: None=15728 Teleporting=414 Dancer=2333 Chonky=393 Golden=324 Spinny=415 Chameleon=393
+Turbo Tuna: None=15728 Teleporting=414 Dancer=368 Chonky=393 Golden=324 Spinny=2380 Chameleon=393
+Pretzel Squid: None=15728 Teleporting=2379 Dancer=368 Chonky=393 Golden=324 Spinny=415 Chameleon=393
+Mudskipper: None=15716 Teleporting=737 Dancer=841 Chonky=768 Golden=330 Spinny=803 Chameleon=805
+chonky 5.3
+unchonky 3.3

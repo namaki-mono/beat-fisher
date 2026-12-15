@@ -1,0 +1,68 @@
+// The rods, in the order the picker lists them. What unlocks each is in ladder.json; its name and description are in strings.csv.
+//
+// ratings: -3 to +3 (leave one out for 0, the original feel; higher is always better). The tables in balance.json say what each means.
+// weightMultiplier: fish weigh this much more, which is how rods pay more XP. Default 1.
+// perfectMultiplier: what a perfect catch pays, in place of the usual in balance.json.
+// traitRerolls: a fish with no trait gets this many more chances to roll one.
+// barPerks: what it does in the fight, one or more of combo, magnet and glass (Minigame/Perks/). Any number left out keeps the perk's default.
+//   A rod can combine perks, but run the sim (`dotnet run --project tools/BeatFisher.Tools -c Release -- sim`) first: combinations can compound.
+//
+// Balance notes (XP per minute against the Twig Rod, averaged over trigger and tilt on Normal and Hard, 20% trait fish):
+// Whip 1.47, Glass 1.47 (snaps 2-17% of fights), Heavy 1.30, Combo 1.03 (slow to start), Magnet 0.96. Easy rods land more perfect catches, so their weights stay low.
+{
+  "schemaVersion": 1,
+  "rods": [
+    {
+      "id": "twig",
+      "look": { "handle": "#8C6640", "reel": "#99BF73", "blank": "#806B4C" }
+    },
+    {
+      "id": "bamboo",
+      "ratings": { "handling": 1, "catchZone": 1, "reelSpeed": -1, "biteSpeed": 2 },
+      "look": { "handle": "#D9BF80", "reel": "#BFD98C", "blank": "#CCD180" }
+    },
+    {
+      "id": "magnet",
+      "ratings": { "handling": -1 },
+      "weightMultiplier": 0.7,
+      "barPerks": [{ "type": "magnet", "pull": 1 }],
+      "look": { "handle": "#404047", "reel": "#E63333", "blank": "#C7CCD9" }
+    },
+    {
+      "id": "carbon",
+      "ratings": { "handling": 2, "reelSpeed": 2 },
+      "look": { "handle": "#1F1F24", "reel": "#CCD1E0", "blank": "#26262E" }
+    },
+    {
+      "id": "heavy",
+      "ratings": { "handling": -2, "catchZone": 3, "reelSpeed": -2, "biteSpeed": -1 },
+      "weightMultiplier": 1.2,
+      "look": { "handle": "#4C382E", "reel": "#8C8C99", "blank": "#99261F", "thickness": 1.35 }
+    },
+    {
+      "id": "whip",
+      "ratings": { "handling": 3, "catchZone": -2, "reelSpeed": 2 },
+      "perfectMultiplier": 3,
+      "look": { "handle": "#334C52", "reel": "#4CD9CC", "blank": "#33A6A6", "thickness": 0.75 }
+    },
+    {
+      "id": "lucky",
+      "ratings": { "catchZone": -1, "reelSpeed": -1, "biteSpeed": 1 },
+      "traitRerolls": 2,
+      "look": { "handle": "#593373", "reel": "#FFCC33", "blank": "#F2BF33" }
+    },
+    {
+      "id": "combo",
+      "ratings": { "reelSpeed": -1, "biteSpeed": 1 },
+      "barPerks": [{ "type": "combo", "startRate": 0.7, "normalAfter": 1, "ramp": 2.5, "maxRate": 2 }],
+      "look": { "handle": "#332E4C", "reel": "#FF73B2", "blank": "#FF9940" }
+    },
+    {
+      "id": "glass",
+      "ratings": { "handling": 1, "catchZone": 1, "reelSpeed": 1 },
+      "weightMultiplier": 1.2,
+      "barPerks": [{ "type": "glass", "snapSeconds": 1.5 }],
+      "look": { "handle": "#D1E0F2", "reel": "#99E6FF", "blank": "#BFF2FF", "thickness": 0.85 }
+    }
+  ]
+}

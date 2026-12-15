@@ -1,0 +1,161 @@
+wait 0.05: bite 1.4214281 nibbles 
+wait 0.05: bite 0.9366504 nibbles 
+wait 0.05: bite 0.7020911 nibbles 
+wait 0.05: bite 1.2957848 nibbles 
+wait 0.05: bite 1.3127674 nibbles 
+wait 0.05: bite 0.6305527 nibbles 
+wait 0.05: bite 1.4436419 nibbles 
+wait 0.05: bite 1.1812791 nibbles 
+wait 0.05: bite 1.3935014 nibbles 
+wait 0.05: bite 1.0163631 nibbles 
+wait 0.05: bite 1.4358946 nibbles 
+wait 0.05: bite 0.7310575 nibbles 
+wait 0.05: bite 1.2381191 nibbles 
+wait 0.05: bite 1.0867325 nibbles 
+wait 0.05: bite 0.60941833 nibbles 
+wait 0.05: bite 1.1316346 nibbles 
+wait 0.05: bite 1.2630148 nibbles 
+wait 0.05: bite 0.9672348 nibbles 
+wait 0.05: bite 1.2092228 nibbles 
+wait 0.05: bite 1.1519511 nibbles 
+wait 0.05: bite 0.8037035 nibbles 
+wait 0.05: bite 1.3555053 nibbles 
+wait 0.05: bite 0.7514133 nibbles 
+wait 0.05: bite 1.3840216 nibbles 
+wait 0.05: bite 0.67533004 nibbles 
+wait 0.05: bite 0.51163363 nibbles 
+wait 0.05: bite 0.6493137 nibbles 
+wait 0.05: bite 0.90203303 nibbles 
+wait 0.05: bite 1.1822451 nibbles 
+wait 0.05: bite 0.93677294 nibbles 
+wait 0.05: bite 0.5629843 nibbles 
+wait 0.05: bite 1.384976 nibbles 
+wait 0.05: bite 0.57335395 nibbles 
+wait 0.05: bite 1.4064476 nibbles 
+wait 0.05: bite 0.63019043 nibbles 
+wait 0.05: bite 1.1812919 nibbles 
+wait 0.05: bite 1.0633752 nibbles 
+wait 0.05: bite 0.51423967 nibbles 
+wait 0.05: bite 1.0979841 nibbles 
+wait 0.05: bite 1.1109343 nibbles 
+wait 0.45: bite 6.3964257 nibbles 2.1464753 3.1140456
+wait 0.45: bite 5.173725 nibbles 3.9598582
+wait 0.45: bite 2.837487 nibbles 1.6297385
+wait 0.45: bite 5.315756 nibbles 3.8371816
+wait 0.45: bite 3.218968 nibbles 1.6650023
+wait 0.45: bite 4.2907023 nibbles 
+wait 0.45: bite 6.1305637 nibbles 3.0950663
+wait 0.45: bite 6.279601 nibbles 
+wait 0.45: bite 2.4626577 nibbles 
+wait 0.45: bite 5.035224 nibbles 1.7485662 3.2881584
+wait 0.45: bite 5.4415026 nibbles 3.2873254
+wait 0.45: bite 3.6166656 nibbles 2.2842124
+wait 0.45: bite 5.7669096 nibbles 1.7901407
+wait 0.45: bite 6.2280974 nibbles 2.1185813
+wait 0.45: bite 5.356984 nibbles 
+wait 0.45: bite 5.86576 nibbles 2.9813814
+wait 0.45: bite 5.3201027 nibbles 2.64439
+wait 0.45: bite 2.5334291 nibbles 
+wait 0.45: bite 6.232392 nibbles 1.7591147 3.307221 4.701928
+wait 0.45: bite 3.0505896 nibbles 
+wait 0.45: bite 4.8367662 nibbles 2.3248632
+wait 0.45: bite 6.556556 nibbles 
+wait 0.45: bite 4.983224 nibbles 2.5263593
+wait 0.45: bite 5.1458197 nibbles 3.0748167
+wait 0.45: bite 5.808839 nibbles 
+wait 0.45: bite 6.4853716 nibbles 5.1321115
+wait 0.45: bite 3.8866503 nibbles 2.0033736
+wait 0.45: bite 6.366678 nibbles 2.9790864
+wait 0.45: bite 4.245909 nibbles 
+wait 0.45: bite 5.4368167 nibbles 2.0149484 3.4325013
+wait 0.45: bite 5.906975 nibbles 3.5437193
+wait 0.45: bite 2.8217957 nibbles 
+wait 0.45: bite 5.8016825 nibbles 2.221833 4.1983232
+wait 0.45: bite 5.8196588 nibbles 
+wait 0.45: bite 4.1359644 nibbles 
+wait 0.45: bite 2.6735535 nibbles 
+wait 0.45: bite 2.844721 nibbles 
+wait 0.45: bite 6.511208 nibbles 1.998865 3.5823376
+wait 0.45: bite 3.6690233 nibbles 1.9463768
+wait 0.45: bite 2.9873145 nibbles 1.7129978
+wait 1: bite 14.21428 nibbles 3.513756 6.527715
+wait 1: bite 11.497168 nibbles 7.701902 8.650051 10.247854
+wait 1: bite 6.3055267 nibbles 3.6540327 4.9023266
+wait 1: bite 11.812791 nibbles 9.642291
+wait 1: bite 7.153262 nibbles 2.9158843 5.667784
+wait 1: bite 9.534894 nibbles 
+wait 1: bite 13.623475 nibbles 6.5789514 7.909158
+wait 1: bite 13.95467 nibbles 
+wait 1: bite 5.472573 nibbles 3.2160525
+wait 1: bite 12.657331 nibbles 2.5598793
+wait 1: bite 12.092228 nibbles 6.7535486 7.623273
+wait 1: bite 8.037035 nibbles 6.0658627
+wait 1: bite 12.815355 nibbles 2.4569492
+wait 1: bite 13.840217 nibbles 1.6296014 3.4532146 5.0488863
+wait 1: bite 11.904409 nibbles 
+wait 1: bite 13.035023 nibbles 6.3361564
+wait 1: bite 11.822451 nibbles 5.48444 8.224465
+wait 1: bite 5.6298428 nibbles 1.7149155 4.0928407
+wait 1: bite 10.116139 nibbles 2.8193965 5.763071
+wait 1: bite 11.81292 nibbles 6.6339927
+wait 1: bite 14.570126 nibbles 
+wait 1: bite 11.073832 nibbles 5.264221 6.61586
+wait 1: bite 11.435155 nibbles 7.1244006
+wait 1: bite 12.908531 nibbles 
+wait 1: bite 14.411937 nibbles 12.73775
+wait 1: bite 8.637001 nibbles 2.3010192 4.018459
+wait 1: bite 14.148174 nibbles 6.118032
+wait 1: bite 9.435354 nibbles 
+wait 1: bite 12.081816 nibbles 3.2652445 8.124621
+wait 1: bite 13.126611 nibbles 8.1446
+wait 1: bite 6.270657 nibbles 
+wait 1: bite 12.892628 nibbles 3.872059 10.367124 11.319259
+wait 1: bite 12.932575 nibbles 
+wait 1: bite 9.191032 nibbles 
+wait 1: bite 5.94123 nibbles 1.9283618
+wait 1: bite 14.469352 nibbles 3.0405402 7.9304457
+wait 1: bite 8.153385 nibbles 4.012081 4.8312206
+wait 1: bite 6.638477 nibbles 4.419752
+wait 1: bite 9.553596 nibbles 2.3199914 7.196845
+wait 1: bite 9.100234 nibbles 3.2749376 5.1420546
+wait 1.6: bite 22.74285 nibbles 5.005335 10.251718
+wait 1.6: bite 18.395468 nibbles 12.565124 14.256764 17.107483
+wait 1.6: bite 10.088843 nibbles 5.9142814 8.472422
+wait 1.6: bite 18.900465 nibbles 15.975137
+wait 1.6: bite 11.44522 nibbles 4.2804832 9.684605
+wait 1.6: bite 15.255831 nibbles 
+wait 1.6: bite 21.79756 nibbles 10.379553 12.705158
+wait 1.6: bite 22.327473 nibbles 
+wait 1.6: bite 8.756117 nibbles 5.2483654 6.1209073
+wait 1.6: bite 20.25173 nibbles 3.368243
+wait 1.6: bite 19.347565 nibbles 10.811825 12.353396
+wait 1.6: bite 12.859256 nibbles 10.1912985
+wait 1.6: bite 20.504568 nibbles 3.1843765
+wait 1.6: bite 22.144346 nibbles 1.7262087 4.909178 7.6942925
+wait 1.6: bite 19.047056 nibbles 
+wait 1.6: bite 20.856037 nibbles 9.995911
+wait 1.6: bite 18.915922 nibbles 8.582676 13.4533
+wait 1.6: bite 9.007749 nibbles 1.9626981 7.0822062
+wait 1.6: bite 16.185823 nibbles 3.8992467 9.25215
+wait 1.6: bite 18.900671 nibbles 10.627055
+wait 1.6: bite 23.3122 nibbles 
+wait 1.6: bite 17.71813 nibbles 8.250979 10.675089
+wait 1.6: bite 18.296247 nibbles 11.542128 12.731434
+wait 1.6: bite 20.65365 nibbles 
+wait 1.6: bite 23.0591 nibbles 21.03481
+wait 1.6: bite 13.819201 nibbles 3.000201 6.216733
+wait 1.6: bite 22.63708 nibbles 9.5423355
+wait 1.6: bite 15.096567 nibbles 
+wait 1.6: bite 19.330906 nibbles 4.629204 13.243297
+wait 1.6: bite 21.002577 nibbles 13.163742
+wait 1.6: bite 10.0330515 nibbles 
+wait 1.6: bite 20.628204 nibbles 5.6723056 17.096722 18.771471
+wait 1.6: bite 20.692122 nibbles 
+wait 1.6: bite 14.705652 nibbles 
+wait 1.6: bite 9.505968 nibbles 2.3994784
+wait 1.6: bite 23.150963 nibbles 4.1769123 12.673836
+wait 1.6: bite 13.045417 nibbles 6.265577 7.8195367
+wait 1.6: bite 10.621563 nibbles 7.372575 8.400751
+wait 1.6: bite 15.285753 nibbles 3.0058093 11.961529
+wait 1.6: bite 14.560374 nibbles 3.5192266 4.7891645 8.249149
+instant 0.6

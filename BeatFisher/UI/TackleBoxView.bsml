@@ -1,0 +1,21 @@
+<bg xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:noNamespaceSchemaLocation='https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd'>
+  <vertical bg='round-rect-panel' bg-color='#0b2238' pad='2' spacing='0.5' horizontal-fit='PreferredSize' vertical-fit='PreferredSize' child-expand-height='false'>
+    <text text-key='BF_UI_TACKLE_BOX' active='~expanded' font-size='3' font-color='#9fb3c8' align='Center' preferred-height='4' />
+    <horizontal spacing='1' child-expand-width='false' child-align='MiddleCenter' preferred-height='8'>
+      <button text='←' on-click='prev' active='~expanded' preferred-width='8' preferred-height='8' />
+      <!-- Tap the name for a drop-down list of every bait -->
+      <clickable-text id='bait-name' text='' on-click='toggle-list' font-size='4.4' align='Center' preferred-width='28'
+                      word-wrapping='false' overflow-mode='Ellipsis' />
+      <button text='→' on-click='next' active='~expanded' preferred-width='8' preferred-height='8' />
+    </horizontal>
+    <!-- The Genre Lure's genre: ← name →, the name opening the same drop-down list with the genres -->
+    <horizontal active='~show-genre' spacing='1' child-expand-width='false' child-align='MiddleCenter' preferred-height='6'>
+      <button text='←' on-click='genre-prev' preferred-width='7' preferred-height='6' />
+      <clickable-text id='genre-name' text='' on-click='toggle-genre-list' font-size='3.4' align='Center' preferred-width='28'
+                      word-wrapping='false' overflow-mode='Ellipsis' />
+      <button text='→' on-click='genre-next' preferred-width='7' preferred-height='6' />
+    </horizontal>
+    <text id='bait-desc' text='' active='~show-body' font-size='2.7' font-color='#c8d6e5' align='Center' word-wrapping='true' preferred-width='44' preferred-height='7' />
+    <list id='bait-list' active='~list-open' list-style='Simple' visible-cells='5' cell-size='5' list-width='44' show-scrollbar='true' select-cell='list-picked' />
+  </vertical>
+</bg>
