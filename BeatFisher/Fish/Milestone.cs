@@ -7,7 +7,7 @@ using BeatFisher.Data;
 namespace BeatFisher.Fish
 {
     /// <summary>
-    /// A fishing log goal that can unlock things instead of an angler level (2.7g; what each unlocks is in ladder.json).
+    /// A fishing log goal that can unlock things instead of an angler level (what each unlocks is in ladder.json).
     /// It's counted from the Career journal, so most of them also count catches from before the milestone existed.
     /// </summary>
     internal class Milestone

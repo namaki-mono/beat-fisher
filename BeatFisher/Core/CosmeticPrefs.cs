@@ -7,7 +7,7 @@ using UnityEngine;
 namespace BeatFisher.Core
 {
     /// <summary>
-    /// The player's cosmetic picks (2.7g): looks and colors for the rod's slots, skins for the dock pieces, decorations for the
+    /// The player's cosmetic picks: looks and colors for the rod's slots, skins for the dock pieces, decorations for the
     /// spots, and the catch the plaque and aquarium show. A pick that's still locked falls back to the default.
     /// </summary>
     internal class CosmeticPrefs

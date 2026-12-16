@@ -4,7 +4,7 @@ namespace BeatFisher.World
 {
     /// <summary>
     /// A little cartoon tackle box sitting on the left side of the dock, latch facing the player. It comes in skins
-    /// (2.7g) that share one footprint and the lid hinge, so the lid, click area and picker sit the same for all of them.
+    /// that share one footprint and the lid hinge, so the lid, click area and picker sit the same for all of them.
     /// </summary>
     internal class TackleBoxModel : MonoBehaviour
     {

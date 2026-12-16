@@ -56,7 +56,7 @@ namespace BeatFisher.Core
             _sfx = sfx;
         }
 
-        /// <summary>The container's look: the rod container skin in use (2.7g).</summary>
+        /// <summary>The container's look: the rod container skin in use.</summary>
         private string Style => _cosmetics.CurrentSkin(SkinKind.RodContainer).Id;
 
         private Vector3 PanelPosition => _model.transform.TransformPoint(_model.PanelOffset(_config.RodHolderOpen));

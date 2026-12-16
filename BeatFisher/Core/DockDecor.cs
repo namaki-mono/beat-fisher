@@ -15,7 +15,7 @@ using Zenject;
 namespace BeatFisher.Core
 {
     /// <summary>
-    /// The decoration spots (2.7g): the two ends of the dock and the water beside it, each showing the picked decoration
+    /// The decoration spots: the two ends of the dock and the water beside it, each showing the picked decoration
     /// (Empty by default). Also works out the catch the trophy plaque and aquarium show (the one picked on a fish's details
     /// card, else the heaviest landed catch of the current mode's journal) with its cover, on the dock and in the Customize
     /// preview, and makes those two clickable: the trophy panel opens above them.

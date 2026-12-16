@@ -5,3 +5,11 @@ Refs/
 *.csproj.user
 *.user
 *.suo
+
+# Local working notes, never committed
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.claude/
+docs/DESIGN.md
+docs/CONTENT_GUIDE.md

@@ -19,7 +19,7 @@ using Zenject;
 namespace BeatFisher.UI
 {
     /// <summary>
-    /// The catch panel's twin for a fish on the trophy plaque or in the aquarium (2.7g): clicking either opens it floating
+    /// The catch panel's twin for a fish on the trophy plaque or in the aquarium: clicking either opens it floating
     /// above the decoration with the fish's cover, map details and stats, and Close / Keep / Play. Map details fill in
     /// from BeatSaver; Keep and Play download it like the journal's details card. Grabbing the rod puts it away.
     /// </summary>

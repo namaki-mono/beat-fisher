@@ -23,7 +23,7 @@ namespace BeatFisher.Fish
     }
 
     /// <summary>
-    /// The cosmetic slots (2.7g). Cosmetics only change colors, never the game. Each slot unlocks as a whole in Career
+    /// The cosmetic slots. Cosmetics only change colors, never the game. Each slot unlocks as a whole in Career
     /// (its Saber Colors and Custom looks together); Free Play has them all. A locked slot keeps its default look.
     /// </summary>
     internal static class Cosmetics
@@ -130,7 +130,7 @@ namespace BeatFisher.Fish
     }
 
     /// <summary>
-    /// A model variant for a dock piece (2.7g): a tackle box or a rod container. The first of each kind is the default;
+    /// A model variant for a dock piece: a tackle box or a rod container. The first of each kind is the default;
     /// Career unlocks the rest by level, Free Play has them all. Only the look changes.
     /// </summary>
     internal class Skin : IUnlockable
@@ -191,7 +191,7 @@ namespace BeatFisher.Fish
     }
 
     /// <summary>
-    /// A decoration for a spot (2.7g). Every spot starts Empty and can be emptied again at any time. Career unlocks the
+    /// A decoration for a spot. Every spot starts Empty and can be emptied again at any time. Career unlocks the
     /// items by level, Free Play has them all; the same item may sit in both dock spots.
     /// </summary>
     internal class Decoration : IUnlockable

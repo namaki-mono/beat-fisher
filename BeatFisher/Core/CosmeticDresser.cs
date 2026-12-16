@@ -11,7 +11,7 @@ using Zenject;
 namespace BeatFisher.Core
 {
     /// <summary>
-    /// Dresses the rod and bobber in the picked cosmetics (2.7g): each slot's default look, saber colors or picked color,
+    /// Dresses the rod and bobber in the picked cosmetics: each slot's default look, saber colors or picked color,
     /// and runs the Customize panel's preview turntable. Saber looks follow the hand holding the rod (the right hand's
     /// color while it's on the stand).
     /// </summary>

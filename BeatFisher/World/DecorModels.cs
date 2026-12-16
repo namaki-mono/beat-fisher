@@ -15,7 +15,7 @@ namespace BeatFisher.World
     }
 
     /// <summary>
-    /// The decoration models (2.7g), procedural like the rest of the dock. Each is built standing at its root's origin,
+    /// The decoration models, procedural like the rest of the dock. Each is built standing at its root's origin,
     /// its front (-Z) toward the player, with a small script for its motion.
     /// </summary>
     internal static class DecorModels

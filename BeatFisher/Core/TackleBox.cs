@@ -112,7 +112,7 @@ namespace BeatFisher.Core
 
         private Vector3 PanelPosition => _model.transform.position + (_config.TackleBoxOpen ? OpenPanelOffset : ClosedPanelOffset);
 
-        /// <summary>Builds the box in the skin in use (2.7g), keeping the lid as it was.</summary>
+        /// <summary>Builds the box in the skin in use, keeping the lid as it was.</summary>
         private void BuildModel()
         {
             if (_model != null) UnityEngine.Object.Destroy(_model.gameObject);

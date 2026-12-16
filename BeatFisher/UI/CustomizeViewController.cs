@@ -16,7 +16,7 @@ using UnityEngine.UI;
 namespace BeatFisher.UI
 {
     /// <summary>
-    /// The Customize panel (2.7g), swapped in for the journal in the middle of the BeatFisher screen, in two tabs of the
+    /// The Customize panel, swapped in for the journal in the middle of the BeatFisher screen, in two tabs of the
     /// game's own setting rows. Rod: a row per cosmetic slot (Default, Saber Colors, Custom), and with Custom a color button
     /// that opens the color picker; a locked slot stays on Default, shows its level and can't change. Dock: the tackle box
     /// and rod container skins, browsing every skin like the pickers (a locked one shows its level and only previews).
