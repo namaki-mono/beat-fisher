@@ -57,7 +57,7 @@ To turn the mod off without uninstalling it, use **BeatFisher Enabled** in its s
 ### Rods
 Nine rods, each with its own ratings (−3 to +3) for handling, catch-zone size, reel speed and bite speed, and some with a perk:
 
-Twig Rod · Bamboo Rod · Magnet Rod · Carbon Rod · Heavy Hauler · Whip Rod · Lucky Rod · Combo Rod · Glass Rod
+Twig Rod · Bamboo Rod · Magnet Rod · Carbon Rod · Heavy Rod · Twitchy Rod · Lucky Rod · Combo Rod · Glass Rod
 
 For example, the Magnet Rod's zone drifts toward the fish, the Combo Rod pays off when you stay in the zone, and the Glass Rod lands heavier fish but snaps if you lose the fish for too long. Rods hang on the rack on the dock.
 

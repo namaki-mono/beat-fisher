@@ -7,11 +7,11 @@ Normal: fish 0.78 zone 0.32 loss 0.85 weight 1
 Hard: fish 1 zone 0.28 loss 1 weight 1.25
 Expert: fish 1.15 zone 0.24 loss 1.15 weight 1.5
 twig 'Twig Rod' lv1 perks [] perfect - rerolls 0 weight 1 ratings 0,0,0,0 speed 1 size 1 fight 1 wait 1 thick 1 hex #99BF73
-bamboo 'Bamboo Rod' lv3 perks [] perfect - rerolls 0 weight 1 ratings 1,1,-1,2 speed 1.2 size 1.12 fight 1.15 wait 0.62 thick 1 hex #BFD98C
-magnet 'Magnet Rod' lv5 perks [magnet] perfect - rerolls 0 weight 0.7 ratings -1,0,0,0 speed 0.86 size 1 fight 1 wait 1 thick 1 hex #E63333
+bamboo 'Bamboo Rod' lv3 perks [] perfect - rerolls 0 weight 1 ratings 1,1,-1,1 speed 1.2 size 1.12 fight 1.15 wait 0.8 thick 1 hex #BFD98C
+magnet 'Magnet Rod' lv5 perks [magnet] perfect - rerolls 0 weight 0.7 ratings -2,0,0,0 speed 0.72 size 1 fight 1 wait 1 thick 1 hex #E63333
 carbon 'Carbon Rod' lv8 perks [] perfect - rerolls 0 weight 1 ratings 2,0,2,0 speed 1.45 size 1 fight 0.75 wait 1 thick 1 hex #CCD1E0
-heavy 'Heavy Hauler' lv10 perks [] perfect - rerolls 0 weight 1.2 ratings -2,3,-2,-1 speed 0.72 size 1.4 fight 1.3 wait 1.15 thick 1.35 hex #8C8C99
-whip 'Whip Rod' lv12 perks [] perfect 3 rerolls 0 weight 1 ratings 3,-2,2,0 speed 1.75 size 0.8 fight 0.75 wait 1 thick 0.75 hex #4CD9CC
+heavy 'Heavy Rod' lv10 perks [] perfect - rerolls 0 weight 1.2 ratings -2,3,-2,-1 speed 0.72 size 1.4 fight 1.3 wait 1.15 thick 1.35 hex #8C8C99
+whip 'Twitchy Rod' lv12 perks [] perfect 3 rerolls 0 weight 1 ratings 3,-2,2,0 speed 1.75 size 0.8 fight 0.75 wait 1 thick 0.75 hex #4CD9CC
 lucky 'Lucky Rod' lv14 perks [] perfect - rerolls 2 weight 1 ratings 0,-1,-1,1 speed 1 size 0.9 fight 1.15 wait 0.8 thick 1 hex #FFCC33
-combo 'Combo Rod' lv17 perks [combo] perfect - rerolls 0 weight 1 ratings 0,0,-1,1 speed 1 size 1 fight 1.15 wait 0.8 thick 1 hex #FF73B2
-glass 'Glass Rod' lv20 perks [glass] perfect - rerolls 0 weight 1.2 ratings 1,1,1,0 speed 1.2 size 1.12 fight 0.87 wait 1 thick 0.85 hex #99E6FF
+combo 'Combo Rod' lv17 perks [combo] perfect - rerolls 0 weight 1 ratings 1,0,-1,1 speed 1.2 size 1 fight 1.15 wait 0.8 thick 1 hex #FF73B2
+glass 'Glass Rod' lv20 perks [glass] perfect - rerolls 0 weight 1.4 ratings 2,-1,2,0 speed 1.45 size 0.9 fight 0.75 wait 1 thick 0.85 hex #99E6FF

@@ -7,7 +7,7 @@ namespace BeatFisher.Minigame.Perks
     internal sealed class GlassPerk : BarPerk
     {
         /// <summary>Seconds the fish can be out of the zone.</summary>
-        public float SnapSeconds = 1.5f;
+        public float SnapSeconds = 1.2f;
 
         public override BarPart Part => BarPart.Frame;
 

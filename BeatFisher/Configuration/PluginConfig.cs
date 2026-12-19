@@ -59,7 +59,7 @@ namespace BeatFisher.Configuration
         public virtual bool InstantCatch { get; set; }
         /// <summary>"random", "none" or a trait name.</summary>
         [NonNullable] public virtual string ForcedTrait { get; set; } = "random";
-        /// <summary>"random", a family's style tag, or "wild" for Mudskippers.</summary>
+        /// <summary>"random", a family's style tag, or "wild" for maps with no style tag.</summary>
         [NonNullable] public virtual string ForcedFamily { get; set; } = "random";
 
         // Map pool

@@ -1,35 +1,35 @@
-classic 'Classic Worm' 'Anything might bite.' #F28C99 lv1 mod - '-' genre False
+classic 'Classic Worm' 'Anything bites.' #F28C99 lv1 mod - '-' genre False
   label 'Classic Worm' filters q=&order=Random&minRating=0&minUpVotes=0 accepts yyyyyyy
-curated 'Curated Jig' 'Curated maps: hand-picked by BeatSaver's curators.' #8CD9D9 lv2 mod - '-' genre False
+curated 'Curated Jig' 'Curated maps hand-picked by BeatSaver's curators.' #8CD9D9 lv2 mod - '-' genre False
   label 'Curated Jig' filters q=&order=Random&minRating=0&minUpVotes=0&curated=true accepts yyyyyyy
-ranked 'Ranked Jig' 'Ranked maps (ScoreSaber or BeatLeader).' #FFD140 lv2 mod - '-' genre False
+ranked 'Ranked Jig' 'Ranked maps - ScoreSaber or BeatLeader.' #FFD140 lv2 mod - '-' genre False
   label 'Ranked Jig' filters q=&order=Random&minRating=0&minUpVotes=0&leaderboard=Ranked accepts yyyyyyy
-chill 'Chill Worm' 'Relaxed maps: no difficulty above 4 notes per second.' #8CD9A6 lv4 mod - '-' genre False
+chill 'Chill Worm' 'Relaxed maps with 4 NPS or less.' #8CD9A6 lv4 mod - '-' genre False
   label 'Chill Worm' filters q=&order=Random&minRating=0&minUpVotes=0&maxNps=4 accepts yyynnnn
-steady 'Steady Worm' 'Steady maps: the hardest difficulty at 4–7 notes per second.' #D9D966 lv4 mod - '-' genre False
+steady 'Steady Worm' 'Steady maps with 4–7 NPS.' #D9D966 lv4 mod - '-' genre False
   label 'Steady Worm' filters q=&order=Random&minRating=0&minUpVotes=0&minNps=4&maxNps=7 accepts nnnyynn
-speed 'Speedy Spinner' 'Fast, dense maps: a difficulty at 7+ notes per second.' #FF734C lv4 mod - '-' genre False
+speed 'Speedy Spinner' 'Fast maps with 7+ NPS.' #FF734C lv4 mod - '-' genre False
   label 'Speedy Spinner' filters q=&order=Random&minRating=0&minUpVotes=0&minNps=7 accepts yyyyyyy
-tech 'Tech Lure' 'Tech maps: tricky angles and patterns.' #73BFFF lv7 mod - '-' genre False
+tech 'Tech Lure' 'Tech maps with tricky angles and patterns.' #73BFFF lv7 mod - '-' genre False
   label 'Tech Lure' filters q=&order=Random&minRating=0&minUpVotes=0&tags=tech accepts yyyyyyy
-dance 'Groove Fly' 'Dance maps that flow with the music.' #D980FF lv7 mod - '-' genre False
+dance 'Groove Fly' 'Dance maps that get you moving.' #D980FF lv7 mod - '-' genre False
   label 'Groove Fly' filters q=&order=Random&minRating=0&minUpVotes=0&tags=dance-style%7Cdance accepts yyyyyyy
-short 'Snack Bites' 'Short songs: 2 minutes or less.' #FFBF73 lv9 mod - '-' genre False
+short 'Snack Bites' 'Short songs that are 2 minutes or less.' #FFBF73 lv9 mod - '-' genre False
   label 'Snack Bites' filters q=&order=Random&minRating=0&minUpVotes=0&maxDuration=120 accepts yyyyyyy
-long 'Marathon Bait' 'Long songs: 5 minutes or more. Big fish!' #668CF2 lv9 mod - '-' genre False
+long 'Marathon Bait' 'Long songs that are 5+ minutes.' #668CF2 lv9 mod - '-' genre False
   label 'Marathon Bait' filters q=&order=Random&minRating=0&minUpVotes=0&minDuration=300 accepts yyyyyyy
-fresh 'Fresh Catch' 'Fresh maps: uploaded in the last 3 months.' #99FF80 lv11 mod - '-' genre False
+fresh 'Fresh Catch' 'Maps uploaded in the last 3 months.' #99FF80 lv11 mod - '-' genre False
   label 'Fresh Catch' filters q=&order=Random&minRating=0&minUpVotes=0&from=(3 months ago) accepts yyyyyyy
 fossil 'Fossil Fly' 'Vintage maps from before 2020.' #CCB28C lv11 mod - '-' genre False
   label 'Fossil Fly' filters q=&order=Random&minRating=0&minUpVotes=0&to=2020-01-01T00:00:00Z accepts yyyyyyy
-buffet 'Buffet Bait' 'Maps with all five difficulties: something for everyone.' #F29980 lv13 mod - '-' genre False
+buffet 'Buffet Bait' 'Maps with all 5 difficulties.' #F29980 lv13 mod - '-' genre False
   label 'Buffet Bait' filters q=&order=Random&minRating=0&minUpVotes=0&fullSpread=true accepts yyyyyyy
-genre 'Genre Lure' 'One genre of your choice.' #F273A6 lv13 mod - '-' genre True
+genre 'Genre Lure' 'Genre of your choice.' #F273A6 lv13 mod - '-' genre True
   label 'Genre Lure (Dubstep)' filters q=&order=Random&minRating=0&minUpVotes=0&tags=dubstep accepts yyyyyyy
-chroma 'Rainbow Lure' 'Chroma maps with custom lights. Best with Chroma installed.' #FF80D9 lv15 mod - '-' genre False
+chroma 'Rainbow Lure' 'Chroma maps with custom lights.' #FF80D9 lv15 mod - '-' genre False
   label 'Rainbow Lure' filters q=&order=Random&minRating=0&minUpVotes=0&chroma=true accepts yyyyyyy
-noodle 'Noodle Lure' 'Noodle Extensions maps: notes and walls on the move!' #FFE08C lv15 mod NoodleExtensions 'Noodle Extensions' genre False
+noodle 'Noodle Lure' 'Noodle Extensions maps.' #FFE08C lv15 mod NoodleExtensions 'Noodle Extensions' genre False
   label 'Noodle Lure' filters q=&order=Random&minRating=0&minUpVotes=0&noodle=true accepts yyyyyyy
-vivify 'Vivify Lure' 'Vivify maps: whole custom worlds.' #73FFD9 lv15 mod Vivify 'Vivify' genre False
+vivify 'Vivify Lure' 'Vivify maps.' #73FFD9 lv15 mod Vivify 'Vivify' genre False
   label 'Vivify Lure' filters q=&order=Random&minRating=0&minUpVotes=0&vivify=true accepts yyyyyyy
 default genre electronic, unknown id finds classic

@@ -38,15 +38,15 @@ namespace BeatFisher.Tests
         }
 
         [Theory]
-        [InlineData("twig", "Twig Rod", "A trusty starter. Nothing fancy.")]
-        [InlineData("bamboo", "Bamboo Rod", "Light and springy: fish bite fast.")]
-        [InlineData("magnet", "Magnet Rod", "The catch zone follows the fish. Fish weigh ×0.7.")]
-        [InlineData("carbon", "Carbon Rod", "Sleek and fast: reels quick, steers quicker.")]
-        [InlineData("heavy", "Heavy Hauler", "Slow and stubborn. Fish weigh ×1.2!")]
-        [InlineData("whip", "Whip Rod", "Twitchy! Perfect catches pay ×3 XP.")]
-        [InlineData("lucky", "Lucky Rod", "Odd fish love it: traits galore.")]
-        [InlineData("combo", "Combo Rod", "Slow to start, but stay on the fish and the reel speeds up to ×2.")]
-        [InlineData("glass", "Glass Rod", "Fragile! Lose the fish for 1.5 s and the line snaps. Fish weigh ×1.2.")]
+        [InlineData("twig", "Twig Rod", "A trusty starter.")]
+        [InlineData("bamboo", "Bamboo Rod", "Light and springy.")]
+        [InlineData("magnet", "Magnet Rod", "The catch zone follows the fish. Fish weight ×0.7.")]
+        [InlineData("carbon", "Carbon Rod", "Sleek and fast.")]
+        [InlineData("heavy", "Heavy Rod", "Slow and stubborn. Fish weight ×1.2.")]
+        [InlineData("whip", "Twitchy Rod", "Perfect catches pay ×3 XP.")]
+        [InlineData("lucky", "Lucky Rod", "Higher chance of rare fish types.")]
+        [InlineData("combo", "Combo Rod", "Stay on the fish and the reel speeds up to ×2 faster.")]
+        [InlineData("glass", "Glass Rod", "Fragile! Lose the fish for 1.2s and the line snaps. Fish weight ×1.4.")]
         public void RodsKeepTheirWords(string id, string name, string description)
         {
             var rod = RodType.Find(id);
@@ -98,10 +98,10 @@ namespace BeatFisher.Tests
             Assert.Empty(Apply("{ \"rods\": [{ \"id\": \"glass\", \"barPerks\": [{ \"type\": \"glass\", \"snapSeconds\": 3 }] }] }"));
             var glass = RodType.Find("glass");
             Assert.Equal(3f, ((GlassPerk)glass.BarPerks.Single()).SnapSeconds);
-            Assert.Equal(1.2f, glass.WeightMultiplier);
-            Assert.Contains("for 3 s", glass.Description);
+            Assert.Equal(1.4f, glass.WeightMultiplier);
+            Assert.Contains("for 3s", glass.Description);
             Reset();
-            Assert.Equal(1.5f, ((GlassPerk)RodType.Find("glass").BarPerks.Single()).SnapSeconds);
+            Assert.Equal(1.2f, ((GlassPerk)RodType.Find("glass").BarPerks.Single()).SnapSeconds);
         }
 
         [Fact]
@@ -164,7 +164,7 @@ namespace BeatFisher.Tests
             var errors = Apply(rods, baits, ladder);
             Assert.NotEmpty(errors);
             Assert.Contains(mentions, string.Join("\n", errors));
-            Assert.Equal(1.2f, RodType.Find("glass").WeightMultiplier);
+            Assert.Equal(1.4f, RodType.Find("glass").WeightMultiplier);
             Assert.Equal(9, RodType.All.Count);
             Assert.Equal("Twig Rod", RodType.Starter.Name);
         }
@@ -189,7 +189,7 @@ namespace BeatFisher.Tests
         {
             var errors = Apply("{ \"rods\": [{ \"id\": \"glass\", \"weightMultiplier\": 9 }] }", balance: "{ \"fight\": { \"gainRat\": 1 } }");
             Assert.Contains(errors, e => e.Contains("gainRat"));
-            Assert.Equal(1.2f, RodType.Find("glass").WeightMultiplier);
+            Assert.Equal(1.4f, RodType.Find("glass").WeightMultiplier);
         }
 
         [Fact]

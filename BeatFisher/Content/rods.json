@@ -18,12 +18,12 @@
     },
     {
       "id": "bamboo",
-      "ratings": { "handling": 1, "catchZone": 1, "reelSpeed": -1, "biteSpeed": 2 },
+      "ratings": { "handling": 1, "catchZone": 1, "reelSpeed": -1, "biteSpeed": 1 },
       "look": { "handle": "#D9BF80", "reel": "#BFD98C", "blank": "#CCD180" }
     },
     {
       "id": "magnet",
-      "ratings": { "handling": -1 },
+      "ratings": { "handling": -2 },
       "weightMultiplier": 0.7,
       "barPerks": [{ "type": "magnet", "pull": 1 }],
       "look": { "handle": "#404047", "reel": "#E63333", "blank": "#C7CCD9" }
@@ -53,15 +53,15 @@
     },
     {
       "id": "combo",
-      "ratings": { "reelSpeed": -1, "biteSpeed": 1 },
+      "ratings": { "handling": 1, "reelSpeed": -1, "biteSpeed": 1 },
       "barPerks": [{ "type": "combo", "startRate": 0.7, "normalAfter": 1, "ramp": 2.5, "maxRate": 2 }],
       "look": { "handle": "#332E4C", "reel": "#FF73B2", "blank": "#FF9940" }
     },
     {
       "id": "glass",
-      "ratings": { "handling": 1, "catchZone": 1, "reelSpeed": 1 },
-      "weightMultiplier": 1.2,
-      "barPerks": [{ "type": "glass", "snapSeconds": 1.5 }],
+      "ratings": { "handling": 2, "catchZone": -1, "reelSpeed": 2 },
+      "weightMultiplier": 1.4,
+      "barPerks": [{ "type": "glass", "snapSeconds": 1.2 }],
       "look": { "handle": "#D1E0F2", "reel": "#99E6FF", "blank": "#BFF2FF", "thickness": 0.85 }
     }
   ]

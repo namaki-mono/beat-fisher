@@ -16,7 +16,7 @@ namespace BeatFisher.Data
         public const int LegacyClearXp = 40;
         /// <summary>Share of the fight the fish must spend in the catch zone for a perfect catch.</summary>
         public static float PerfectZoneShare => T.PerfectZoneShare;
-        /// <summary>What a perfect catch multiplies the catch XP by (the Whip Rod pays more).</summary>
+        /// <summary>What a perfect catch multiplies the catch XP by (the Twitchy Rod pays more).</summary>
         public static float PerfectMultiplier => T.PerfectMultiplier;
 
         /// <summary>The levels that bring a new title; each is BF_TITLE_(LEVEL) in strings.csv.</summary>
@@ -25,7 +25,7 @@ namespace BeatFisher.Data
         /// <summary>
         /// XP for landing a fish: 5 × fish difficulty factor (1 + 2d + 3d³: 1–6, steep at the top so frantic fish pay well)
         /// × weight factor (kg / 2, at least 1 kg) ÷ the map's NJS zone scale (a smaller zone pays more)
-        /// × 1.5 for a perfect catch (×3 with the Whip Rod) × the fish's trait (1.3–2), rounded up. A median fish (difficulty 0.5, 3.8 kg,
+        /// × 1.5 for a perfect catch (×3 with the Twitchy Rod) × the fish's trait (1.3–2), rounded up. A median fish (difficulty 0.5, 3.8 kg,
         /// NJS 16) is about 23. The catch difficulty setting and the weight rods pay through the fish's weight.
         /// </summary>
         public static int XpForCatch(float fishDifficulty, float weightKg, bool perfect, float traitMultiplier = 1f,

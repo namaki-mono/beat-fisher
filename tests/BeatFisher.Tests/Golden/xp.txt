@@ -1647,11 +1647,11 @@ clear 40 1 True = 252
 clear 40 1.2 False = 210
 clear 40 1.2 True = 252
 level 1: next 120 total 0 back 1 just-short 1 title Tadpole
-level 2: next 150 total 120 back 2 just-short 1 title Puddle Paddler
+level 2: next 150 total 120 back 2 just-short 1 title Little Guppy
 level 3: next 180 total 270 back 3 just-short 2 title Minnow Wrangler
 level 4: next 210 total 450 back 4 just-short 3 title Minnow Wrangler
-level 5: next 240 total 660 back 5 just-short 4 title Weekend Angler
-level 6: next 270 total 900 back 6 just-short 5 title Weekend Angler
+level 5: next 240 total 660 back 5 just-short 4 title Pond Regular
+level 6: next 270 total 900 back 6 just-short 5 title Pond Regular
 level 7: next 300 total 1170 back 7 just-short 6 title Bobber Whisperer
 level 8: next 330 total 1470 back 8 just-short 7 title Bobber Whisperer
 level 9: next 360 total 1800 back 9 just-short 8 title Bobber Whisperer
@@ -1661,10 +1661,10 @@ level 12: next 450 total 2970 back 12 just-short 11 title Seasoned Angler
 level 13: next 480 total 3420 back 13 just-short 12 title Reel Deal
 level 14: next 510 total 3900 back 14 just-short 13 title Reel Deal
 level 15: next 540 total 4410 back 15 just-short 14 title Reel Deal
-level 16: next 570 total 4950 back 16 just-short 15 title Lake Legend
-level 17: next 600 total 5520 back 17 just-short 16 title Lake Legend
-level 18: next 630 total 6120 back 18 just-short 17 title Lake Legend
-level 19: next 660 total 6750 back 19 just-short 18 title Lake Legend
+level 16: next 570 total 4950 back 16 just-short 15 title Fishionista
+level 17: next 600 total 5520 back 17 just-short 16 title Fishionista
+level 18: next 630 total 6120 back 18 just-short 17 title Fishionista
+level 19: next 660 total 6750 back 19 just-short 18 title Fishionista
 level 20: next 690 total 7410 back 20 just-short 19 title Master Angler
 level 21: next 720 total 8100 back 21 just-short 20 title Master Angler
 level 22: next 750 total 8820 back 22 just-short 21 title Master Angler
