@@ -8,8 +8,9 @@ A cartoony fishing minigame for Beat Saber's main menu. Every fish is a random m
 |---|---|
 | **1.40.8** | Tested, and the build target |
 | **1.44.1** (Unity 6) | Tested |
+| **1.47.0** (Unity 6) | Tested on desktop, not yet in VR |
 
-The same DLL runs on both. It's tested on 1.40.8 and newer; versions older than 1.40.8 aren't supported.
+The same DLL runs on all of them. It's tested on 1.40.8 and newer; versions older than 1.40.8 aren't supported.
 
 ## Requirements
 
@@ -85,7 +86,7 @@ From the journal's **Customize** panel, with a turntable preview:
 
 You need the [.NET SDK](https://dotnet.microsoft.com/download) and a Beat Saber 1.40.8 install with the required mods. The build uses [BeatSaberModdingTools.Tasks](https://github.com/Zingabopp/BeatSaberModdingTools.Tasks) (BSMT).
 
-1. Copy `BeatFisher/BeatFisher.csproj.user.example` to `BeatFisher/BeatFisher.csproj.user`, and set `BeatSaberDir` to your 1.40.8 install. Optionally set `ExtraGameDir` to a newer install that should also get the DLL. Instead of a `.csproj.user`, you can put the game's reference folders in a `Refs/` folder at the repo root.
+1. Copy `BeatFisher/BeatFisher.csproj.user.example` to `BeatFisher/BeatFisher.csproj.user`, and set `BeatSaberDir` to your 1.40.8 install. Optionally set `ExtraGameDir` to newer installs that should also get the DLL, separated by `;`. Instead of a `.csproj.user`, you can put the game's reference folders in a `Refs/` folder at the repo root.
 2. Build:
    ```
    dotnet build BeatFisher/BeatFisher.csproj -c Release

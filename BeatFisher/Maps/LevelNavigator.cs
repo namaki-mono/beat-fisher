@@ -1,5 +1,6 @@
 using System.Linq;
 using System.Threading.Tasks;
+using BeatFisher.Core;
 
 namespace BeatFisher.Maps
 {
@@ -22,7 +23,7 @@ namespace BeatFisher.Maps
 
             // Prefer Standard, at its hardest difficulty
             var keys = level.GetBeatmapKeys().ToList();
-            var standard = keys.Where(k => k.beatmapCharacteristic.serializedName == "Standard").ToList();
+            var standard = keys.Where(GameCompat.IsStandard).ToList();
             var key = (standard.Count > 0 ? standard : keys).OrderByDescending(k => k.difficulty).FirstOrDefault();
 
             // The game's own SelectLevelDestination leaves the level category unset, which opens the song list

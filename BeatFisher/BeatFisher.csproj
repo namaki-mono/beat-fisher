@@ -7,7 +7,7 @@
     <Nullable>disable</Nullable>
     <RootNamespace>BeatFisher</RootNamespace>
     <AssemblyName>BeatFisher</AssemblyName>
-    <Version>0.3.0</Version>
+    <Version>0.3.1</Version>
     <Copyright>Copyright © namaki 2026</Copyright>
     <DebugType>portable</DebugType>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
@@ -94,11 +94,14 @@
   <!--
     Build against the oldest supported game (BeatSaberDir) and run the tools' compat check against the newer ones: a member
     that is a field in one version and a property in another compiles from the same source but binds differently.
-    Set ExtraGameDir (e.g. in BeatFisher.csproj.user) to also copy the DLL into a second instance's Plugins folder.
+    Set ExtraGameDir (e.g. in BeatFisher.csproj.user) to also copy the DLL into other instances' Plugins folders (separate them with ;).
   -->
   <Target Name="CopyToExtraGameDir" AfterTargets="Build" Condition="'$(ExtraGameDir)' != '' AND '$(DisableCopyToPlugins)' != 'True' AND '$(DisableCopyToGame)' != 'True' AND '$(ContinuousIntegrationBuild)' != 'True'">
-    <Copy SourceFiles="$(TargetPath);$(TargetDir)$(TargetName).pdb" DestinationFolder="$(ExtraGameDir)\Plugins" Condition="Exists('$(ExtraGameDir)\Plugins')" ContinueOnError="WarnAndContinue" />
-    <Message Importance="high" Text="BeatFisher: copied to $(ExtraGameDir)\Plugins" Condition="Exists('$(ExtraGameDir)\Plugins')" />
+    <ItemGroup>
+      <_ExtraGame Include="$(ExtraGameDir)" />
+    </ItemGroup>
+    <Copy SourceFiles="$(TargetPath);$(TargetDir)$(TargetName).pdb" DestinationFolder="%(_ExtraGame.Identity)\Plugins" Condition="Exists('%(_ExtraGame.Identity)\Plugins')" ContinueOnError="WarnAndContinue" />
+    <Message Importance="high" Text="BeatFisher: copied to %(_ExtraGame.Identity)\Plugins" Condition="Exists('%(_ExtraGame.Identity)\Plugins')" />
   </Target>
 
   <ItemGroup>

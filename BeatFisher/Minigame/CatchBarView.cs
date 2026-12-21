@@ -71,7 +71,7 @@ namespace BeatFisher.Minigame
         {
             var go = new GameObject("CatchBar");
             go.transform.SetParent(parent, false);
-            go.AddComponent<Billboard>();
+            go.AddComponent<World.Billboard>();   // ours: before 1.47 the game has a Billboard too, and it would win
             var view = go.AddComponent<CatchBarView>();
             view.Build();
             go.SetActive(false);

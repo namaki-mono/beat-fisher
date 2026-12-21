@@ -1,3 +1,4 @@
+using BeatFisher.Core;
 using BeatFisher.Data;
 using SiraUtil.Affinity;
 
@@ -20,25 +21,25 @@ namespace BeatFisher.Patches
 
         [AffinityPostfix]
         [AffinityPatch(typeof(MenuTransitionsHelper), nameof(MenuTransitionsHelper.HandleMainGameSceneDidFinish))]
-        private void Postfix(StandardLevelScenesTransitionSetupDataSO standardLevelScenesTransitionSetupData, LevelCompletionResults levelCompletionResults)
+        private void Postfix(object standardLevelScenesTransitionSetupData, LevelCompletionResults levelCompletionResults)
         {
-            if (levelCompletionResults.levelEndStateType != LevelCompletionResults.LevelEndStateType.Cleared) return;
-            if (standardLevelScenesTransitionSetupData.practiceSettings != null) return;
+            // The setup data's type was renamed in 1.47, so it's taken as an object
+            var finished = GameCompat.ReadFinishedLevel(standardLevelScenesTransitionSetupData, levelCompletionResults);
+            if (finished == null || !finished.Cleared || finished.Practice) return;
 
             // Custom levels are "custom_level_<40 hex hash>", sometimes with a suffix for duplicates
-            var level = standardLevelScenesTransitionSetupData.beatmapLevel;
+            var level = finished.Level;
             string id = level?.levelID;
             if (id == null || !id.StartsWith(CustomLevelPrefix) || id.Length < CustomLevelPrefix.Length + 40) return;
 
             // How hard the played difficulty is (notes per second) and how well it went (score share of the max)
-            var key = standardLevelScenesTransitionSetupData.beatmapKey;
-            var data = standardLevelScenesTransitionSetupData.transformedBeatmapData;
-            var basic = level.GetDifficultyBeatmapData(key.beatmapCharacteristic, key.difficulty);
+            var data = finished.Data;
+            var basic = finished.Basic;
             int notes = data?.cuttableNotesCount ?? basic?.notesCount ?? 0;
             int maxScore = data != null ? ScoreModel.ComputeMaxMultipliedScoreForBeatmap(data)
                 : basic != null ? ScoreModel.ComputeQuickInaccurateMaxMultipliedScoreForBeatmap(basic) : 0;
             float nps = level.songDuration > 0f ? notes / level.songDuration : 0f;
-            float scoreShare = maxScore > 0 ? (float)levelCompletionResults.modifiedScore / maxScore : 0f;
+            float scoreShare = maxScore > 0 ? (float)finished.ModifiedScore / maxScore : 0f;
 
             _angler.OnLevelCleared(id.Substring(CustomLevelPrefix.Length, 40), nps, scoreShare, levelCompletionResults.fullCombo);
         }

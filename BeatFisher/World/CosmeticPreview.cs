@@ -53,12 +53,11 @@ namespace BeatFisher.World
             var facing = new GameObject("Backdrop").transform;
             facing.SetParent(transform, false);
             facing.gameObject.AddComponent<Billboard>();
-            var card = MeshUtil.Part(PrimitiveType.Quad, facing, new Vector3(0f, -0.04f, BackdropBehind), Vector3.zero,
-                new Vector3(BackdropSize.x, BackdropSize.y, 1f), Color.white, "Card").GetComponent<MeshRenderer>();
-            card.sharedMaterial = MaterialFactory.Transparent();
-            var block = new MaterialPropertyBlock();
-            block.SetColor(MaterialFactory.TransparentTintId, BackdropTint);
-            card.SetPropertyBlock(block);
+            // A no-glow UI image: the fallback transparent shader (Sprites/Default, on installs without another mod's shaders)
+            // writes alpha, which the bloom reads as glow, and the dark card came out white
+            var card = CoverImage.Create(facing, new Vector3(0f, -0.04f, BackdropBehind), Vector3.zero, 1f, "Card");
+            card.transform.localScale = Vector3.Scale(card.transform.localScale, new Vector3(BackdropSize.x, BackdropSize.y, 1f));
+            card.Set(null, BackdropTint);
 
             _spin = new GameObject("Spin").transform;
             _spin.SetParent(transform, false);

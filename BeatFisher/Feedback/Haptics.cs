@@ -1,8 +1,7 @@
 using System;
-using System.Linq;
 using BeatFisher.Configuration;
+using BeatFisher.Core;
 using BeatFisher.Input;
-using Libraries.HM.HMLib.VR;
 using UnityEngine;
 using Zenject;
 
@@ -20,27 +19,27 @@ namespace BeatFisher.Feedback
     internal class Haptics : IInitializable, IDisposable
     {
         private readonly PluginConfig _config;
-        private HapticFeedbackManager _manager;
-        private HapticPresetSO[] _presets;
+        private readonly DiContainer _container;
+        private GameCompat.HapticsPlayer _player;
+        private ScriptableObject[] _presets;
 
-        public Haptics(PluginConfig config, [InjectOptional] HapticFeedbackManager manager)
+        public Haptics(PluginConfig config, DiContainer container)
         {
             _config = config;
-            _manager = manager;
+            _container = container;
         }
 
         public void Initialize()
         {
-            _manager = _manager ?? Resources.FindObjectsOfTypeAll<HapticFeedbackManager>().FirstOrDefault();
-            if (_manager == null)
-                Plugin.Log.Warn("HapticFeedbackManager not found; haptics disabled.");
+            _player = GameCompat.HapticsPlayer.Find(_container);
+            if (_player == null) return;
 
             _presets = new[]
             {
-                Create(0.05f, 0.35f),
-                Create(0.25f, 1f),
-                Create(0.12f, 0.8f),
-                Create(0.04f, 0.5f),
+                _player.CreatePreset(0.05f, 0.35f),
+                _player.CreatePreset(0.25f, 1f),
+                _player.CreatePreset(0.12f, 0.8f),
+                _player.CreatePreset(0.04f, 0.5f),
             };
         }
 
@@ -53,18 +52,8 @@ namespace BeatFisher.Feedback
 
         public void Play(Hand hand, HapticKind kind)
         {
-            if (!_config.HapticsEnabled || _manager == null) return;
-            _manager.PlayHapticFeedback(HandInput.Node(hand), _presets[(int)kind]);
-        }
-
-        private static HapticPresetSO Create(float duration, float strength)
-        {
-            var preset = ScriptableObject.CreateInstance<HapticPresetSO>();
-            preset._duration = duration;
-            preset._strength = strength;
-            preset._frequency = 0.5f;
-            preset._useAdvancedHapticsOnSupportedPlatforms = false;
-            return preset;
+            if (!_config.HapticsEnabled || _player == null) return;
+            _player.Play(HandInput.Node(hand), _presets[(int)kind]);
         }
     }
 }
