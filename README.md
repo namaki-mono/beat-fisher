@@ -7,10 +7,10 @@ A cartoony fishing minigame for Beat Saber's main menu. Every fish is a random m
 | Beat Saber | Status |
 |---|---|
 | **1.40.8** | Tested, and the build target |
-| **1.44.1** (Unity 6) | Tested |
-| **1.47.0** (Unity 6) | Tested on desktop, not yet in VR |
+| **1.44.1** | Tested |
+| **1.47.0** | Tested |
 
-The same DLL runs on all of them. It's tested on 1.40.8 and newer; versions older than 1.40.8 aren't supported.
+The same DLL runs on all of them. It's tested on 1.40.8 and newer.
 
 ## Requirements
 
