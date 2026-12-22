@@ -34,10 +34,10 @@ To turn the mod off without uninstalling it, use **BeatFisher Enabled** in its s
 
 ## How to play
 
-1. **Pick up the rod** from its stand on the dock.
-2. **Cast** by swinging the rod like a real one: how hard and how high you swing decides where the bobber lands. A swing that's too wild can miss the lake.
-3. **Wait for a bite**, then hook the fish with a quick flick of the rod.
-4. **Fight** on the catch bar: keep the green zone over the fish until the meter fills. Steer the zone by tilting the rod (the default) or by holding the trigger. The fish fights back, and if the meter empties it gets away.
+1. **Pick up the rod** from its stand on the dock with the Grip button.
+2. **Cast** by holding/releasing the Trigger button and swinging the rod like a real one: how hard and how high you swing decides where the bobber lands. A swing that's too wild can miss the lake.
+3. **Wait for a bite**, then hook the fish with a quick flick of the rod, or the Trigger button.
+4. **Fight** on the catch bar: keep the green zone over the fish until the meter fills. Steer the zone by tilting the rod or by holding the trigger. The fish fights back, and if the meter empties it gets away.
 5. **Land it.** The catch panel shows the map: cover, song, mapper, difficulty, the fish's weight and the XP earned.
    - **Play**: open the map in the level selection.
    - **Keep**: save it to the *Caught Fish* playlist.
