@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace BeatFisher.BeatSaver
 {
-    /// <summary>A fish in the pond: a BeatSaver map, its cover art and how it will fight. Dispose to free the texture.</summary>
+    /// <summary>A fish in the pond: a map (from BeatSaver, or an installed one), its cover art and how it will fight. Dispose to free the texture.</summary>
     internal class PondFish : IDisposable
     {
         public MapDetail Map { get; }
@@ -25,6 +25,8 @@ namespace BeatFisher.BeatSaver
         public float? FightSeconds { get; set; }
         /// <summary>The casting spot's size and fight change has been applied (once, at the hook).</summary>
         public bool DepthApplied { get; set; }
+        /// <summary>The installed map this fish is, or null if it came from BeatSaver.</summary>
+        public BeatmapLevel Local { get; set; }
         /// <summary>Song preview, loaded during the fight. Whoever takes it over (the preview player) clears this.</summary>
         public AudioClip Preview { get; set; }
 
@@ -62,7 +64,7 @@ namespace BeatFisher.BeatSaver
             if (Cover != null)
                 UnityEngine.Object.Destroy(Cover);
             if (Preview != null)
-                UnityEngine.Object.Destroy(Preview);
+                Maps.PreviewAudio.Free(Preview, Local);
             Cover = null;
             Preview = null;
         }

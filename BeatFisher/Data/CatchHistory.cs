@@ -98,9 +98,6 @@ namespace BeatFisher.Data
         /// <summary>Whether a fish of this species has been landed before.</summary>
         public bool HasLanded(FishVariant variant) => _records.Any(r => r.Landed && r.Species == variant);
 
-        /// <summary>Whether this map has been landed before.</summary>
-        public bool HasLanded(string hash) => _records.Any(r => r.Landed && string.Equals(r.Hash, hash, StringComparison.OrdinalIgnoreCase));
-
         /// <summary>Whether any fish of this family has been landed before.</summary>
         public bool HasLanded(FishFamily family) => _records.Any(r => r.Landed && r.Species?.Family == family);
 

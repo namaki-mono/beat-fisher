@@ -82,7 +82,7 @@ namespace BeatFisher.World
         }
 
         /// <summary>Hangs the fish for <paramref name="pondFish"/> under the bobber.</summary>
-        /// <param name="newLabel">"NEW SPECIES!" / "NEW!" / "Caught!" (a repeat) after the species name (gold unless it has its own color), or null.</param>
+        /// <param name="newLabel">"NEW SPECIES!" / "NEW!" after the species name, or null.</param>
         public void Show(PondFish pondFish, Transform bobber, string newLabel)
         {
             Dress(pondFish);

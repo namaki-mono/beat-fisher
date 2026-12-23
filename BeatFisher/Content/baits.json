@@ -5,6 +5,8 @@
 //   uploadedWithinMonths, uploadedBefore ("2020-01-01"). hardestNpsAtMost, hardestNpsAbove and hardestNpsBelow also check the map's hardest difficulty,
 //   since BeatSaver's search matches single difficulties.
 //   Baits only add filters: they never loosen the pond's rating and upvote floors, so a niche bait just finds fewer maps.
+// source: "owned" makes it catch only the custom maps already installed, without asking BeatSaver. It takes no filter or choice, and
+//   the pond's rating and upvote settings don't apply (a map's files don't have its votes).
 // requires: the mod its maps need; without it the bait grays out with "Needs ...". Chroma maps play fine without Chroma, so the Rainbow Lure has none.
 // choice: an extra choice the player makes (Fish/BaitChoices/). Only "genre" exists so far.
 // retired: no longer offered, but old catches still read right. Keep these rather than deleting them.
@@ -12,6 +14,7 @@
   "schemaVersion": 1,
   "baits": [
     { "id": "classic", "color": "#F28C99" },
+    { "id": "local", "color": "#C9A36B", "source": "owned" },
     { "id": "curated", "color": "#8CD9D9", "filter": { "curated": true } },
     { "id": "ranked", "color": "#FFD140", "filter": { "leaderboard": "Ranked" } },
     { "id": "chill", "color": "#8CD9A6", "filter": { "maxNps": 4, "hardestNpsAtMost": 4 } },

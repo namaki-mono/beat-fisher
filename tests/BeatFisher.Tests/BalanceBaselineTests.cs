@@ -31,7 +31,7 @@ namespace BeatFisher.Tests
                 sb.Append($"clear {F(nps)} {F(score)} {fc} = {XpRules.XpForClear(nps, score, fc)}\n");
             for (int level = 1; level <= 40; level++)
                 sb.Append($"level {level}: next {XpRules.XpForLevel(level)} total {XpRules.XpToReach(level)} back {XpRules.LevelFor(XpRules.XpToReach(level))} just-short {XpRules.LevelFor(Math.Max(0, XpRules.XpToReach(level) - 1))} title {XpRules.TitleFor(level)}\n");
-            sb.Append($"escape {XpRules.EscapeXp} legacy {XpRules.LegacyClearXp} perfect-share {F(XpRules.PerfectZoneShare)} perfect {F(XpRules.PerfectMultiplier)}\n");
+            sb.Append($"escape {XpRules.XpForEscape()} legacy {XpRules.LegacyClearXp} perfect-share {F(XpRules.PerfectZoneShare)} perfect {F(XpRules.PerfectMultiplier)}\n");
             Check("xp", sb.ToString());
         }
 
@@ -159,6 +159,13 @@ namespace BeatFisher.Tests
     public class DocumentedExampleTests
     {
         [Fact] public void MedianFishIsAbout23Xp() => Assert.Equal(23, XpRules.XpForCatch(0.5f, 3.8f, false));
+        [Fact] public void AFishFromAnOwnedMapPaysAFifth()
+        {
+            Assert.Equal(60, XpRules.XpForCatch(1f, 4f, false));
+            Assert.Equal(12, XpRules.XpForCatch(1f, 4f, false, ownedMap: true));
+            Assert.Equal(3, XpRules.XpForEscape());
+            Assert.Equal(1, XpRules.XpForEscape(ownedMap: true));
+        }
         [Fact] public void ClearAt5NpsAnd85PercentIs44Xp() => Assert.Equal(44, XpRules.XpForClear(5f, 0.85f, false));
         [Fact] public void FullComboAt8NpsAnd93PercentIs94Xp() => Assert.Equal(94, XpRules.XpForClear(8f, 0.93f, true));
         [Fact] public void ThreeMinutesAt5NpsWeighs3Point1Kg() => Assert.Equal(3.1f, FishWeight.Base(180f, 5f, 180f), 3);

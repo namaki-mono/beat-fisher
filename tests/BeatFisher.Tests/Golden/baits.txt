@@ -1,5 +1,7 @@
 classic 'Classic Worm' 'Anything bites.' #F28C99 lv1 mod - '-' genre False
   label 'Classic Worm' filters q=&order=Random&minRating=0&minUpVotes=0 accepts yyyyyyy
+local 'Local Grub' 'Only maps you already own.' #C9A36B lv1 mod - '-' genre False
+  label 'Local Grub' filters q=&order=Random&minRating=0&minUpVotes=0 accepts yyyyyyy
 curated 'Curated Jig' 'Curated maps hand-picked by BeatSaver's curators.' #8CD9D9 lv2 mod - '-' genre False
   label 'Curated Jig' filters q=&order=Random&minRating=0&minUpVotes=0&curated=true accepts yyyyyyy
 ranked 'Ranked Jig' 'Ranked maps - ScoreSaber or BeatLeader.' #FFD140 lv2 mod - '-' genre False

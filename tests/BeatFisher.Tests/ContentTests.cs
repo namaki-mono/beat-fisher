@@ -153,6 +153,9 @@ namespace BeatFisher.Tests
         [InlineData(null, "{ \"baits\": [{ \"id\": \"tech\", \"filter\": { \"minNPS2\": 3 } }] }", null, "minNPS2")]
         [InlineData(null, "{ \"baits\": [{ \"id\": \"tech\", \"filter\": { \"minNps\": 9, \"maxNps\": 2 } }] }", null, "minNps is above")]
         [InlineData(null, "{ \"baits\": [{ \"id\": \"tech\", \"choice\": \"mapper\" }] }", null, "no choice \\\"mapper\\\"")]
+        [InlineData(null, "{ \"baits\": [{ \"id\": \"local\", \"source\": \"disk\" }] }", null, "no source \\\"disk\\\"")]
+        [InlineData(null, "{ \"baits\": [{ \"id\": \"local\", \"filter\": { \"minNps\": 5 } }] }", null, "can't have a filter")]
+        [InlineData(null, "{ \"baits\": [{ \"id\": \"local\", \"choice\": \"genre\" }] }", null, "can't have a filter")]
         // A new item without the rest of what it needs
         [InlineData("{ \"rods\": [{ \"id\": \"new\", \"look\": { \"handle\": \"#000000\", \"reel\": \"#000000\", \"blank\": \"#000000\" } }] }", null, null, "BF_ROD_NEW_NAME")]
         [InlineData("{ \"rods\": [{ \"id\": \"new\", \"look\": { \"handle\": \"#000000\", \"reel\": \"#000000\", \"blank\": \"#000000\" } }] }", null, null, "\\\"rod:new\\\" isn't on the ladder")]

@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
+using BeatFisher.BeatSaver;
 using UnityEngine;
 using UnityEngine.XR;
 using Zenject;
@@ -67,18 +68,14 @@ namespace BeatFisher.Core
             return (BeatmapBasicData)byParts.Invoke(level, new[] { Read(key, "beatmapCharacteristic"), Read(key, "difficulty") });
         }
 
-        // ---- Map keys
+        // ---- Map difficulties
 
         /// <summary>Whether this is a Standard difficulty (both hands). False, logged once, if this game version can't be read.</summary>
         public static bool IsStandard(BeatmapKey key)
         {
             try
             {
-                // A BeatmapCharacteristicSO on 1.40 and 1.44, an enum on 1.47
-                object characteristic = Find(typeof(BeatmapKey), "beatmapCharacteristic") != null
-                    ? Read(Read(key, "beatmapCharacteristic"), "serializedName")
-                    : Read(key, "characteristic");
-                return characteristic.ToString() == "Standard";
+                return Characteristic(key) == "Standard";
             }
             catch (Exception ex)
             {
@@ -86,6 +83,44 @@ namespace BeatFisher.Core
                 return false;
             }
         }
+
+        /// <summary>A level's difficulties without note counts (the game doesn't know a custom map's). Empty, logged once, if this game version can't be read.</summary>
+        public static List<MapDifficulty> Difficulties(BeatmapLevel level)
+        {
+            try
+            {
+                return level.GetBeatmapKeys().Select(key => new MapDifficulty
+                {
+                    Characteristic = Characteristic(key),
+                    Difficulty = Read(key, "difficulty").ToString(),
+                    Njs = ReadBasicData(level, key)?.noteJumpMovementSpeed ?? 0f,
+                }).ToList();
+            }
+            catch (Exception ex)
+            {
+                Report("map difficulties", "installed maps show none", ex);
+                return new List<MapDifficulty>();
+            }
+        }
+
+        /// <summary>A custom level's cover file, or null if it has none or (logged once) this game version can't be read.</summary>
+        public static string CoverPath(BeatmapLevel level)
+        {
+            try
+            {
+                return (string)Read(level.previewMediaData, "_coverSpritePath");
+            }
+            catch (Exception ex)
+            {
+                Report("cover files", "installed maps have no cover", ex);
+                return null;
+            }
+        }
+
+        // A BeatmapCharacteristicSO on 1.40 and 1.44, an enum on 1.47
+        private static string Characteristic(BeatmapKey key) => (Find(typeof(BeatmapKey), "beatmapCharacteristic") != null
+            ? Read(Read(key, "beatmapCharacteristic"), "serializedName")
+            : Read(key, "characteristic")).ToString();
 
         // ---- Haptics
 

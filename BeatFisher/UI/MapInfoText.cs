@@ -35,13 +35,16 @@ namespace BeatFisher.UI
                 $"<color=#7be08a>{stats?.Upvotes ?? 0} ↑</color>  <color=#ff8080>{stats?.Downvotes ?? 0} ↓</color>  <color=#ffd166>({Loc.Get("BF_FMT_PERCENT", ("n", rating))})</color>";
 
             // One text block with a tight line height (separate rows each add layout padding)
-            return $"<line-height=118%>{Artist(meta?.SongAuthorName, mapper)}\n{length}\n{votes}\n{DifficultyLine(version)}";
+            // An installed map's files don't have votes
+            string votesLine = stats != null ? votes + "\n" : "";
+            return $"<line-height=118%>{Artist(meta?.SongAuthorName, mapper)}\n{length}\n{votesLine}{DifficultyLine(version)}";
         }
 
         public static string DifficultyLine(MapVersion version)
         {
             var diffs = version?.Diffs ?? new List<MapDifficulty>();
-            var parts = (version?.StandardDiffs() ?? diffs).Select(d => $"<color={DiffColor(d.Difficulty)}>{DiffName(d.Difficulty)}</color> <size=80%><color=#9fb3c8>{d.Nps:0.0}</color></size>");
+            var parts = (version?.StandardDiffs() ?? diffs).Select(d => $"<color={DiffColor(d.Difficulty)}>{DiffName(d.Difficulty)}</color>" +
+                (d.Nps > 0f ? $" <size=80%><color=#9fb3c8>{d.Nps:0.0}</color></size>" : ""));
             string line = string.Join(" <color=#5b708a>/</color> ", parts);
             int others = diffs.Select(d => d.Characteristic).Distinct().Count(c => c != "Standard");
             return others > 0 && diffs.Any(d => d.Characteristic == "Standard")

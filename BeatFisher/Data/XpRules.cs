@@ -11,7 +11,8 @@ namespace BeatFisher.Data
     {
         private static ProgressionTuning T => Tuning.Current.Progression;
 
-        public static int EscapeXp => T.EscapeXp;
+        /// <summary>XP for a fish that got away.</summary>
+        public static int XpForEscape(bool ownedMap = false) => CeilToInt(T.EscapeXp * Share(ownedMap) - 0.001f);
         /// <summary>What a clear paid before clear XP depended on the map and score; older clears count as this.</summary>
         public const int LegacyClearXp = 40;
         /// <summary>Share of the fight the fish must spend in the catch zone for a perfect catch.</summary>
@@ -27,16 +28,17 @@ namespace BeatFisher.Data
         /// × weight factor (kg / 2, at least 1 kg) ÷ the map's NJS zone scale (a smaller zone pays more)
         /// × 1.5 for a perfect catch (×3 with the Twitchy Rod) × the fish's trait (1.3–2), rounded up. A median fish (difficulty 0.5, 3.8 kg,
         /// NJS 16) is about 23. The catch difficulty setting and the weight rods pay through the fish's weight.
+        /// A fish from the player's own installed maps pays only a share, so keeping a few that pay well isn't worth it.
         /// </summary>
         public static int XpForCatch(float fishDifficulty, float weightKg, bool perfect, float traitMultiplier = 1f,
-            float? perfectMultiplier = null, float zoneScale = 1f)
+            float? perfectMultiplier = null, float zoneScale = 1f, bool ownedMap = false)
         {
             float d = Clamp01(fishDifficulty);
             var t = T;
             float xp = t.CatchXpBase * (1f + t.CatchXpLinear * d + t.CatchXpCubic * d * d * d) * (Math.Max(weightKg, t.CatchXpMinKg) / t.CatchXpKgDivisor);
             xp *= traitMultiplier / Math.Max(0.1f, zoneScale);
             if (perfect) xp *= perfectMultiplier ?? t.PerfectMultiplier;
-            return Math.Max(1, CeilToInt(xp - 0.001f));
+            return Math.Max(1, CeilToInt(xp * Share(ownedMap) - 0.001f));
         }
 
         /// <summary>
@@ -79,6 +81,7 @@ namespace BeatFisher.Data
             return level;
         }
 
+        private static float Share(bool ownedMap) => ownedMap ? T.OwnedMapXpShare : 1f;
         private static float Clamp01(float v) => v < 0f ? 0f : v > 1f ? 1f : v;
         private static int CeilToInt(float v) => (int)Math.Ceiling(v);
     }

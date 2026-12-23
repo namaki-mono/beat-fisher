@@ -3,7 +3,7 @@
   "id": "BeatFisher",
   "name": "BeatFisher",
   "author": "namaki",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "A whimsical fishing minigame in the main menu. Every fish is a random BeatSaver map.",
   "gameVersion": "1.40.8",
   "dependsOn": {

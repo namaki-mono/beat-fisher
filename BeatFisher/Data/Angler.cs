@@ -103,8 +103,9 @@ namespace BeatFisher.Data
             // (always the Career journal: Free Play catches never count)
             foreach (var record in CatchHistory.Load(CatchHistory.CareerFilePath))
             {
-                if (record.Landed) seeded += XpForCatch(record.FishDifficulty, record.WeightKg, false, FishTraits.XpMultiplier(record.TraitKind));
-                else if (record.Outcome == CatchOutcome.Escaped) seeded += EscapeXp;
+                bool owned = Bait.Find(record.Bait).FromOwnedMaps;
+                if (record.Landed) seeded += XpForCatch(record.FishDifficulty, record.WeightKg, false, FishTraits.XpMultiplier(record.TraitKind), ownedMap: owned);
+                else if (record.Outcome == CatchOutcome.Escaped) seeded += XpForEscape(owned);
             }
             _data.TotalXp = seeded;
             Save();

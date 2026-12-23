@@ -36,13 +36,13 @@ namespace BeatFisher.Fish
             bool hasExpertPlus = standard.Any(d => d.Difficulty == "ExpertPlus");
             float duration = map.Metadata?.Duration ?? 180;
 
-            float difficulty =
-                InverseLerp(t.NpsEasiest, t.NpsHardest, maxNps) * t.NpsShare +
-                (hasExpertPlus ? t.ExpertPlusBonus : 0f) +
-                InverseLerp(t.ShortestSeconds, t.LongestSeconds, duration) * t.LengthShare;
-
             // The hardest difficulty (the one with the most notes per second) sets the weight and, by its NJS, the catch zone
-            var hardest = standard.OrderByDescending(d => d.Nps).FirstOrDefault();
+            var hardest = standard.OrderByDescending(d => d.Nps).ThenByDescending(d => d.Njs).FirstOrDefault();
+
+            float length = InverseLerp(t.ShortestSeconds, t.LongestSeconds, duration);
+            // Without note counts (an installed map), the length stands in for them, as it does for the weight
+            float density = hardest?.Nps <= 0f ? length : InverseLerp(t.NpsEasiest, t.NpsHardest, maxNps);
+            float difficulty = density * t.NpsShare + (hasExpertPlus ? t.ExpertPlusBonus : 0f) + length * t.LengthShare;
 
             // Size: longer, denser maps are bigger fish, with some natural variation
             float variation = FishWeight.RollVariation(rng);

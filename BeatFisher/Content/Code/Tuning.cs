@@ -175,6 +175,7 @@ namespace BeatFisher.Content
         public float CatchXpBase, CatchXpLinear, CatchXpCubic, CatchXpKgDivisor, CatchXpMinKg;
         public float PerfectZoneShare, PerfectMultiplier;
         public int EscapeXp;
+        public float OwnedMapXpShare;
         public float ClearXpBase, ClearXpMaxNps, FullComboMultiplier;
     }
 

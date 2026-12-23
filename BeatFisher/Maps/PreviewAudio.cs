@@ -25,15 +25,20 @@ namespace BeatFisher.Maps
         private SongPreviewPlayer Player =>
             _player != null ? _player : (_player = Resources.FindObjectsOfTypeAll<SongPreviewPlayer>().FirstOrDefault());
 
-        public void Play(AudioClip clip)
+        /// <param name="start">Where to start, in seconds.</param>
+        /// <param name="length">How long to play, or 0 for the rest of the clip.</param>
+        public void Play(AudioClip clip, float start = 0f, float length = 0f)
         {
             if (clip == null || Player == null) return;
             _playing = clip;
-            Player.CrossfadeTo(clip, DefaultVolume, 0f, clip.length, null);
+            if (start < 0f || start >= clip.length) start = 0f;
+            float rest = clip.length - start;
+            Player.CrossfadeTo(clip, DefaultVolume, start, length > 0f ? Mathf.Min(length, rest) : rest, null);
         }
 
-        /// <summary>Fades back to the menu music. The clip is destroyed once the fade is done.</summary>
-        public async void Stop(AudioClip clip)
+        /// <summary>Fades back to the menu music. The clip is freed once the fade is done.</summary>
+        /// <param name="level">The installed map the clip came from, or null for a downloaded one.</param>
+        public async void Stop(AudioClip clip, BeatmapLevel level)
         {
             if (clip == null) return;
             if (_playing == clip && Player != null)
@@ -42,8 +47,16 @@ namespace BeatFisher.Maps
                 Player.CrossfadeToDefault();
             }
             await Task.Delay(DestroyDelayMs);
-            if (clip != null && _playing != clip)
-                Object.Destroy(clip);
+            // An installed map's clip is always given back: if it's playing again, that catch has its own claim on it
+            if (level != null || (clip != null && _playing != clip))
+                Free(clip, level);
+        }
+
+        /// <summary>Destroys a downloaded clip. An installed map's is shared with the game's song list, so it's given back instead.</summary>
+        public static void Free(AudioClip clip, BeatmapLevel level)
+        {
+            if (level != null) level.previewMediaData.UnloadPreviewAudioClip();
+            else Object.Destroy(clip);
         }
 
         /// <summary>

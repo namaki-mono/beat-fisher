@@ -21,6 +21,9 @@
     "perfectZoneShare": 0.85,
     "perfectMultiplier": 1.5,
     "escapeXp": 3,
+    // Share of the catch and escape XP paid for fish from the player's own installed maps (the Local Grub), which could otherwise be farmed
+    // by keeping only maps that pay well
+    "ownedMapXpShare": 0.2,
     // Clear XP = clearXpBase x (1 + NPS, counting at most clearXpMaxNps) x score share^2, times fullComboMultiplier for a full combo
     "clearXpBase": 10,
     "clearXpMaxNps": 20,

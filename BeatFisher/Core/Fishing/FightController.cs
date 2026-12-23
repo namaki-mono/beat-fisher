@@ -210,8 +210,9 @@ namespace BeatFisher.Core.Fishing
                     FloatingText.Spawn(_world.Root, bobberPos + Vector3.up * 0.6f, _minigame.EndedBy?.EndTextKey != null ? Loc.Get(_minigame.EndedBy.EndTextKey) : Loc.Get("BF_POP_GOT_AWAY"), FishingPops.Missed);
                     _sfx.Play(SfxKind.Snap, bobberPos);
                     Plugin.Log.Info($"Fish escaped: {_context.CurrentFish}");
+                    int escapeXp = XpRules.XpForEscape(_context.CurrentFish?.Local != null);   // before the fish is let go
                     FishEscaped?.Invoke(bobberPos);
-                    _angler.Award(XpRules.EscapeXp, Loc.Get("BF_POP_LESSON"), bobberPos + Vector3.up * 0.35f, 1f);
+                    _angler.Award(escapeXp, Loc.Get("BF_POP_LESSON"), bobberPos + Vector3.up * 0.35f, 1f);
                     ReelRequested?.Invoke();
                     break;
             }
@@ -238,7 +239,7 @@ namespace BeatFisher.Core.Fishing
         {
             bool perfect = _fightTime > 0f && _zoneTime / _fightTime >= XpRules.PerfectZoneShare;
             int xp = XpRules.XpForCatch(_fish.Difficulty, _fish.WeightKg, perfect, FishTraits.XpMultiplier(_fish.Trait),
-                _loadout.CurrentRod.PerfectMultiplier, _fish.ZoneScale);
+                _loadout.CurrentRod.PerfectMultiplier, _fish.ZoneScale, _context.CurrentFish?.Local != null);
             var gain = _angler.Award(xp, null, quiet: true);
 
             var parts = new List<string> { Loc.Kg(_fish.WeightKg) };

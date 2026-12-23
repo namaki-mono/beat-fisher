@@ -37,7 +37,7 @@ namespace BeatFisher.UI
 
         public MenuIntegration(MapPrefetcher pond, CatchHistory history,
             MapDownloader downloader, CaughtPlaylist playlist, LevelNavigator navigator, BeatSaverClient client, Angler angler, ModeRules mode, Unlocks unlocks, Loadout loadout, CosmeticPrefs cosmetics, DevCheats cheats, AnglerFeedback feedback,
-            CosmeticDresser dresser, FishingWorld world)
+            CosmeticDresser dresser, FishingWorld world, OwnedMaps owned)
         {
             _world = world;
             _mode = mode;
@@ -54,7 +54,7 @@ namespace BeatFisher.UI
             _playlist = playlist;
             _navigator = navigator;
             _client = client;
-            _covers = new JournalCovers(client);
+            _covers = new JournalCovers(client, owned);
         }
 
         public void Initialize()

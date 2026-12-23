@@ -210,6 +210,7 @@ namespace BeatFisher.Fish
         /// <summary>Highest NPS among the Standard difficulties (any characteristic if there are none).</summary>
         public static float MaxNps(MapVersion version)
         {
+            if (version?.KnownMaxNps != null) return version.KnownMaxNps.Value;
             var diffs = version?.StandardDiffs() ?? new List<MapDifficulty>();
             return diffs.Count > 0 ? diffs.Max(d => d.Nps) : 3f;
         }

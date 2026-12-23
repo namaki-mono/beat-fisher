@@ -3,14 +3,16 @@ using System.Collections.Generic;
 using System.Threading;
 using System.Threading.Tasks;
 using BeatFisher.BeatSaver;
+using BeatFisher.Maps;
 using UnityEngine;
 
 namespace BeatFisher.UI
 {
-    /// <summary>Downloads and caches cover sprites for the journal, one at a time, newest requests first.</summary>
+    /// <summary>Loads (from the installed map, or else BeatSaver) and caches cover sprites for the journal, one at a time, newest requests first.</summary>
     internal class JournalCovers : IDisposable
     {
         private readonly BeatSaverClient _client;
+        private readonly OwnedMaps _owned;
         private readonly Dictionary<string, Sprite> _sprites = new Dictionary<string, Sprite>();
         private readonly HashSet<string> _failed = new HashSet<string>();
         private readonly CancellationTokenSource _cts = new CancellationTokenSource();
@@ -20,9 +22,10 @@ namespace BeatFisher.UI
         /// <summary>Raised on the main thread when a cover finishes loading.</summary>
         public event Action<string> Loaded;
 
-        public JournalCovers(BeatSaverClient client)
+        public JournalCovers(BeatSaverClient client, OwnedMaps owned)
         {
             _client = client;
+            _owned = owned;
         }
 
         public bool TryGet(string hash, out Sprite sprite) => _sprites.TryGetValue(hash, out sprite);
@@ -51,7 +54,7 @@ namespace BeatFisher.UI
                     _queue.RemoveFirst();
                     try
                     {
-                        var texture = await _client.DownloadTexture(url, _cts.Token);
+                        var texture = await _owned.LoadCover(hash, _cts.Token) ?? await _client.DownloadTexture(url, _cts.Token);
                         _sprites[hash] = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), new Vector2(0.5f, 0.5f), 100f);
                         Loaded?.Invoke(hash);
                     }

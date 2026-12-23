@@ -39,6 +39,7 @@ namespace BeatFisher.Installers
             Container.Bind<BeatSaverClient>().AsSingle();
             Container.BindInterfacesAndSelfTo<MapPrefetcher>().AsSingle();
             Container.Bind<MapDownloader>().AsSingle();
+            Container.Bind<OwnedMaps>().AsSingle();
             Container.Bind<CaughtPlaylist>().AsSingle();
             Container.Bind<LevelNavigator>().AsSingle();
             Container.BindInterfacesAndSelfTo<PreviewAudio>().AsSingle();

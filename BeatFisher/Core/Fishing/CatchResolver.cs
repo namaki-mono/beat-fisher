@@ -82,8 +82,7 @@ namespace BeatFisher.Core.Fishing
             var primary = fish.Species;
             string newLabel = primary == null ? null
                 : !_history.HasLanded(primary.Family) ? Loc.Get("BF_POP_NEW_SPECIES")
-                : !_history.HasLanded(primary) ? Loc.Get("BF_POP_NEW")
-                : _history.HasLanded(fish.Version.Hash) ? $"<color=#9fd8ff>{Loc.Get("BF_POP_CAUGHT_AGAIN")}</color>" : null;
+                : !_history.HasLanded(primary) ? Loc.Get("BF_POP_NEW") : null;
             _world.CaughtFish.Show(fish, _world.Bobber.transform, newLabel);
             _sfx.Play(SfxKind.Plop, _world.Rod.Tip.position, 0.6f, 1.4f);
 
@@ -247,16 +246,18 @@ namespace BeatFisher.Core.Fishing
             _releasedFish = null;
         }
 
-        /// <summary>Starts downloading the song preview during the fight, so it's ready when the fish lands.</summary>
+        /// <summary>Starts loading the song preview (downloaded, or an installed map's own song) during the fight, so it's ready when the fish lands.</summary>
         public async void LoadPreview(PondFish fish)
         {
-            if (string.IsNullOrEmpty(fish.Version.PreviewUrl)) return;
+            if (fish.Local == null && string.IsNullOrEmpty(fish.Version.PreviewUrl)) return;
             try
             {
-                var clip = await _client.DownloadAudio(fish.Version.PreviewUrl, _cts.Token);
-                if (_context.CurrentFish != fish)
+                var clip = fish.Local != null
+                    ? await fish.Local.previewMediaData.GetPreviewAudioClip()
+                    : await _client.DownloadAudio(fish.Version.PreviewUrl, _cts.Token);
+                if (_context.CurrentFish != fish || clip == null)
                 {
-                    UnityEngine.Object.Destroy(clip);
+                    PreviewAudio.Free(clip, fish.Local);
                     return;
                 }
                 fish.Preview = clip;
@@ -274,13 +275,13 @@ namespace BeatFisher.Core.Fishing
 
         private void PlayPreview(PondFish fish)
         {
-            _previewAudio.Play(fish.Preview);
+            _previewAudio.Play(fish.Preview, fish.Local?.previewStartTime ?? 0f, fish.Local?.previewDuration ?? 0f);
         }
 
         private void EndPreview(PondFish fish)
         {
             if (fish.Preview == null) return;
-            _previewAudio.Stop(fish.Preview);   // fades out, then destroys the clip
+            _previewAudio.Stop(fish.Preview, fish.Local);   // fades out, then frees the clip
             fish.Preview = null;
         }
     }

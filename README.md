@@ -63,7 +63,7 @@ Twig Rod · Bamboo Rod · Magnet Rod · Carbon Rod · Heavy Rod · Twitchy Rod �
 For example, the Magnet Rod's zone drifts toward the fish, the Combo Rod pays off when you stay in the zone, and the Glass Rod lands heavier fish but snaps if you lose the fish for too long. Rods hang on the rack on the dock.
 
 ### Baits
-Baits choose which maps swim in the pond, picked from the tackle box. Some examples: Classic Worm, Curated Jig, Ranked Jig, Chill Worm, Speedy Spinner, Tech Lure, Groove Fly, Snack Bites, Marathon Bait, Fresh Catch, Fossil Fly, Buffet Bait and Genre Lure. The Noodle, Vivify and Rainbow Lures look for modded maps. The Noodle and Vivify Lures gray out when you don't have the mods those maps need.
+Baits choose which maps swim in the pond, picked from the tackle box. Some examples: Classic Worm, Curated Jig, Ranked Jig, Chill Worm, Speedy Spinner, Tech Lure, Groove Fly, Snack Bites, Marathon Bait, Fresh Catch, Fossil Fly, Buffet Bait and Genre Lure. The Noodle, Vivify and Rainbow Lures look for modded maps. The Noodle and Vivify Lures gray out when you don't have the mods those maps need. The Local Grub only catches maps you already own and doesn't need an internet connection.
 
 ### Fish traits
 About one fish in five has a trait that changes the fight and shows in the pond: **Teleporting**, **Dancer**, **Chonky**, **Spinny** or **Chameleon**. Rarest of all is the **Golden** fish. A fish with a trait gives extra XP.

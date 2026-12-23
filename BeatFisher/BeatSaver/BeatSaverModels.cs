@@ -59,6 +59,9 @@ namespace BeatFisher.BeatSaver
         [JsonProperty("downloadURL")] public string DownloadUrl { get; set; }
         [JsonProperty("diffs")] public List<MapDifficulty> Diffs { get; set; }
 
+        /// <summary>For an installed map, whose difficulties have no NPS: the highest one if an earlier catch saved it. Only used to tell its species.</summary>
+        [JsonIgnore] public float? KnownMaxNps { get; set; }
+
         /// <summary>The Standard difficulties, or every one if the map has none (and an empty list if it has no data).</summary>
         public List<MapDifficulty> StandardDiffs()
         {

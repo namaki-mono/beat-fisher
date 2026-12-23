@@ -5,6 +5,7 @@
 1: RodContainer barrel 'Barrel'
 1: TackleBox classic 'Classic'
 1: bait classic 'Classic Worm'
+1: bait local 'Local Grub'
 1: decoration empty 'Empty'
 1: rod twig 'Twig Rod'
 2: bait curated 'Curated Jig'

@@ -4,7 +4,7 @@
 {
   "schemaVersion": 1,
 
-  "starters": ["rod:twig", "bait:classic", "skin:classic", "skin:barrel"],
+  "starters": ["rod:twig", "bait:classic", "bait:local", "skin:classic", "skin:barrel"],
 
   "levels": {
     "2": ["bait:curated", "bait:ranked"],

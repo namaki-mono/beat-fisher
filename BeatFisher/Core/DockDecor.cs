@@ -5,6 +5,7 @@ using System.Threading;
 using BeatFisher.BeatSaver;
 using BeatFisher.Data;
 using BeatFisher.Fish;
+using BeatFisher.Maps;
 using BeatFisher.UI;
 using BeatFisher.World;
 using BeatSaberMarkupLanguage.FloatingScreen;
@@ -35,6 +36,7 @@ namespace BeatFisher.Core
         private readonly CosmeticPrefs _cosmetics;
         private readonly CatchHistory _history;
         private readonly BeatSaverClient _client;
+        private readonly OwnedMaps _owned;
         private readonly TrophyPanel _panel;
         private readonly CancellationTokenSource _cts = new CancellationTokenSource();
         private readonly Transform[] _spots = new Transform[3];
@@ -51,13 +53,14 @@ namespace BeatFisher.Core
         /// <summary>Raised when what the plaque or aquarium shows changes (or its cover finishes loading).</summary>
         public event Action CatchChanged;
 
-        public DockDecor(FishingWorld world, ModeRules mode, CosmeticPrefs cosmetics, CatchHistory history, BeatSaverClient client, TrophyPanel panel)
+        public DockDecor(FishingWorld world, ModeRules mode, CosmeticPrefs cosmetics, CatchHistory history, BeatSaverClient client, OwnedMaps owned, TrophyPanel panel)
         {
             _world = world;
             _mode = mode;
             _cosmetics = cosmetics;
             _history = history;
             _client = client;
+            _owned = owned;
             _panel = panel;
         }
 
@@ -177,8 +180,8 @@ namespace BeatFisher.Core
                 _covers.Remove(hash);
             }
             foreach (var record in new[] { plaque, aquarium })
-                if (record?.Hash != null && !_covers.ContainsKey(record.Hash) && !_loading.Contains(record.Hash) && !string.IsNullOrEmpty(record.CoverUrl))
-                    LoadCover(record.Hash, record.CoverUrl);
+                if (record?.Hash != null && !_covers.ContainsKey(record.Hash) && !_loading.Contains(record.Hash))
+                    LoadCover(record.Hash, record.ToMapRef().CoverUrl);
             DressAll();
         }
 
@@ -194,7 +197,7 @@ namespace BeatFisher.Core
             _loading.Add(hash);
             try
             {
-                var cover = await _client.DownloadTexture(url, _cts.Token);
+                var cover = await _owned.LoadCover(hash, _cts.Token) ?? await _client.DownloadTexture(url, _cts.Token);
                 // Another fish may have taken its place while this was downloading
                 if (_cts.IsCancellationRequested || (_plaqueCatch?.Hash != hash && _aquariumCatch?.Hash != hash))
                 {

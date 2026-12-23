@@ -11,7 +11,8 @@ namespace BeatFisher.Fish
     /// <summary>
     /// A bait biases which maps bite, from Content/baits.json: it adds BeatSaver search filters to the pond query and can reject
     /// candidates the API can't filter precisely. Baits only add filters: they never loosen the pond's rating and upvote floors,
-    /// so a niche bait just finds fewer maps. What unlocks it is in ladder.json; its words are in strings.csv as BF_BAIT_(ID)_NAME and _DESC.
+    /// so a niche bait just finds fewer maps.
+    /// One with the source "owned" catches installed maps instead. What unlocks it is in ladder.json; its words are in strings.csv as BF_BAIT_(ID)_NAME and _DESC.
     /// </summary>
     internal sealed class Bait : IUnlockable
     {
@@ -38,7 +39,12 @@ namespace BeatFisher.Fish
         /// <summary>The angler level that unlocks it in Career (0 if a milestone does).</summary>
         public int Level => Unlock.Level;
 
+        /// <summary>It catches the custom maps already installed instead of asking BeatSaver.</summary>
+        public bool FromOwnedMaps { get; }
+
         private readonly BaitFilter _filter;
+
+        private const string OwnedSource = "owned";
 
         private Bait(BaitData data, IBaitChoice choice)
         {
@@ -49,6 +55,7 @@ namespace BeatFisher.Fish
             RequiredMod = data.Requires?.Plugin;
             RequiredModName = data.Requires?.Name;
             Choice = choice;
+            FromOwnedMaps = data.Source == OwnedSource;
             _filter = data.Filter ?? new BaitFilter();
         }
 
@@ -93,6 +100,9 @@ namespace BeatFisher.Fish
                 choice = BaitChoiceList.Find(data.Choice);
                 if (choice == null) Problem($"there's no choice \"{data.Choice}\" (there are: {string.Join(", ", BaitChoiceList.Names)}).");
             }
+            if (data.Source != null && data.Source != OwnedSource) Problem($"there's no source \"{data.Source}\" (there is: {OwnedSource}).");
+            if (data.Source == OwnedSource && (data.Filter != null || data.Choice != null))
+                Problem("a bait for owned maps can't have a filter or a choice, which only BeatSaver understands.");
             foreach (string problem in (data.Filter ?? new BaitFilter()).Problems()) Problem(problem);
             return errors.Count == before ? new Bait(data, choice) : null;
         }
@@ -108,6 +118,8 @@ namespace BeatFisher.Fish
         public ModRequirement Requires;
         public BaitFilter Filter;
         public string Choice;
+        /// <summary>Where its maps come from: null for BeatSaver, "owned" for the installed ones.</summary>
+        public string Source;
     }
 
     internal sealed class ModRequirement

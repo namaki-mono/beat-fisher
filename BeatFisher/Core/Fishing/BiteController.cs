@@ -175,20 +175,27 @@ namespace BeatFisher.Core.Fishing
 
             if (_waitTime >= _schedule.BiteAt)
             {
-                // No map ready yet (slow or no network): the fish just aren't biting
+                // No map ready yet (slow or no network, or no installed maps): the fish just aren't biting
                 DropStaleFish();
                 if (_context.CurrentFish == null && !TakeFish())
                 {
                     if (!_notBitingShown && _waitTime >= _schedule.BiteAt + NotBitingNoticeDelay)
                     {
                         _notBitingShown = true;
-                        FloatingText.Spawn(_world.Root, _world.Bobber.transform.position + Vector3.up * 0.5f,
-                            _pond.Online ? Loc.Get("BF_POP_SHY") : $"{Loc.Get("BF_POP_OFFLINE")}\n<size=60%>{Loc.Get("BF_POP_OFFLINE_WHY")}</size>", FishingPops.Missed);
+                        FloatingText.Spawn(_world.Root, _world.Bobber.transform.position + Vector3.up * 0.5f, NotBitingText(), FishingPops.Missed);
                     }
                     return;
                 }
                 StartBite(hand);
             }
+        }
+
+        private string NotBitingText()
+        {
+            if (_pond.Online) return Loc.Get("BF_POP_SHY");
+            return _loadout.CurrentBait.FromOwnedMaps
+                ? $"{Loc.Get("BF_POP_NO_OWNED")}\n<size=60%>{Loc.Get("BF_POP_NO_OWNED_WHY")}</size>"
+                : $"{Loc.Get("BF_POP_OFFLINE")}\n<size=60%>{Loc.Get("BF_POP_OFFLINE_WHY")}</size>";
         }
 
         private void Nibble(Hand hand)
